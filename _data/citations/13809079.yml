@@ -1,0 +1,39 @@
+articleids:
+- idtype: pmid
+  value: '43086311'
+- idtype: pmcid
+  value: PMC13809079
+- idtype: doi
+  value: 10.1038/s42003-026-10817-5
+- idtype: pii
+  value: 10.1038/s42003-026-10817-5
+authors:
+- authtype: Author
+  name: Corominas-Teruel X
+- authtype: Author
+  name: Bracco M
+- authtype: Author
+  name: Lohof A
+- authtype: Author
+  name: Sherrard R
+- authtype: Author
+  name: Colomina MT
+- authtype: Author
+  name: Mahon S
+- authtype: Author
+  name: Charpier S
+- authtype: Author
+  name: Valero-Cabré A
+epubdate: 2026 Sep 5
+fulljournalname: Communications biology
+issue: '1'
+pages: ''
+pmclivedate: 2026/11/27
+printpubdate: ''
+pubdate: 2026 Sep 5
+sortdate: 2026/09/05 00:00
+source: Commun Biol
+title: Modulation of oscillatory activity in response to very low intensity transcranial
+  magnetic stimulation in the human primary motor cortex.
+uid: '13809079'
+volume: '9'

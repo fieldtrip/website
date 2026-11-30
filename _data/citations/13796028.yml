@@ -1,0 +1,39 @@
+articleids:
+- idtype: pmid
+  value: '43078576'
+- idtype: pmcid
+  value: PMC13796028
+- idtype: doi
+  value: 10.1002/mdc3.70918
+authors:
+- authtype: Author
+  name: Gonzalez-Robles C
+- authtype: Author
+  name: Mancuso M
+- authtype: Author
+  name: Candelario-McKeown J
+- authtype: Author
+  name: Krueger MT
+- authtype: Author
+  name: Akram H
+- authtype: Author
+  name: Zrinzo L
+- authtype: Author
+  name: Foltynie T
+- authtype: Author
+  name: Xu SS
+- authtype: Author
+  name: Limousin P
+epubdate: 2026 Nov 24
+fulljournalname: Movement disorders clinical practice
+issue: ''
+pages: ''
+pmclivedate: 2026/11/26
+printpubdate: ''
+pubdate: 2026 Nov 24
+sortdate: 2026/11/24 00:00
+source: Mov Disord Clin Pract
+title: 'Adaptive Subthalamic Nucleus Deep Brain Stimulation in Parkinson''s Disease:
+  Results and Learnings from a Consecutive, Real-World Cohort.'
+uid: '13796028'
+volume: ''

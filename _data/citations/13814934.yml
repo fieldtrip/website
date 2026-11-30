@@ -1,0 +1,41 @@
+articleids:
+- idtype: pmid
+  value: '42816290'
+- idtype: pmcid
+  value: PMC13814934
+- idtype: doi
+  value: 10.1016/j.bja.2026.07.062
+- idtype: pii
+  value: S0007-0912(26)00631-8
+authors:
+- authtype: Author
+  name: Toker D
+- authtype: Author
+  name: McCrimmon CM
+- authtype: Author
+  name: Cao Q
+- authtype: Author
+  name: Pandey A
+- authtype: Author
+  name: Guzman A
+- authtype: Author
+  name: Shriram A
+- authtype: Author
+  name: Hudson A
+- authtype: Author
+  name: Monti MM
+- authtype: Author
+  name: Samarasinghe RA
+epubdate: 2026 Sep 30
+fulljournalname: British journal of anaesthesia
+issue: '5'
+pages: 1463-1479
+pmclivedate: 2026/11/29
+printpubdate: 2026 Nov
+pubdate: 2026 Nov
+sortdate: 2026/11/01 00:00
+source: Br J Anaesth
+title: Human brain assembloids as a model of anaesthetic-induced neural dynamics in
+  vitro.
+uid: '13814934'
+volume: '137'

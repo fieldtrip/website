@@ -1,0 +1,41 @@
+articleids:
+- idtype: pmid
+  value: '43088381'
+- idtype: pmcid
+  value: PMC13801164
+- idtype: doi
+  value: 10.3390/brainsci16111265
+- idtype: pii
+  value: brainsci16111265
+authors:
+- authtype: Author
+  name: Marsicano G
+- authtype: Author
+  name: Gallina J
+- authtype: Author
+  name: Catinari L
+- authtype: Author
+  name: Gambino S
+- authtype: Author
+  name: Qela B
+- authtype: Author
+  name: De Luca F
+- authtype: Author
+  name: Bertaccini R
+- authtype: Author
+  name: Giovagnoli S
+- authtype: Author
+  name: Bertini C
+epubdate: 2026 Nov 18
+fulljournalname: Brain sciences
+issue: '11'
+pages: ''
+pmclivedate: 2026/11/26
+printpubdate: ''
+pubdate: 2026 Nov 18
+sortdate: 2026/11/18 00:00
+source: Brain Sci
+title: EEG Functional Connectivity Differentiation Between Eyes-Closed and Eyes-Open
+  Resting States Following Posterior Brain Damage.
+uid: '13801164'
+volume: '16'

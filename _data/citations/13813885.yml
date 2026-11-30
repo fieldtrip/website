@@ -1,0 +1,28 @@
+articleids:
+- idtype: pmid
+  value: '43105823'
+- idtype: pmcid
+  value: PMC13813885
+- idtype: doi
+  value: 10.1016/j.isci.2026.118245
+- idtype: pii
+  value: S2589-0042(26)03628-X
+authors:
+- authtype: Author
+  name: Chesley J
+- authtype: Author
+  name: Riecke L
+- authtype: Author
+  name: de Gelder B
+epubdate: 2026 Nov 17
+fulljournalname: iScience
+issue: '12'
+pages: '118245'
+pmclivedate: 2026/11/28
+printpubdate: ''
+pubdate: 2026 Dec 22
+sortdate: 2026/11/17 00:00
+source: iScience
+title: Neural dynamics of naturalistic body motion processing in humans.
+uid: '13813885'
+volume: '29'

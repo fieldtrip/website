@@ -1,0 +1,33 @@
+articleids:
+- idtype: pmid
+  value: '43009203'
+- idtype: pmcid
+  value: PMC13809454
+- idtype: doi
+  value: 10.1093/scan/nsag092
+- idtype: pii
+  value: '9027861'
+authors:
+- authtype: Author
+  name: Ferragina F
+- authtype: Author
+  name: Safar K
+- authtype: Author
+  name: Broeders E
+- authtype: Author
+  name: Rhodes N
+- authtype: Author
+  name: Taylor MJ
+epubdate: ''
+fulljournalname: Social cognitive and affective neuroscience
+issue: '1'
+pages: ''
+pmclivedate: 2026/11/27
+printpubdate: 2026 Jan 21
+pubdate: 2026 Jan 21
+sortdate: 2026/01/21 00:00
+source: Soc Cogn Affect Neurosci
+title: 'Mirroring emotional faces: functional connectivity of the mirror neuron system
+  in young children and adults.'
+uid: '13809454'
+volume: '21'

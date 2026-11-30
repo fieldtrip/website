@@ -1,0 +1,35 @@
+articleids:
+- idtype: pmid
+  value: '43035242'
+- idtype: pmcid
+  value: PMC13803433
+- idtype: doi
+  value: 10.1523/ENEURO.0189-26.2026
+- idtype: pii
+  value: ENEURO.0189-26.2026
+authors:
+- authtype: Author
+  name: Candia-Rivera D
+- authtype: Author
+  name: Carrion-Falgarona S
+- authtype: Author
+  name: Chavez M
+- authtype: Author
+  name: de Vico Fallani F
+- authtype: Author
+  name: Charpier S
+- authtype: Author
+  name: Mahon S
+epubdate: 2026 Nov 24
+fulljournalname: eNeuro
+issue: '11'
+pages: ''
+pmclivedate: 2026/11/26
+printpubdate: 2026 Nov
+pubdate: 2026 Nov
+sortdate: 2026/11/24 00:00
+source: eNeuro
+title: Brain-Heart Interactions Underlying Differential Recovery after Transient Systemic
+  Anoxia.
+uid: '13803433'
+volume: '13'

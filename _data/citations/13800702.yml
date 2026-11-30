@@ -1,0 +1,28 @@
+articleids:
+- idtype: pmid
+  value: '43088339'
+- idtype: pmcid
+  value: PMC13800702
+- idtype: doi
+  value: 10.3390/brainsci16111223
+- idtype: pii
+  value: brainsci16111223
+authors:
+- authtype: Author
+  name: Li JX
+- authtype: Author
+  name: Liu Y
+epubdate: 2026 Nov 8
+fulljournalname: Brain sciences
+issue: '11'
+pages: ''
+pmclivedate: 2026/11/26
+printpubdate: ''
+pubdate: 2026 Nov 8
+sortdate: 2026/11/08 00:00
+source: Brain Sci
+title: Is Swimming Training Experience Associated with Better Sensorimotor Control
+  in Water? An Exploratory Study of Upper-Limb Joint Position Sense, EEG Activity,
+  and Subjective Workload.
+uid: '13800702'
+volume: '16'
