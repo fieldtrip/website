@@ -1,0 +1,32 @@
+articleids:
+- idtype: pmid
+  value: '43123162'
+- idtype: pmcid
+  value: PMC13828542
+- idtype: doi
+  value: 10.7554/eLife.109913
+- idtype: pii
+  value: '109913'
+authors:
+- authtype: Author
+  name: Jeay-Bizot L
+- authtype: Author
+  name: Basbug M
+- authtype: Author
+  name: Maoz U
+- authtype: Author
+  name: Schapire R
+- authtype: Author
+  name: Schurger A
+epubdate: 2026 Dec 2
+fulljournalname: eLife
+issue: ''
+pages: ''
+pmclivedate: 2026/12/03
+printpubdate: ''
+pubdate: 2026 Dec 2
+sortdate: 2026/12/02 00:00
+source: Elife
+title: The time course of neural activity predictive of self-initiated movement.
+uid: '13828542'
+volume: '15'

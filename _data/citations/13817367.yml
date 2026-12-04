@@ -1,0 +1,37 @@
+articleids:
+- idtype: pmid
+  value: '43115355'
+- idtype: pmcid
+  value: PMC13817367
+- idtype: doi
+  value: 10.1162/IMAG.a.1451
+- idtype: pii
+  value: IMAG.a.1451
+authors:
+- authtype: Author
+  name: Duong VTK
+- authtype: Author
+  name: Borgheai SB
+- authtype: Author
+  name: Opri E
+- authtype: Author
+  name: Isbaine F
+- authtype: Author
+  name: Swann NC
+- authtype: Author
+  name: Au Yong N
+- authtype: Author
+  name: Miocinovic S
+epubdate: 2026 Nov 25
+fulljournalname: Imaging neuroscience (Cambridge, Mass.)
+issue: ''
+pages: ''
+pmclivedate: 2026/12/01
+printpubdate: ''
+pubdate: '2026'
+sortdate: 2026/11/25 00:00
+source: Imaging Neurosci (Camb)
+title: Oscillatory activity in rostral middle frontal gyrus encodes proactive response
+  restraint in cortico-subcortical motor control network.
+uid: '13817367'
+volume: '4'

@@ -1,0 +1,30 @@
+articleids:
+- idtype: pmid
+  value: '43113678'
+- idtype: pmcid
+  value: PMC13820725
+- idtype: doi
+  value: 10.1038/s42003-026-10798-5
+- idtype: pii
+  value: 10.1038/s42003-026-10798-5
+authors:
+- authtype: Author
+  name: Lui TK
+- authtype: Author
+  name: De Combles De Nayves V
+- authtype: Author
+  name: Cappe C
+- authtype: Author
+  name: Zoefel B
+epubdate: 2026 Aug 20
+fulljournalname: Communications biology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/01
+printpubdate: ''
+pubdate: 2026 Aug 20
+sortdate: 2026/08/20 00:00
+source: Commun Biol
+title: A phase based mechanism of stimulus anticipation in the auditory system.
+uid: '13820725'
+volume: '9'

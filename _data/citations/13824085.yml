@@ -1,0 +1,46 @@
+articleids:
+- idtype: pmid
+  value: '42501225'
+- idtype: pmcid
+  value: PMC13824085
+- idtype: doi
+  value: 10.1007/s12264-026-01673-8
+- idtype: pii
+  value: 10.1007/s12264-026-01673-8
+authors:
+- authtype: Author
+  name: Zhang W
+- authtype: Author
+  name: Wu X
+- authtype: Author
+  name: Tang C
+- authtype: Author
+  name: Sang W
+- authtype: Author
+  name: Ye Y
+- authtype: Author
+  name: Gan H
+- authtype: Author
+  name: Chen T
+- authtype: Author
+  name: Yuan TF
+- authtype: Author
+  name: Zhai R
+- authtype: Author
+  name: Jiang H
+- authtype: Author
+  name: Xiong ZQ
+- authtype: Author
+  name: Zhao M
+epubdate: 2026 Jul 25
+fulljournalname: Neuroscience bulletin
+issue: '12'
+pages: 2765-2777
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/01 00:00
+source: Neurosci Bull
+title: State-Dependent Modulation of a Theta-Responsive Subnetwork by High-Frequency
+  Stimulation of the Ventral Striatum.
+uid: '13824085'
+volume: '42'

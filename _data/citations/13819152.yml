@@ -1,0 +1,32 @@
+articleids:
+- idtype: pmid
+  value: '42810670'
+- idtype: MID
+  value: NIHMS2215229
+- idtype: pmcid
+  value: PMC13819152
+- idtype: doi
+  value: 10.1016/j.biopsycho.2026.109408
+- idtype: pii
+  value: S0301-0511(26)00221-8
+authors:
+- authtype: Author
+  name: Isaacs DA
+- authtype: Author
+  name: Conley AC
+- authtype: Author
+  name: Eckland MR
+- authtype: Author
+  name: Key AP
+epubdate: 2026 Sep 29
+fulljournalname: Biological psychology
+issue: ''
+pages: '109408'
+pmclivedate: 2026/12/01
+printpubdate: ''
+pubdate: 2026 Sep 29
+sortdate: 2026/09/29 00:00
+source: Biol Psychol
+title: Somatosensory gating of pneumatic stimuli in adults with chronic tic disorder.
+uid: '13819152'
+volume: '211'

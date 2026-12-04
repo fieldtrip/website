@@ -1,0 +1,27 @@
+articleids:
+- idtype: pmid
+  value: '43122535'
+- idtype: pmcid
+  value: PMC13828540
+- idtype: doi
+  value: 10.7554/eLife.108798
+- idtype: pii
+  value: '108798'
+authors:
+- authtype: Author
+  name: van Harmelen AM
+- authtype: Author
+  name: van Ede F
+epubdate: 2026 Dec 2
+fulljournalname: eLife
+issue: ''
+pages: ''
+pmclivedate: 2026/12/03
+printpubdate: ''
+pubdate: 2026 Dec 2
+sortdate: 2026/12/02 00:00
+source: Elife
+title: Microsaccades track shifting but not necessarily maintaining covert visual-spatial
+  attention.
+uid: '13828540'
+volume: '14'

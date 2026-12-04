@@ -1,0 +1,35 @@
+articleids:
+- idtype: pmid
+  value: '43109560'
+- idtype: pmcid
+  value: PMC13819532
+- idtype: doi
+  value: 10.7554/eLife.107993
+- idtype: pii
+  value: '107993'
+authors:
+- authtype: Author
+  name: Okazaki YO
+- authtype: Author
+  name: Hattori N
+- authtype: Author
+  name: Kawano T
+- authtype: Author
+  name: Hatakenaka M
+- authtype: Author
+  name: Miyai I
+- authtype: Author
+  name: Kitajo K
+epubdate: 2026 Nov 30
+fulljournalname: eLife
+issue: ''
+pages: ''
+pmclivedate: 2026/12/01
+printpubdate: ''
+pubdate: 2026 Nov 30
+sortdate: 2026/11/30 00:00
+source: Elife
+title: Asymmetric neural entrainment at resonance frequencies underlies unilateral
+  spatial neglect.
+uid: '13819532'
+volume: '14'

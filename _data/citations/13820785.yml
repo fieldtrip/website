@@ -1,0 +1,39 @@
+articleids:
+- idtype: pmid
+  value: '43113706'
+- idtype: pmcid
+  value: PMC13820785
+- idtype: doi
+  value: 10.1038/s41597-026-08125-y
+- idtype: pii
+  value: 10.1038/s41597-026-08125-y
+authors:
+- authtype: Author
+  name: Ajra Z
+- authtype: Author
+  name: Vergotte G
+- authtype: Author
+  name: Perrey S
+- authtype: Author
+  name: Evra L
+- authtype: Author
+  name: Pla S
+- authtype: Author
+  name: Dray G
+- authtype: Author
+  name: Montmain J
+- authtype: Author
+  name: Xu B
+epubdate: 2026 Aug 20
+fulljournalname: Scientific data
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/01
+printpubdate: ''
+pubdate: 2026 Aug 20
+sortdate: 2026/08/20 00:00
+source: Sci Data
+title: An Open-Access Multi-modal Dataset for Cognitive, Motor and Cognitive-Motor
+  Tasks.
+uid: '13820785'
+volume: '13'
