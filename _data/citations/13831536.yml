@@ -1,0 +1,52 @@
+articleids:
+- idtype: pmid
+  value: '43020669'
+- idtype: pmcid
+  value: PMC13831536
+- idtype: doi
+  value: 10.1523/JNEUROSCI.1183-26.2026
+- idtype: pii
+  value: JNEUROSCI.1183-26.2026
+authors:
+- authtype: Author
+  name: Zhao C
+- authtype: Author
+  name: Liu Y
+- authtype: Author
+  name: Zeng J
+- authtype: Author
+  name: Luo X
+- authtype: Author
+  name: Dai Z
+- authtype: Author
+  name: Zhang X
+- authtype: Author
+  name: Jiang Y
+- authtype: Author
+  name: Liu Y
+- authtype: Author
+  name: Li Z
+- authtype: Author
+  name: Shi G
+- authtype: Author
+  name: Zhang Y
+- authtype: Author
+  name: Sun W
+- authtype: Author
+  name: Guan Y
+- authtype: Author
+  name: Han Z
+epubdate: 2026 Dec 2
+fulljournalname: 'The Journal of neuroscience : the official journal of the Society
+  for Neuroscience'
+issue: '48'
+pages: ''
+printpubdate: ''
+pubdate: 2026 Dec 2
+sortdate: 2026/12/02 00:00
+source: J Neurosci
+title: 'Disentangling the Spatiotemporal Neural Dynamics of Conflict Detection and
+  Resolution between Lexical and Sublexical Processes in Oral Word Reading: An Intracranial
+  SEEG Study.'
+uid: '13831536'
+volume: '46'

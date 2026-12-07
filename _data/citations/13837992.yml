@@ -1,0 +1,29 @@
+articleids:
+- idtype: pmid
+  value: '43138024'
+- idtype: pmcid
+  value: PMC13837992
+- idtype: doi
+  value: 10.1111/cogs.70290
+- idtype: pii
+  value: e70290
+authors:
+- authtype: Author
+  name: Rao X
+- authtype: Author
+  name: Wu H
+- authtype: Author
+  name: Cai ZG
+epubdate: ''
+fulljournalname: Cognitive science
+issue: '12'
+pages: ''
+pmclivedate: 2026/12/05
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/01 00:00
+source: Cogn Sci
+title: 'A Funny Companion: Distinct Neural Responses to AI- Versus Human-Attributed
+  Humor.'
+uid: '13837992'
+volume: '50'

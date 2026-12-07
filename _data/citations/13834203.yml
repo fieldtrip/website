@@ -1,0 +1,35 @@
+articleids:
+- idtype: pmid
+  value: '43132799'
+- idtype: pmcid
+  value: PMC13834203
+- idtype: doi
+  value: 10.1038/s41597-026-08165-4
+- idtype: pii
+  value: 10.1038/s41597-026-08165-4
+authors:
+- authtype: Author
+  name: Wang J
+- authtype: Author
+  name: Tang M
+- authtype: Author
+  name: Jia L
+- authtype: Author
+  name: Zhang J
+- authtype: Author
+  name: Cheng C
+- authtype: Author
+  name: Han J
+epubdate: 2026 Aug 24
+fulljournalname: Scientific data
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/05
+printpubdate: ''
+pubdate: 2026 Aug 24
+sortdate: 2026/08/24 00:00
+source: Sci Data
+title: Dataset for Multiple Basketball Motor Observation and Motor Imagery Based on
+  Functional Connectivity Analysis.
+uid: '13834203'
+volume: '13'

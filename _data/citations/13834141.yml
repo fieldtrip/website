@@ -1,0 +1,39 @@
+articleids:
+- idtype: pmid
+  value: '43132895'
+- idtype: pmcid
+  value: PMC13834141
+- idtype: doi
+  value: 10.1038/s42003-026-11340-3
+- idtype: pii
+  value: 10.1038/s42003-026-11340-3
+authors:
+- authtype: Author
+  name: Buschermöhle Y
+- authtype: Author
+  name: Radecke JO
+- authtype: Author
+  name: Sprenger A
+- authtype: Author
+  name: Erdbrügger T
+- authtype: Author
+  name: Schneider TR
+- authtype: Author
+  name: Lencer R
+- authtype: Author
+  name: Wolters CH
+- authtype: Author
+  name: Gross J
+epubdate: 2026 Dec 3
+fulljournalname: Communications biology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/05
+printpubdate: ''
+pubdate: 2026 Dec 3
+sortdate: 2026/12/03 00:00
+source: Commun Biol
+title: 'Rhythmic brain-behavior coupling in the visuo-motor system: theta-band coherence
+  links saccades and oculomotor brain regions.'
+uid: '13834141'
+volume: '9'

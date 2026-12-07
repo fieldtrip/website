@@ -1,0 +1,33 @@
+articleids:
+- idtype: pmid
+  value: '43130347'
+- idtype: pmcid
+  value: PMC13832451
+- idtype: doi
+  value: 10.1111/psyp.70433
+- idtype: pii
+  value: e70433
+authors:
+- authtype: Author
+  name: Bartossek MT
+- authtype: Author
+  name: Senftleben U
+- authtype: Author
+  name: Knaup LS
+- authtype: Author
+  name: Möschl M
+- authtype: Author
+  name: Goschke T
+epubdate: ''
+fulljournalname: Psychophysiology
+issue: '12'
+pages: ''
+pmclivedate: 2026/12/04
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/01 00:00
+source: Psychophysiology
+title: Mid-Frontal Theta Power Associated With Instruction-Based Modulations in Cognitive
+  Stability and Flexibility.
+uid: '13832451'
+volume: '63'
