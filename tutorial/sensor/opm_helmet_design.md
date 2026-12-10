@@ -129,7 +129,7 @@ Subsequently, we call **[ft_electrodeplacement](/reference/ft_electrodeplacement
 
 Note that the head is now rotated about 90 degrees around the z-axis and that it is looking towards the left of the screen, whereas previously we had rotated it so that the x-axis (going through the nose) was pointing towards the right.
 
-In the next step, we use **[ft_sensorplacement](/reference/ft_sensorplacement)**, which reads the STL models for the sensor, the sensor holder, for some padding to create an elevated rim, and for an STL model of a hole where the sensor holder needs to be glued. The **[ft_sensorplacement](/reference/ft_sensorplacement)** function will translate the STL objects to each of the selected electrode locations on the head shape, rotate the STL object such that it is perpendicular to the surface, and then move it outward a little bit.
+In the next step, we use **[ft_sensorplacement](/reference/ft_sensorplacement)**, which reads the STL models for the sensor, the sensor holder, and for an STL model of a hole where the sensor holder needs to be glued. The **[ft_sensorplacement](/reference/ft_sensorplacement)** function will translate the STL objects to each of the selected electrode locations on the head shape, rotate the STL object such that it is perpendicular to the surface, and then move it outward a little bit.
 
     chansel = ft_channelselection({'eeg1020', '-Fpz', '-Oz'}, elec.label);
 
@@ -147,9 +147,6 @@ In the next step, we use **[ft_sensorplacement](/reference/ft_sensorplacement)**
     cfg.template = 'fieldline_hole.stl';
     [tmpcfg, hole] = ft_sensorplacement(cfg, headshape);
 
-    cfg.template = 'fieldline_padding.stl';
-    [tmpcfg, padding] = ft_sensorplacement(cfg, headshape);
-
 This returns a cell-array for each of the objects, which we can plot in MATLAB:
 
     figure
@@ -158,7 +155,6 @@ This returns a cell-array for each of the objects, which we can plot in MATLAB:
     ft_plot_mesh(sensor, 'facecolor', 'r', 'facealpha', 1, 'edgecolor', 'none');
     ft_plot_mesh(holder, 'facecolor', 'g', 'facealpha', 1, 'edgecolor', 'none');
     % ft_plot_mesh(hole, 'facecolor', 'b', 'facealpha', 0.5, 'edgecolor', 'none');
-    % ft_plot_mesh(padding, 'facecolor', 'm', 'facealpha', 0.5, 'edgecolor', 'none');
     ft_headlight
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/spherical4.png" width="600" %}
@@ -175,8 +171,6 @@ Subsequently we export the translated and rotated objects to STL files, so that 
         ft_write_headshape(filename, holder(i), 'fileformat', 'stl');
         filename = sprintf('spherical/hole-%s.stl', chansel{i});
         ft_write_headshape(filename, hole(i), 'fileformat', 'stl');
-        filename = sprintf('spherical/padding-%s.stl', chansel{i});
-        ft_write_headshape(filename, padding(i), 'fileformat', 'stl');
     end
 
 This results in 19 channels times 4 files, so 76 STL files on disk. In principle you only need the hole files, since the sensors don't need to be printed (these are basically only dummies for visualisation purposes), and multiple sensor holders can be 3D printed from the original sensor STL file without translations and rotations.
@@ -260,9 +254,6 @@ We make the same selection of 19 positions and use those to place the OPM sensor
     cfg.template = 'fieldline_hole.stl';
     [tmpcfg, hole] = ft_sensorplacement(cfg, headshape);
 
-    cfg.template = 'fieldline_padding.stl';
-    [tmpcfg, hole] = ft_sensorplacement(cfg, headshape);
-
 We use the same code as before to plot the headshape, helmet and sensors.
 
     figure
@@ -271,7 +262,6 @@ We use the same code as before to plot the headshape, helmet and sensors.
     ft_plot_mesh(sensor, 'facecolor', 'r', 'facealpha', 1, 'edgecolor', 'none');
     ft_plot_mesh(holder, 'facecolor', 'g', 'facealpha', 1, 'edgecolor', 'none');
     % ft_plot_mesh(hole, 'facecolor', 'b', 'facealpha', 0.5, 'edgecolor', 'none');
-    % ft_plot_mesh(padding, 'facecolor', 'm', 'facealpha', 0.5, 'edgecolor', 'none');
     ft_headlight
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/flattenedspherical3.png" width="600" %}
@@ -296,8 +286,6 @@ Again we write the translated and rotated sensor positions to STL files.
         ft_write_headshape(filename, holder(i), 'fileformat', 'stl');
         filename = sprintf('flattenedspherical-hole-%s.stl', chansel{i});
         ft_write_headshape(filename, hole(i), 'fileformat', 'stl');
-        filename = sprintf('flattenedspherical-padding-%s.stl', chansel{i});
-        ft_write_headshape(filename, padding(i), 'fileformat', 'stl');
     end
 
 In part 4 of this tutorial we will explain how to combine the different STL files into the final helmet design.
@@ -523,9 +511,6 @@ We take a subset of 19 electrode positions and use those to position the STL mod
     cfg.template = 'fieldline_hole.stl';
     [tmpcfg, hole] = ft_sensorplacement(cfg, headshape);
 
-    cfg.template = 'fieldline_padding.stl';
-    [tmpcfg, hole] = ft_sensorplacement(cfg, headshape);
-
 We can plot the head with the outside of the helmet and all STL objects in one figure to check their spatial alignment.
 
     figure
@@ -534,7 +519,6 @@ We can plot the head with the outside of the helmet and all STL objects in one f
     ft_plot_mesh(sensor, 'facecolor', 'r', 'facealpha', 1, 'edgecolor', 'none');
     ft_plot_mesh(holder, 'facecolor', 'g', 'facealpha', 1, 'edgecolor', 'none');
     % ft_plot_mesh(hole, 'facecolor', 'b', 'facealpha', 0.5, 'edgecolor', 'none');
-    % ft_plot_mesh(padding, 'facecolor', 'm', 'facealpha', 0.5, 'edgecolor', 'none');
     ft_headlight
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/individual12.png" width="600" %}
@@ -551,15 +535,13 @@ If we are (for now) happy with the sensor distribution, we can export all geomet
     ft_write_headshape('individual/helmet-outside.stl', outside, 'fileformat', 'stl');
 
     for i=1:numel(sensor)
-    disp(chansel{i});
+        disp(chansel{i});
         filename = sprintf('individual/sensor-%s.stl', chansel{i});
         ft_write_headshape(filename, sensor(i), 'fileformat', 'stl');
         filename = sprintf('individual/holder-%s.stl', chansel{i});
         ft_write_headshape(filename, holder(i), 'fileformat', 'stl');
         filename = sprintf('individual/hole-%s.stl', chansel{i});
         ft_write_headshape(filename, hole(i), 'fileformat', 'stl');
-        filename = sprintf('individual/padding-%s.stl', chansel{i});
-        ft_write_headshape(filename, padding(i), 'fileformat', 'stl');
     end
 
 In part 4 of this tutorial we will explain how to combine the different STL files into the final helmet design.
@@ -1126,13 +1108,9 @@ You can use the following piece of code to identify which of the sensors needs t
 
 ## Part 4 - putting the helmet design together
 
-Throughout this tutorial we are using [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/), which is the software we are most familiar with. You can sign up as a student or educator and get an educational license for free, or you can sign up for a free personal license. However, you can also use [SolidWorks](https://www.solidworks.com), [FreeCAD](https://www.freecad.org), [Blender](https://www.blender.org), or other 3D design software. The required characteristics of the software are that it should be able to read and write STL files, and that it should be able to combine different geometries by means of (Boolean) addition and subtraction. For example, we have the STL file of the basic helmet shape from an MRI and the software should be able to cut off the lower part to accommodate the face, ears and neck. Furthermore, it should be able to add some material from the padding STL file and remove material based on the hole STL file.
+Throughout this tutorial we are using [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/), which is the software we are most familiar with. You can sign up as a student or educator and get an educational license for free, or you can sign up for a free personal license. However, you can also use [SolidWorks](https://www.solidworks.com), [FreeCAD](https://www.freecad.org), [Blender](https://www.blender.org), or other 3D design software. The required characteristics of the software are that it should be able to read and write STL files, and that it should be able to combine different geometries by means of (Boolean) addition and subtraction. For example, we have the STL file of the basic helmet shape from an MRI and the software should be able to cut off the lower part to accommodate the face, ears and neck. Furthermore, it should be able to remove material based on the hole STL file.
 
-{% include markup/green %}
-The padding is an STL file that is used to make the helmet locally thicker or to give it more "body" at the location where the sensor holder needs to be glued in. This is needed if you have a thin and lightweight helmet shell and if the sensor holder is placed somewhere with a lot of curvature. The padding will be mainly fall inside the helmet and will largely be cut away by the hole STL file.
-{% include markup/end %}
-
-In Fusion you start with importing the STL files for the inside and outside of the helmet, the hole, the sensor holder and the sensor itself. Optionally you should also import the STL file for the padding. In the spherical and flattened sphere examples above we started with a helmet that was designed in Fusion, so importing the inside and outside helmet surface only applies to the individual MRI and population-based headshape derived helmets.
+In Fusion you start with importing the STL files for the inside and outside of the helmet, the hole, the sensor holder and the sensor itself. In the spherical and flattened sphere examples above we started with a helmet that was designed in Fusion, so importing the inside and outside helmet surface only applies to the individual MRI and population-based headshape derived helmets.
 
 You can use the STL files that you created yourself, or the ones that we have shared on the [download server](https://download.fieldtriptoolbox.org/tutorial/opm_helmet_design/). It can help to get a quick overview of all the STL files by using 3D visualisation software like [MeshLab](https://www.meshlab.net).
 
@@ -1154,15 +1132,17 @@ Once you have the helmet, you are at the same level as where we started with the
 
 ### Cutting holes for the sensor holders
 
-Using the "combine" tool you can combine objects as if you are adding them or subtracting them from each other. So we select the helmet shape and use the "combine" tool to **add** the padding to the helmet, and subsequently use the "combine" tool to **subtract** the solid representing the hole from the helmet.
+Using the "combine" tool you can combine objects as if you are adding them or subtracting them from each other. So we select the helmet shape and use the "combine" tool to **subtract** the solid representing the hole from the helmet.
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/fusion.gif" %}
-
-Adding the padding has no effect for the spherical example here, as the helmet is 10 mm thick. If you imagine the helmet being much thinner (and hence lighter) and also strongly curved, the flat cutout of the sensor holder could result a hole with not enough surface where the helmet touches the sensor holder. In that case the padding object adds a bit of "meat", ensuring that the hole is well defined and that the sensor holder can be glued properly into the helmet.
 
 The sensor holder and the sensor itself are actually not needed, since we don't combine them with the helmet in the same 3D model. We only use them here for visual inspection.
 
 The result is a 3D model for the helmet with the holes that fit the sensor holders.
+
+{% include markup/green %}
+For thin and/or strongly curved helmets, it can be helpful to add padding around the sensor holders. This is explained in the [OPM helmet padding](/example/other/opm_helmetpadding) example.
+{% include markup/end %}
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/fusion_spherical.png" %}
 
