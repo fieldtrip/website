@@ -1,6 +1,6 @@
 ---
 title: Designing an OPM helmet with a straight opening at the bottom 
-tags: [opm, fieldline, mag4health, cerca, quspin]
+tags: [opm, helmet, fieldline, mag4health, cerca, quspin]
 category: example
 ---
 

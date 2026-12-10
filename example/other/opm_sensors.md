@@ -1,6 +1,6 @@
 ---
 title: Designing 3D-printed helmets for different OPM sensor types 
-tags: [opm, fieldline, mag4health, cerca, quspin]
+tags: [opm, helmet, fieldline, mag4health, cerca, quspin]
 category: example
 ---
 

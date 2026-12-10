@@ -1,7 +1,7 @@
 ---
 title: Designing a custom 3D-printed OPM helmet
 category: tutorial
-tags: [opm]
+tags: [opm, helmet]
 weight: 55
 ---
 
