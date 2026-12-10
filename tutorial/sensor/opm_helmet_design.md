@@ -13,6 +13,17 @@ The flexible OPM sensor placement opens the door for a range of novel experiment
 
 This tutorial aims to design OPM arrays with relatively uniform whole-head coverage. It does not include forward simulations of how a hypothetical dipole in the brain is visible on the OPM sensor array, and also does not cover how to place (a limited set of) OPMs to specifically target activity in a particular brain area. Furthermore, this tutorial will not discuss how OPM recordings are processed.
 
+{% include markup/yellow %}
+This tutorial (as most others) only gives a didactical introduction, and the parameters used in this tutorial are not neccessarily the ones you should use for your actual helmets. For example, an airgap of 2 mm is probably too large if your participant has short, thin, and straight hair.  The helmets also don't have to be 10 mm thick; in our experience it is fine to work with a 3 mm shell.
+
+The following examples follow up on this tutorial and implement some improvements to the design principles that are outlined here.
+
+{% include seealso category="example" tag1="helmet" %}
+
+Following the first draft design of your helmet, you should follow up these examples to make a helmet that also works in practice.
+
+{% include markup/end %}
+
 ## Background
 
 OPMs differ in size, depending on the manufacturer, but in general can be conceived as a rectangular box with a cable attached. For the FieldLine system, for example, the individual sensors are 15x13x35 mm. The OPMs are placed in holders which can in principle be mounted on a flexible cap just like EEG electrodes, but this comes with the potential disadvantage that the sensor orientations are not fixed and might vary depending on the head orientation and movements. With a rigid helmet as demonstrated in this tutorial, the position _and_ orientation of all sensors is well-defined.
@@ -546,9 +557,13 @@ If we are (for now) happy with the sensor distribution, we can export all geomet
 
 In part 4 of this tutorial we will explain how to combine the different STL files into the final helmet design.
 
+{% include markup/green %}
+The helmet that we just designed has a very close fit to the participants head. At the bottom it will curve in a bit, and hence the opening at the bottom is slightly too narrow to fit the upper part of the head. Consequently the participant won't be able to get this design over their head. Since the 3D-printed helmet is quite rigid, it is also not feasible to bend it open to fit it over the head. We have another example page that explains how to deal with this by [designing an OPM helmet with a straight opening at the bottom](/example/other/opm_straighthelmet).
+{% include markup/end %}
+
 ### Individualized based on 3D scan
 
-FIXME for this we need another subject that can be 3D scanned while wearing a swimming cap
+You could also design an individual helmet on the basis of a 3D scan of the participants head, for example while wearing a swimming cap so that the hair is pressed to the scalp and not in the way of the 3D scanner. However, since the meshes that result from a 3D scan often have (smaller and larger) holes, it is likely that the electrode placement procedure (which constructs follows contours over the whole head surface) will not work. The procedure that we recommend is to take an MRI of a template subject, and to process that as before. the head surface of that template MRi can subsequenrtly be spatially aligned and warped so that it fits the 3D scanned surface as good as possible. By applying the same transformation to the inside and outside meshes, you would have all ingredients on basis of which you can use the **[ft_electrodeplacement](/reference/ft_electrodeplacement)** procedure to design the location of the holders and the holes.
 
 ### Adapted to percentile of population
 
@@ -1332,6 +1347,10 @@ Also not covered in this tutorial is how to do the coregistration of the OPM sen
 ### See also these tutorials
 
 {% include seealso category="tutorial" tag1="opm" %}
+
+### See also these examples
+
+{% include seealso category="example" tag1="opm" %}
 
 ### See also these "getting started" pages with vendor specific details
 

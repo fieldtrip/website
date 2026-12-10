@@ -1,6 +1,6 @@
 ---
 title: How to select a subset of OPM sensor positions in the helmet?
-tags: [opm, helmet, fieldline, template]
+tags: [opm, fieldline, template]
 category: example
 redirect_from:
     - /faq/opm_selection/
