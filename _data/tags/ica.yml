@@ -4,6 +4,8 @@
   title: Independent component analysis (ICA) to remove ECG artifacts
 - link: /example/preproc/ica_eog
   title: Independent component analysis (ICA) to remove EOG artifacts
+- link: /example/spectral/freq_component
+  title: Estimate spatial topographies of spectral components
 - link: /faq/matlab/databrowser_crash
   title: The databrowser crashes and destroys the whole MATLAB session, how can I
     resolve this?

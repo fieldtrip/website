@@ -10,6 +10,8 @@
   title: Effects of tapering for power estimates
 - link: /example/spectral/fourier
   title: Fourier analysis of neuronal oscillations and synchronization
+- link: /example/spectral/freq_component
+  title: Estimate spatial topographies of spectral components
 - link: /example/spectral/granger_conditional
   title: Conditional Granger causality in the frequency domain
 - link: /example/spectral/phase_reset

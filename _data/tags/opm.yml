@@ -1,8 +1,9 @@
+- link: /example/other/opm_helmetpadding
+  title: Adding padding around OPM sensor holders
 - link: /example/other/opm_selection
-  title: How to select a subset of OPM sensor positions from the 144 slots in the
-    FieldLine smart helmet?
+  title: How to select a subset of OPM sensor positions in the helmet?
 - link: /example/other/opm_sensors
-  title: Designing 3D printed helmets for different OPM sensor types
+  title: Designing 3D-printed helmets for different OPM sensor types
 - link: /example/other/opm_straighthelmet
   title: Designing an OPM helmet with a straight opening at the bottom
 - link: /example/source/phantom_topographies
@@ -24,7 +25,7 @@
 - link: /tutorial/preproc/denoising_opm
   title: Denoising OPM data
 - link: /tutorial/sensor/opm_helmet_design
-  title: Designing a custom 3D printed OPM helmet
+  title: Designing a custom 3D-printed OPM helmet
 - link: /tutorial/sensor/preprocessing_opm
   title: Preprocessing of OPM data
 - link: /tutorial/source/coregistration_opm

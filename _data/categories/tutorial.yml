@@ -59,7 +59,7 @@
 - link: /tutorial/sensor/eventrelatedaveraging
   title: Event-related averaging and MEG planar gradient
 - link: /tutorial/sensor/opm_helmet_design
-  title: Designing a custom 3D printed OPM helmet
+  title: Designing a custom 3D-printed OPM helmet
 - link: /tutorial/sensor/preprocessing
   title: Preprocessing and event-related activity in combined MEG/EEG data
 - link: /tutorial/sensor/preprocessing_erp

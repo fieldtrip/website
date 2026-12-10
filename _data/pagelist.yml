@@ -409,7 +409,7 @@
     - title: Dealing with the geometry of the forward model
       link: /development/project/fwdarch2/
       nav_order: 0
-    - title: Designing a custom 3D printed OPM helmet
+    - title: Designing a custom 3D-printed OPM helmet
       link: /development/project/opm_helmet_design/
       nav_order: 0
     - title: Developing the documentation of the source reconstruction methods
@@ -941,6 +941,9 @@
     - title: Effects of tapering for power estimates
       link: /example/spectral/effects_of_tapering/
       nav_order: 0
+    - title: Estimate spatial topographies of spectral components
+      link: /example/spectral/freq_component/
+      nav_order: 0
     - title: Fitting oscillations and one-over-F (FOOOF)
       link: /example/spectral/fooof/
       nav_order: 0
@@ -999,6 +1002,9 @@
     link: /example/other/
     nav_order: 0
     pagelist:
+    - title: Adding padding around OPM sensor holders
+      link: /example/other/opm_helmetpadding/
+      nav_order: 0
     - title: BIDS - the brain imaging data structure
       link: /example/other/bids/
       nav_order: 0
@@ -1038,7 +1044,7 @@
     - title: Correlation analysis of fMRI data
       link: /example/other/fmri_correlationanalysis/
       nav_order: 0
-    - title: Designing 3D printed helmets for different OPM sensor types
+    - title: Designing 3D-printed helmets for different OPM sensor types
       link: /example/other/opm_sensors/
       nav_order: 0
     - title: Designing an OPM helmet with a straight opening at the bottom
@@ -1053,8 +1059,7 @@
     - title: How to import data from MNE-Python and FreeSurfer
       link: /example/other/import_mne/
       nav_order: 0
-    - title: How to select a subset of OPM sensor positions from the 144 slots in
-        the FieldLine smart helmet?
+    - title: How to select a subset of OPM sensor positions in the helmet?
       link: /example/other/opm_selection/
       nav_order: 0
     - title: How to use ft_checkconfig
@@ -2682,7 +2687,7 @@
     link: /tutorial/sensor/
     nav_order: 0
     pagelist:
-    - title: Designing a custom 3D printed OPM helmet
+    - title: Designing a custom 3D-printed OPM helmet
       link: /tutorial/sensor/opm_helmet_design/
       nav_order: 0
     - title: Event-related averaging and MEG planar gradient
