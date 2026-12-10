@@ -1,10 +1,10 @@
 ---
-title: Designing 3D printed helmets for different OPM sensor types 
+title: Designing 3D-printed helmets for different OPM sensor types 
 tags: [opm, fieldline, mag4health, cerca, quspin]
 category: example
 ---
 
-This example shows how to design a 3D printed helmet with different OPM sensor types. The initial part deals with reading the helmet design and distributing the sensors. This is the same as the tutorial for [designing a custom 3D printed OPM helmet](/tutorial/sensor/opm_helmet_design). The second part shows how to distribute the sensor holders (and holes) over the helmet.
+This example shows how to design a 3D-printed helmet with different OPM sensor types. The initial part deals with reading the helmet design and distributing the sensors. This is the same as the tutorial for [designing a custom 3D printed-OPM helmet](/tutorial/sensor/opm_helmet_design). The second part shows how to distribute the sensor holders (and holes) over the helmet.
 
 The STL files used in this example are available from our [download server](https://download.fieldtriptoolbox.org/tutorial/opm_helmet_design/).
 

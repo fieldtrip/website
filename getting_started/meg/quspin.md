@@ -68,7 +68,7 @@ These can be averaged and plotted.
 
 ### Data in the .fif format
 
-The initial data is recorded in the .lvm format, and can be converted to the generic .fif format using scripts provided by QuSpin. In this conversion process the sensor information can be added, either by the sensor positions and orientations being known - given the 3D printed helmet that was used during recording - or using the HALO system.
+The initial data is recorded in the .lvm format, and can be converted to the generic .fif format using scripts provided by QuSpin. In this conversion process the sensor information can be added, either by the sensor positions and orientations being known - given the 3D-printed helmet that was used during recording - or using the HALO system.
 
 Processing the data in `.fif` format is not so different from the `.lvm` format, except that the data is much faster to read and that triggers or events are represented slightly differently.
 

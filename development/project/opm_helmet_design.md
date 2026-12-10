@@ -1,5 +1,5 @@
 ---
-title: Designing a custom 3D printed OPM helmet
+title: Designing a custom 3D-printed OPM helmet
 ---
 
 {% include /shared/development/warning.md %}

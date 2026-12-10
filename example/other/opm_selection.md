@@ -1,5 +1,5 @@
 ---
-title: How to select a subset of OPM sensor positions from the 144 slots in the FieldLine smart helmet?
+title: How to select a subset of OPM sensor positions in the helmet?
 tags: [opm, fieldline, template]
 category: example
 redirect_from:
@@ -59,7 +59,7 @@ We recommend placing at least 5 OPM sensors evenly spaced around the head to kee
 
 ## Graphical selection of sensor slots
 
-As demonstrated in the [OPM helmet design](/tutorial/sensor/opm_helmet_design) tutorial, the **[ft_sensorplacement](/reference/ft_sensorplacement)** function can distribute sensors on a 3D printed helmet design. In addition, it returns a 3D model of all sensor positions. This allows us to visualize the sensors with their full spatial extent, and using **[ft_electrodeselection](/reference/ft_electrodeselection)** we can subsequently make a selection.
+As demonstrated in the [OPM helmet design](/tutorial/sensor/opm_helmet_design) tutorial, the **[ft_sensorplacement](/reference/ft_sensorplacement)** function can distribute sensors on a 3D-printed helmet design. In addition, it returns a 3D model of all sensor positions. This allows us to visualize the sensors with their full spatial extent, and using **[ft_electrodeselection](/reference/ft_electrodeselection)** we can subsequently make a selection.
 
 We trick **[ft_sensorplacement](/reference/ft_sensorplacement)** into using our predefined OPM sensor locations from the template helmet as electrode positions. On each electrode position, it will place an OPM sensor (and the 3D model).
 

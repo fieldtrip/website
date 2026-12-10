@@ -47,7 +47,7 @@ This tutorial describes different ways to achieve coregistration:
 - Using head localization coils, where the location of the coils on the head is known, and the location of the coils relative to the sensors can be calculated.
 - Using an optical 3D scan of the head and helmet, and aligning this with an anatomical MRI and template sensor positions.
 - Using sensor-depth information from the FieldLine smart helmet as a proxy for the head surface.
-- Using individually designed 3D printed helmets
+- Using individually designed 3D-printed helmets
 
 Procedural outlines of each of the examples are provided in more detail below.
 
@@ -688,9 +688,9 @@ _This is specific for the FieldLine smart helmet._
 
 More info to follow: stay tuned!
 
-## Coregistration of individually designed 3D printed helmets
+## Coregistration of individually designed 3D-printed helmets
 
-The coregistration of individually designed 3D printed helmets is mostly done during the design phase, as the helmet is designed around a geometrical model of the head surface.
+The coregistration of individually designed 3D-printed helmets is mostly done during the design phase, as the helmet is designed around a geometrical model of the head surface.
 
 The procedure for this consists of the following steps:
 

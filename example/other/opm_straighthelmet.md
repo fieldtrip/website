@@ -8,7 +8,7 @@ If you design an OPM helmet on the basis of an individual MRI, you can end up wi
 
 The following example code provides a solution by modifying the segmentation such that it extends in a straight direction towards the bottom. This results in a helmet with an opening at the bottom that is as wide as the widest point of the head.
 
-This example follows the same design principle as the tutorial for [designing a custom 3D printed OPM helmet](/tutorial/sensor/opm_helmet_design). The anatomical MRI used in this example is available from our [download server](https://download.fieldtriptoolbox.org/tutorial/opm_helmet_design/).
+This example follows the same design principle as the tutorial for [designing a custom 3D-printed OPM helmet](/tutorial/sensor/opm_helmet_design). The anatomical MRI used in this example is available from our [download server](https://download.fieldtriptoolbox.org/tutorial/opm_helmet_design/).
 
     % read the anatomical MRI
     mri = ft_read_mri('individual.nii');
@@ -148,4 +148,4 @@ This example follows the same design principle as the tutorial for [designing a 
 {% include image src="/assets/img/example/opm_straighthelmet/figure3.png" width="600" %}
 {% include image src="/assets/img/example/opm_straighthelmet/figure4.png" width="600" %}
 
-Following this, you would continue with the placement of the electrodes and OPM sensors on the modified headshape as in the tutorial on [designing a custom 3D printed OPM helmet](/tutorial/sensor/opm_helmet_design).
+Following this, you would continue with the placement of the electrodes and OPM sensors on the modified headshape as in the tutorial on [designing a custom 3D-printed OPM helmet](/tutorial/sensor/opm_helmet_design).
