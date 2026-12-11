@@ -16,7 +16,7 @@ If there is no information listed for a potential workshop below, then we don't 
 We are considering and/or concretely planning to have FieldTrip workshops in
 
 - 2027, Shanghai, China
-- 2027, joint [WIRED](https://wired-icm.org)/[Micmac](https://micmac-workshop.org) workshop - Grenoble, France
+- 2027, [joint WIRED and MicMac workshop](/workshop/wired2027) - Grenoble, France
 
 Previous FieldTrip workshops took place at
 
