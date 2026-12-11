@@ -1666,6 +1666,9 @@
   - title: Toolkit of Cognitive Neuroscience - EEG/MEG
     link: /workshop/toolkit2014/
     nav_order: 0
+  - title: WIRED 2027 - Workshop on Intracranial Recordings in Humans
+    link: /workshop/wired2027/
+    nav_order: 0
   - title: "Workshop in T\xFCbingen on nonparametric statistics and connectivity"
     link: /workshop/tuebingen2013/
     nav_order: 0
