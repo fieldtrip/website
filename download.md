@@ -3,7 +3,7 @@ title: Download the FieldTrip toolbox
 tags: [download]
 ---
 
-You can download the FieldTrip toolbox [here](/download.php).
+You can download the FieldTrip toolbox from our [download server](https://download.fieldtriptoolbox.org) or from [GitHub](/https://github.com/fieldtrip/fieldtrip/tags).
 
 Prior to downloading, you might want to check whether your computer meets the [MATLAB requirements](/faq/matlab/requirements).
 
