@@ -20,13 +20,13 @@ The layout is a MATLAB structure with the following elements
 
 You should note that the 2D channel layout for plotting deals with channels, which are not always identical to sensors or electrodes. For example, MEG sensors can have a considerable spatial extent. In the case of EEG you could record the HEOG by placing two _electrodes_ on the left and right side of the eyes. The HEOG _channel_ however is conceptually not located at either one of those electrode locations, but rather "between" those electrodes. You may choose to plot it in between the two electrodes, but also somewhere else in the layout and hence in your figure.
 
-Furthermore, it can happen that multiple channels  technically share the same sensor location, for example with the two planar gradiometers and the magnetometers of the Neuromag MEG system, or with the radial and tangential magnetometers of some OPM systems. To distinguish them in the multiplot display, some offset is needed between them. For a correct topographic interpolation, the different channels should be in separate layouts, which can then be combined in a single figure using **[ft_appendlayout](/reference/ft_appendlayout)** (see below for examples).
+Furthermore, it can happen that multiple channels  technically share the same sensor location, for example with the two planar gradiometers and the magnetometers of the Neuromag MEG system, or with the radial and tangential magnetometers of some OPM systems. To distinguish them in the multiplot display, some offset is needed between them. For a correct topographic interpolation, the different channels should be in separate layouts, which can then be combined in a single figure using **[ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m)** (see below for examples).
 
 Finally, there are cases where you _do_ want different channels to overlap exactly in the layout, for example if you want to make a multiplot with fNIRS oxyhemoglobin and deoxyhemoglobin channels on the same place (using different colors to distinguish them).
 
 ## Constructing a layout
 
-Many of the FieldTrip plotting functions use a 2D layout of the channels for plotting. The layout is a schematic 2D representation for displaying the data on the computer screen or in print on paper. The layout results from **[ft_prepare_layout](/reference/ft_prepare_layout)** and can be constructed from
+Many of the FieldTrip plotting functions use a 2D layout of the channels for plotting. The layout is a schematic 2D representation for displaying the data on the computer screen or in print on paper. The layout results from **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** and can be constructed from
 
 - the position of the sensor positions in 3D space
 - an existing (template) layout on disk
@@ -55,7 +55,7 @@ Sometimes a schematic layout is more convenient, since it "flattens" the head an
 
 Since MEG sensors are in generally fixed in a rigid helmet inside the dewar, and since the arrangement of sensors is the same for all MEG systems of the same type (e.g., CTT275, Neuromag306), it is not common to construct individual-subject MEG layouts. Instead, most people will simply use one of the [template layouts](/template/layout).
 
-For future [OPM-based MEG systems](https://dx.doi.org/10.1038/nature26147) it is more likely that MEG sensor layouts will differ from one subject to another subject. Constructing 2D layouts for OPM based systems can be done similar to the way that they are constructed for EEG systems. If you have the 3D description of the MEG sensors, you can also specify that as `cfg.grad` into **[ft_prepare_layout](/reference/ft_prepare_layout)** to make a 3D layout.
+For future [OPM-based MEG systems](https://dx.doi.org/10.1038/nature26147) it is more likely that MEG sensor layouts will differ from one subject to another subject. Constructing 2D layouts for OPM based systems can be done similar to the way that they are constructed for EEG systems. If you have the 3D description of the MEG sensors, you can also specify that as `cfg.grad` into **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** to make a 3D layout.
 
 ### Creating a layout from sensor positions
 
@@ -163,7 +163,7 @@ Many labs use identical (or very similar) EEG caps. Consequently, the [template]
 
 ### Creating a layout from 3D electrode positions
 
-If you have recorded electrode positions, you can use the **[ft_prepare_layout](/reference/ft_prepare_layout)** function to make a layout by projecting the electrodes on the 2D plane.
+If you have recorded electrode positions, you can use the **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** function to make a layout by projecting the electrodes on the 2D plane.
 
 ### Creating a layout from an image
 
@@ -171,7 +171,7 @@ You can also make a layout based on a bitmap image with the electrode arrangemen
 
 {% include image src="/assets/img/tutorial/layout/figure4.gif" width="400" %}
 
-You can specify cfg.image in **[ft_prepare_layout](/reference/ft_prepare_layout)** and subsequently click on the location of each electrode. After specifying each electrode location, you'll be asked to specify the outlines of the head (i.e. the circle around the head, the nose and ears and optionally some lines representing other important landmarks). Finally you will have to specify the mask for the topographic interpolation, this is the same circle around the head (without ears and nose).
+You can specify cfg.image in **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** and subsequently click on the location of each electrode. After specifying each electrode location, you'll be asked to specify the outlines of the head (i.e. the circle around the head, the nose and ears and optionally some lines representing other important landmarks). Finally you will have to specify the mask for the topographic interpolation, this is the same circle around the head (without ears and nose).
 
     cfg = [];
     cfg.image = 'easycap_m10_equidistant61chan.gif';
@@ -195,7 +195,7 @@ The placement of iEEG electrodes differs from one patient to the next patient. I
 
 {% include image src="/assets/img/tutorial/layout/figure5.png" width="400" %}
 
-As in the EEG case, you can specify cfg.image in **[ft_prepare_layout](/reference/ft_prepare_layout)** and subsequently click on the location of each electrode. Instead of specifying the complete outline of the head as we usually do in EEG (as a circle), you may want to identify other important landmarks such as the major sulci and the outline of the trepanation.
+As in the EEG case, you can specify cfg.image in **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** and subsequently click on the location of each electrode. Instead of specifying the complete outline of the head as we usually do in EEG (as a circle), you may want to identify other important landmarks such as the major sulci and the outline of the trepanation.
 
 You can also specify the mask for the topographic interpolation. If you have a large trepanation with multiple smaller grids without coverage in-between, you probably want to make a mask for the topographic interpolation around each grid, to avoid the ECoG potential from being interpolated in the gaps between the grids.
 
@@ -203,7 +203,7 @@ You can also specify the mask for the topographic interpolation. If you have a l
     cfg.image = 'dalal_ecog.png';
     layout_ecog = ft_prepare_layout(cfg);
 
-After creating the layout, you should check and/or manually assign the correct name of the channel labels in the label cell-array. Furthermore, you can place the SCALE and COMNT locations at a convenient place in the figure and modify the width and height of the boxes that are used for multiplotting. You can use **[ft_layoutplot](/reference/ft_layoutplot)** for a visual inspection of the complete layout.
+After creating the layout, you should check and/or manually assign the correct name of the channel labels in the label cell-array. Furthermore, you can place the SCALE and COMNT locations at a convenient place in the figure and modify the width and height of the boxes that are used for multiplotting. You can use **[ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m)** for a visual inspection of the complete layout.
 
     cfg = [];
     cfg.layout = layout_ecog;   % this is the layout structure that you created before
@@ -234,7 +234,7 @@ The advantage of the MATLAB file over the ASCII file, is that the MATLAB file ca
 
 ### Creating a schematic iEEG layout
 
-Sometimes you want to construct an iEEG layout prior to doing the full anatomical pipeline, e.g., to check the iEEG data quality and/or whether the expected experimental effects are present in the functional data. You can use **[ft_prepare_layout](/reference/ft_prepare_layout)** in combination with the **[ft_appendlayout](/reference/ft_appendlayout)** function.
+Sometimes you want to construct an iEEG layout prior to doing the full anatomical pipeline, e.g., to check the iEEG data quality and/or whether the expected experimental effects are present in the functional data. You can use **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** in combination with the **[ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m)** function.
 
 A schematic layout can also be convenient, since it "flattens" the head and allows to see all channels better. Furthermore, for sEEG shafts it can be difficult to come up with a geometrically accurate representation of the electrode contacts in 2D space.
 
@@ -286,7 +286,7 @@ In the same way you can make layouts for all other shafts
 
 {% include image src="/assets/img/tutorial/layout/figure8.png" width="400" %}
 
-You can combine the layouts using **[ft_appendlayout](/reference/ft_appendlayout)** like this
+You can combine the layouts using **[ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m)** like this
 
     cfg = [];
     layoutL = ft_appendlayout(cfg, layoutLAM, layoutLHH, layoutLTH);
@@ -384,7 +384,7 @@ The topographic interpretation of the color-coded interpolated values on the ECo
 
 FieldTrip does not include specific template layouts for LFP or spike data. However, the functionality that is available for sEEG probes (see above) can also be used for laminar probes, and the functionality for ECoG grids (see above) can be used for regular NxM arrangemnents of electrodes that are more common in silicon probes like the Utah array.
 
-For regular arragements the following options for `cfg.layout`  in **[ft_prepare_layout](/reference/ft_prepare_layout)** can be used:
+For regular arragements the following options for `cfg.layout`  in **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** can be used:
 
 - 'ordered'    will give you a NxN ordered layout
 - 'vertical'   will give you a Nx1 ordered layout
@@ -396,19 +396,19 @@ See also the [probeinterface](https://probeinterface.readthedocs.io) Python pack
 
 ## Functions that make use of a 2D layout for visualization
 
-Layouts that are constructed (or read from disk) using **[ft_prepare_layout](/reference/ft_prepare_layout)** are subsequently used in all 2D plotting functions in FieldTrip:
+Layouts that are constructed (or read from disk) using **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** are subsequently used in all 2D plotting functions in FieldTrip:
 
-- **[ft_multiplotER](/reference/ft_multiplotER)**
-- **[ft_multiplotTFR](/reference/ft_multiplotTFR)**
-- **[ft_topoplotER](/reference/ft_topoplotER)**
-- **[ft_topoplotTFR](/reference/ft_topoplotTFR)**
-- **[ft_movieplotER](/reference/ft_movieplotER)**
-- **[ft_movieplotTFR](/reference/ft_movieplotTFR)**
-- **[ft_databrowser](/reference/ft_databrowser)**
-- **[ft_neighbourplot](/reference/ft_neighbourplot)**
-- **[ft_layoutplot](/reference/ft_layoutplot)**
+- **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)**
+- **[ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)**
+- **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**
+- **[ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)**
+- **[ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m)**
+- **[ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m)**
+- **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**
+- **[ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m)**
+- **[ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m)**
 
-Furthermore, the **[ft_prepare_neighbours](/reference/ft_prepare_neighbours)** function allows you to specify a channel layout to determine neighboring channels. Note that it is more accurate to determine neighbors from the 3D representation of the channel positions, so you should only use the 2D layout if you don't have actual 3D channel positions.
+Furthermore, the **[ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m)** function allows you to specify a channel layout to determine neighboring channels. Note that it is more accurate to determine neighbors from the 3D representation of the channel positions, so you should only use the 2D layout if you don't have actual 3D channel positions.
 
 ## The format of layout files
 

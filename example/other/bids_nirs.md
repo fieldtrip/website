@@ -14,7 +14,7 @@ NIRS is part of the [BIDS standard](https://bids-specification.readthedocs.io/en
 
 Artinis is a company specialized in NIRS that is located close to Nijmegen, and hence at the Donders we regularly have shared projects with them. Artinis makes large laser-based, but also diode-based wearable NIRS systems.
 
-The windows software that comes with the Arinis system is called "Oxysoft" and it writes data in the proprietary `.oxy3` or `.oxy4` formats. Although the file format is not open, FieldTrip has reading functions for it (as pre-compiled MATLAB code) in the `external/artinis` folder, which are automatically called by the normal reading functions and **[ft_preprocessing](/reference/ft_preprocessing)**. A peculiarity of the Artinis data format is that you always have to provide an extra file called `optodetemplates.xml` with the data. That XML file (used in Oxysoft) contains additional header information about the measurement setup, including the optode and channel configuration and template optode locations for display on screen.
+The windows software that comes with the Arinis system is called "Oxysoft" and it writes data in the proprietary `.oxy3` or `.oxy4` formats. Although the file format is not open, FieldTrip has reading functions for it (as pre-compiled MATLAB code) in the `external/artinis` folder, which are automatically called by the normal reading functions and **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**. A peculiarity of the Artinis data format is that you always have to provide an extra file called `optodetemplates.xml` with the data. That XML file (used in Oxysoft) contains additional header information about the measurement setup, including the optode and channel configuration and template optode locations for display on screen.
 
 ### Example
 
@@ -86,7 +86,7 @@ which will return the channel names as `'Rx-Tx'` according to the Artinis standa
 
 ## Homer
 
-Homer is MATLAB-based software for the analysis of NIRS and is developed by researchers in the [lab](http://cbs.unix.fas.harvard.edu/science/core-facilities/neuroimaging/facilities/nirs-lab) of David Boas. If you have used Homer to import your data, you can use **[data2bids](/reference/data2bids)** to convert the `.nirs` files to SNIRF and to organize them according to BIDS.
+Homer is MATLAB-based software for the analysis of NIRS and is developed by researchers in the [lab](http://cbs.unix.fas.harvard.edu/science/core-facilities/neuroimaging/facilities/nirs-lab) of David Boas. If you have used Homer to import your data, you can use **[data2bids](https://github.com/fieldtrip/fieldtrip/blob/master/data2bids.m)** to convert the `.nirs` files to SNIRF and to organize them according to BIDS.
 
 ### Example
 
@@ -138,11 +138,11 @@ The complete original dataset is available from Mendeley, a subset of the raw da
 
 ## SNIRF
 
-It can also be that you already have your data converted to the SNIRF format, but that the directory organization and the sidecar files with the metadata are not according to BIDS. In that case you can also use the **[data2bids](/reference/data2bids)** function.
+It can also be that you already have your data converted to the SNIRF format, but that the directory organization and the sidecar files with the metadata are not according to BIDS. In that case you can also use the **[data2bids](https://github.com/fieldtrip/fieldtrip/blob/master/data2bids.m)** function.
 
 ### Example
 
-In this example we will reuse the files that we have converted from Artinis format to SNIRF format in an earlier step. You can use **[data2bids](/reference/data2bids)** for that conversion, or **[ft_write_data](/reference/fileio/ft_write_data)**, but also Artinis' `oxysoft2matlab` toolbox.
+In this example we will reuse the files that we have converted from Artinis format to SNIRF format in an earlier step. You can use **[data2bids](https://github.com/fieldtrip/fieldtrip/blob/master/data2bids.m)** for that conversion, or **[ft_write_data](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_write_data.m)**, but also Artinis' `oxysoft2matlab` toolbox.
 
 The raw data is available on our download server, together with the script to convert the data to BIDS and the resulting BIDS dataset. You can find all three [here](https://download.fieldtriptoolbox.org/example/bids_nirs/snirf/).
 

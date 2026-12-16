@@ -7,3364 +7,3364 @@ tags: [cfg]
 
 A detailed description of each function is available in the [reference documentation](/reference).
 
-**cfg.TR** - [ft_realtime_fmriproxy](/reference/realtime/example/ft_realtime_fmriproxy)  
+**cfg.TR** - [ft_realtime_fmriproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriproxy.m)  
 
 
 ## A 
 
-**cfg.absdiff** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.absdiff** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.absnoise** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.absnoise** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.accuracy_green** - [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.accuracy_green** - [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.accuracy_orange** - [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.accuracy_orange** - [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.acquisition** - [ft_realtime_neuralynxproxy](/reference/realtime/example/ft_realtime_neuralynxproxy)  
+**cfg.acquisition** - [ft_realtime_neuralynxproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_neuralynxproxy.m)  
 
 
-**cfg.align** - [ft_appendlayout](/reference/ft_appendlayout), [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform)  
+**cfg.align** - [ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m), [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m)  
 
 
-**cfg.allowoverlap** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.allowoverlap** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.alpha** - [ft_clusterplot](/reference/ft_clusterplot), [ft_sliceinterp](/reference/ft_sliceinterp), [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo), [ft_statistics_stats](/reference/ft_statistics_stats)  
+**cfg.alpha** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m), [ft_statistics_stats](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_stats.m)  
 
 
-**cfg.alphaparam** - [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.alphaparam** - [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.amm** - [ft_denoise_amm](/reference/ft_denoise_amm)  
+**cfg.amm** - [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)  
 
 
-**cfg.amm.order_in** - [ft_denoise_amm](/reference/ft_denoise_amm)  
+**cfg.amm.order_in** - [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)  
 
 
-**cfg.amm.order_out** - [ft_denoise_amm](/reference/ft_denoise_amm)  
+**cfg.amm.order_out** - [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)  
 
 
-**cfg.amm.reducerank** - [ft_denoise_amm](/reference/ft_denoise_amm)  
+**cfg.amm.reducerank** - [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)  
 
 
-**cfg.amm.thr** - [ft_denoise_amm](/reference/ft_denoise_amm)  
+**cfg.amm.thr** - [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)  
 
 
-**cfg.ampl** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.ampl** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.anaparameter** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.anaparameter** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.anonymize** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser)  
+**cfg.anonymize** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m)  
 
 
-**cfg.appenddim** - [ft_appendfreq](/reference/ft_appendfreq), [ft_appendtimelock](/reference/ft_appendtimelock)  
+**cfg.appenddim** - [ft_appendfreq](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendfreq.m), [ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m)  
 
 
-**cfg.arrowhead** - [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.arrowhead** - [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.artfctdef.clip.amplthreshold** - [ft_artifact_clip](/reference/ft_artifact_clip)  
+**cfg.artfctdef.clip.amplthreshold** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m)  
 
 
-**cfg.artfctdef.clip.channel** - [ft_artifact_clip](/reference/ft_artifact_clip)  
+**cfg.artfctdef.clip.channel** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m)  
 
 
-**cfg.artfctdef.clip.pretim** - [ft_artifact_clip](/reference/ft_artifact_clip)  
+**cfg.artfctdef.clip.pretim** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m)  
 
 
-**cfg.artfctdef.clip.psttim** - [ft_artifact_clip](/reference/ft_artifact_clip)  
+**cfg.artfctdef.clip.psttim** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m)  
 
 
-**cfg.artfctdef.clip.timethreshold** - [ft_artifact_clip](/reference/ft_artifact_clip)  
+**cfg.artfctdef.clip.timethreshold** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m)  
 
 
-**cfg.artfctdef.crittoilim** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.crittoilim** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.ecg.channel** - [ft_artifact_ecg](/reference/ft_artifact_ecg)  
+**cfg.artfctdef.ecg.channel** - [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m)  
 
 
-**cfg.artfctdef.ecg.cutoff** - [ft_artifact_ecg](/reference/ft_artifact_ecg)  
+**cfg.artfctdef.ecg.cutoff** - [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m)  
 
 
-**cfg.artfctdef.ecg.inspect** - [ft_artifact_ecg](/reference/ft_artifact_ecg)  
+**cfg.artfctdef.ecg.inspect** - [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m)  
 
 
-**cfg.artfctdef.ecg.pretim** - [ft_artifact_ecg](/reference/ft_artifact_ecg)  
+**cfg.artfctdef.ecg.pretim** - [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m)  
 
 
-**cfg.artfctdef.ecg.psttim** - [ft_artifact_ecg](/reference/ft_artifact_ecg)  
+**cfg.artfctdef.ecg.psttim** - [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m)  
 
 
-**cfg.artfctdef.eog.artifact** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.eog.artifact** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.eog.artpadding** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.artpadding** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.bpfilter** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.bpfilter** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.bpfiltord** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.bpfiltord** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.bpfilttype** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.bpfilttype** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.bpfreq** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.bpfreq** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.channel** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.channel** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.cutoff** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.cutoff** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.fltpadding** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.fltpadding** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.hilbert** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.hilbert** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.eog.trlpadding** - [ft_artifact_eog](/reference/ft_artifact_eog)  
+**cfg.artfctdef.eog.trlpadding** - [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)  
 
 
-**cfg.artfctdef.feedback** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.feedback** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.invert** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.invert** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.jump.absdiff** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.absdiff** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.artifact** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.jump.artifact** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.jump.artpadding** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.artpadding** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.channel** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.channel** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.cutoff** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.cutoff** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.fltpadding** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.fltpadding** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.medianfilter** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.medianfilter** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.medianfiltord** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.medianfiltord** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.jump.trlpadding** - [ft_artifact_jump](/reference/ft_artifact_jump)  
+**cfg.artfctdef.jump.trlpadding** - [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)  
 
 
-**cfg.artfctdef.minaccepttim** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.minaccepttim** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.muscle.artifact** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.muscle.artifact** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.muscle.artpadding** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.artpadding** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.boxcar** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.boxcar** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.bpfilter** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.bpfilter** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.bpfiltord** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.bpfiltord** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.bpfilttype** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.bpfilttype** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.bpfreq** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.bpfreq** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.channel** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.channel** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.cutoff** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.cutoff** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.fltpadding** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.fltpadding** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.hilbert** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.hilbert** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.muscle.trlpadding** - [ft_artifact_muscle](/reference/ft_artifact_muscle)  
+**cfg.artfctdef.muscle.trlpadding** - [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)  
 
 
-**cfg.artfctdef.nan.channel** - [ft_artifact_nan](/reference/ft_artifact_nan)  
+**cfg.artfctdef.nan.channel** - [ft_artifact_nan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_nan.m)  
 
 
-**cfg.artfctdef.reject** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.reject** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.threshold.bpfilter** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.bpfilter** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.bpfiltord** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.bpfiltord** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.bpfreq** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.bpfreq** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.channel** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.channel** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.max** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.max** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.min** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.min** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.offset** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.offset** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.threshold.onset** - [ft_artifact_threshold](/reference/ft_artifact_threshold)  
+**cfg.artfctdef.threshold.onset** - [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)  
 
 
-**cfg.artfctdef.tms.artpadding** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.artfctdef.tms.artpadding** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.artfctdef.tms.channel** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.artfctdef.tms.channel** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.artfctdef.tms.cutoff** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.artfctdef.tms.cutoff** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.artfctdef.tms.derivative** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.artfctdef.tms.derivative** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.artfctdef.tms.fltpadding** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.artfctdef.tms.fltpadding** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.artfctdef.tms.trlpadding** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.artfctdef.tms.trlpadding** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.artfctdef.value** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.value** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.visual.artifact** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.visual.artifact** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.xxx.artifact** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.xxx.artifact** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.zvalue.artfctpeak** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.artfctpeak** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.artfctpeakrange** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.artfctpeakrange** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.artifact** - [ft_rejectartifact](/reference/ft_rejectartifact)  
+**cfg.artfctdef.zvalue.artifact** - [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)  
 
 
-**cfg.artfctdef.zvalue.artpadding** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.artpadding** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.baselinewindow** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.baselinewindow** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bpfilter** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bpfilter** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bpfiltord** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bpfiltord** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bpfilttype** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bpfilttype** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bpfreq** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bpfreq** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bsfilter** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bsfilter** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bsfiltord** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bsfiltord** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bsfilttype** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bsfilttype** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.bsfreq** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.bsfreq** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.channel** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.channel** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.cutoff** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.cutoff** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.demean** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.demean** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.detrend** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.detrend** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.dftfilter** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.dftfilter** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.fltpadding** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.fltpadding** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.hilbert** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.hilbert** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.hpfilter** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.hpfilter** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.hpfiltord** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.hpfiltord** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.hpfilttype** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.hpfilttype** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.hpfreq** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.hpfreq** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.interactive** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.interactive** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.keepintermediate** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.keepintermediate** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.lpfilter** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.lpfilter** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.lpfiltord** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.lpfiltord** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.lpfilttype** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.lpfilttype** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.lpfreq** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.lpfreq** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.medianfilter** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.medianfilter** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.medianfiltord** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.medianfiltord** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.rectify** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.rectify** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.trlpadding** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.trlpadding** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artfctdef.zvalue.zscore** - [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.artfctdef.zvalue.zscore** - [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.artifact** - [ft_removetemplateartifact](/reference/ft_removetemplateartifact)  
+**cfg.artifact** - [ft_removetemplateartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_removetemplateartifact.m)  
 
 
-**cfg.artifactcolor** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.artifactcolor** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.aseo.initcomp** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.aseo.initcomp** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.aseo.initlatency** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.aseo.initlatency** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.aseo.jitter** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.aseo.jitter** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.aseo.noiseEstimate** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.aseo.noiseEstimate** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.aseo.numiteration** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.aseo.numiteration** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.aseo.tapsmofrq** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.aseo.tapsmofrq** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.asymmetry** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.asymmetry** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.atlas** - [ft_sourceplot](/reference/ft_sourceplot), [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive), [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.atlas** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m), [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.audiofile** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser)  
+**cfg.audiofile** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m)  
 
 
-**cfg.audiohdr** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser)  
+**cfg.audiohdr** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m)  
 
 
-**cfg.avgoverchan** - [ft_freqstatistics](/reference/ft_freqstatistics), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_timelockstatistics](/reference/ft_timelockstatistics)  
+**cfg.avgoverchan** - [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m)  
 
 
-**cfg.avgoverfreq** - [ft_freqstatistics](/reference/ft_freqstatistics), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.avgoverfreq** - [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.avgovertime** - [ft_freqstatistics](/reference/ft_freqstatistics), [ft_sourceplot](/reference/ft_sourceplot), [ft_timelockstatistics](/reference/ft_timelockstatistics)  
+**cfg.avgovertime** - [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m)  
 
 
-**cfg.axes** - [ft_geometryplot](/reference/ft_geometryplot), [ft_multiplotER](/reference/ft_multiplotER)  
+**cfg.axes** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)  
 
 
-**cfg.axis** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.axis** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.axisfontsize** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.axisfontsize** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.axisfontunits** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.axisfontunits** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
 ## B 
 
-**cfg.backproject** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_megplanar](/reference/ft_megplanar), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.backproject** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.badchannel** - [ft_channelrepair](/reference/ft_channelrepair), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity)  
+**cfg.badchannel** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m)  
 
 
-**cfg.baseline** - [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_freqbaseline](/reference/ft_freqbaseline), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_steadystatesimulation](/reference/ft_steadystatesimulation), [ft_timelockbaseline](/reference/ft_timelockbaseline), [ft_timelocksimulation](/reference/ft_timelocksimulation), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.baseline** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_freqbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqbaseline.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m), [ft_timelockbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockbaseline.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.baselinetype** - [ft_freqbaseline](/reference/ft_freqbaseline), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.baselinetype** - [ft_freqbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqbaseline.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.baselinewindow** - [ft_combineplanar](/reference/ft_combineplanar), [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_preprocessing](/reference/ft_preprocessing), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.baselinewindow** - [ft_combineplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_combineplanar.m), [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.baudrate** - [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.baudrate** - [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.bcifun** - [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_packettimer](/reference/realtime/example/ft_realtime_packettimer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous)  
+**cfg.bcifun** - [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_packettimer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_packettimer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m)  
 
 
-**cfg.begsample** - [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.begsample** - [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.binica.annealdeg** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.annealdeg** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.annealstep** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.annealstep** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.bias** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.bias** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.blocksize** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.blocksize** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.extended** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.extended** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.filenum** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.filenum** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.lrate** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.lrate** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.maxsteps** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.maxsteps** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.momentum** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.momentum** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.pca** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.pca** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.posact** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.posact** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.sphering** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.sphering** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.stop** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.stop** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.verbose** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.verbose** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.binica.weightsin** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.binica.weightsin** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.bins** - [ft_spike_isi](/reference/contrib/spike/ft_spike_isi)  
+**cfg.bins** - [ft_spike_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_isi.m)  
 
 
-**cfg.binsize** - [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr)  
+**cfg.binsize** - [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m)  
 
 
-**cfg.blocksize** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_icabrowser](/reference/contrib/misc/ft_icabrowser), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy), [ft_realtime_modeegproxy](/reference/realtime/example/ft_realtime_modeegproxy), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_sensysproxy](/reference/realtime/example/ft_realtime_sensysproxy), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.blocksize** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m), [ft_realtime_modeegproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_modeegproxy.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_sensysproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_sensysproxy.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.bootstrap** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.bootstrap** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.borderspikes** - [ft_spiketriggeredspectrum_convol](/reference/contrib/spike/ft_spiketriggeredspectrum_convol)  
+**cfg.borderspikes** - [ft_spiketriggeredspectrum_convol](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_convol.m)  
 
 
-**cfg.box** - [ft_layoutplot](/reference/ft_layoutplot), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.box** - [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.boxchannel** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.boxchannel** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.bpfiltdev** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpfiltdev** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bpfiltdf** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpfiltdf** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bpfiltdir** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpfiltdir** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bpfilter** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.bpfilter** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.bpfiltord** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpfiltord** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bpfilttype** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpfilttype** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bpfiltwintype** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpfiltwintype** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bpfreq** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.bpfreq** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.bpinstabilityfix** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bpinstabilityfix** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.brainsmooth** - [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.brainsmooth** - [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.brainthreshold** - [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.brainthreshold** - [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.bsfiltdev** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfiltdev** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfiltdf** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfiltdf** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfiltdir** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfiltdir** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfilter** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfilter** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfiltord** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfiltord** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfilttype** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfilttype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfiltwintype** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfiltwintype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsfreq** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsfreq** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bsinstabilityfix** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.bsinstabilityfix** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.bufferdata** - [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous)  
+**cfg.bufferdata** - [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m)  
 
 
-**cfg.bw** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.bw** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
 ## C 
 
-**cfg.calibration** - [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.calibration** - [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.camlight** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.camlight** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.casesensitive** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.casesensitive** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.center** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.center** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.chanhigh** - [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis)  
+**cfg.chanhigh** - [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m)  
 
 
-**cfg.chanlow** - [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis)  
+**cfg.chanlow** - [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m)  
 
 
-**cfg.channel** - [ft_badchannel](/reference/ft_badchannel), [ft_baddata](/reference/ft_baddata), [ft_badsegment](/reference/ft_badsegment), [ft_channelnormalise](/reference/ft_channelnormalise), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_connectivityanalysis](/reference/ft_connectivityanalysis), [ft_connectivityplot](/reference/ft_connectivityplot), [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_denoise_amm](/reference/ft_denoise_amm), [ft_denoise_dssp](/reference/ft_denoise_dssp), [ft_denoise_hfc](/reference/ft_denoise_hfc), [ft_denoise_pca](/reference/ft_denoise_pca), [ft_denoise_prewhiten](/reference/ft_denoise_prewhiten), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_denoise_sss](/reference/ft_denoise_sss), [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_detect_movement](/reference/ft_detect_movement), [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_electroderealign](/reference/ft_electroderealign), [ft_electrodermalactivity](/reference/ft_electrodermalactivity), [ft_electrodeselection](/reference/ft_electrodeselection), [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_globalmeanfield](/reference/ft_globalmeanfield), [ft_heartrate](/reference/ft_heartrate), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_asaproxy](/reference/realtime/example/ft_realtime_asaproxy), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy), [ft_realtime_neuralynxproxy](/reference/realtime/example/ft_realtime_neuralynxproxy), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_removetemplateartifact](/reference/ft_removetemplateartifact), [ft_respiration](/reference/ft_respiration), [ft_sensorplacement](/reference/ft_sensorplacement), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample), [ft_spikesorting](/reference/contrib/spike/ft_spikesorting), [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting), [ft_spiketriggeredaverage](/reference/contrib/spike/ft_spiketriggeredaverage), [ft_spiketriggeredinterpolation](/reference/contrib/spike/ft_spiketriggeredinterpolation), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_stratify](/reference/ft_stratify), [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_timelockbaseline](/reference/ft_timelockbaseline), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage), [ft_timelockstatistics](/reference/ft_timelockstatistics), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.channel** - [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_baddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_baddata.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m), [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_connectivityanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityanalysis.m), [ft_connectivityplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityplot.m), [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m), [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m), [ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m), [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m), [ft_denoise_prewhiten](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_prewhiten.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m), [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_detect_movement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_detect_movement.m), [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_electrodermalactivity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodermalactivity.m), [ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m), [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_globalmeanfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_globalmeanfield.m), [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_asaproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asaproxy.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m), [ft_realtime_neuralynxproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_neuralynxproxy.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_removetemplateartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_removetemplateartifact.m), [ft_respiration](https://github.com/fieldtrip/fieldtrip/blob/master/ft_respiration.m), [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m), [ft_spikesorting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesorting.m), [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m), [ft_spiketriggeredaverage](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredaverage.m), [ft_spiketriggeredinterpolation](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredinterpolation.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_stratify](https://github.com/fieldtrip/fieldtrip/blob/master/ft_stratify.m), [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_timelockbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockbaseline.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.channelclamped** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.channelclamped** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.channelcmb** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_lateralizedpotential](/reference/ft_lateralizedpotential), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_spike_jpsth](/reference/contrib/spike/ft_spike_jpsth), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr)  
+**cfg.channelcmb** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_lateralizedpotential](https://github.com/fieldtrip/fieldtrip/blob/master/ft_lateralizedpotential.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_spike_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_jpsth.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m)  
 
 
-**cfg.channelprefix** - [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.channelprefix** - [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.chanscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.chanscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.chantype** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.chantype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.chanunit** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.chanunit** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.checkmesh** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.checkmesh** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.chunklength** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.chunklength** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.clim** - [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_sourceplot](/reference/ft_sourceplot), [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive), [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.clim** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.clipVar** - [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.clipVar** - [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.clipmax** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.clipmax** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.clipmin** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.clipmin** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.clipsym** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.clipsym** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.cloudtype** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.cloudtype** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.clusteralpha** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.clusteralpha** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.clustercritval** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.clustercritval** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.clusterstatistic** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.clusterstatistic** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.clustertail** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.clustertail** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.clusterthreshold** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.clusterthreshold** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.cmapneurons** - [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.cmapneurons** - [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.cohmethod** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.cohmethod** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.coilaccuracy** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.coilaccuracy** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.coildeffile** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.coildeffile** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.coilfreq** - [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.coilfreq** - [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.colmax** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.colmax** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.colmin** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.colmin** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.color** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.color** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.colorbar** - [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.colorbar** - [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.colorbartext** - [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.colorbartext** - [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.colorgrad** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.colorgrad** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.colorgroups** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER)  
+**cfg.colorgroups** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)  
 
 
-**cfg.colormap** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_icabrowser](/reference/contrib/misc/ft_icabrowser), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sliceinterp](/reference/ft_sliceinterp), [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.colormap** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.colorparam** - [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.colorparam** - [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.columns** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.columns** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.combine** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.combine** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.comment** - [ft_annotate](/reference/ft_annotate), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.comment** - [ft_annotate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_annotate.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.commentpos** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.commentpos** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.component** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_rejectcomponent](/reference/ft_rejectcomponent), [ft_topoplotIC](/reference/ft_topoplotIC)  
+**cfg.component** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)  
 
 
-**cfg.compress** - [ft_prepare_neighbours](/reference/ft_prepare_neighbours)  
+**cfg.compress** - [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m)  
 
 
-**cfg.compscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.compscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.conductivity** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity)  
+**cfg.conductivity** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m)  
 
 
-**cfg.confound** - [ft_regressconfound](/reference/ft_regressconfound)  
+**cfg.confound** - [ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m)  
 
 
-**cfg.continuous** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_preprocessing](/reference/ft_preprocessing), [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.continuous** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.contournum** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.contournum** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.coordsys** - [ft_geometryplot](/reference/ft_geometryplot), [ft_meshrealign](/reference/ft_meshrealign), [ft_preprocessing](/reference/ft_preprocessing), [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.coordsys** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.correctMotion** - [ft_omri_pipeline](/reference/realtime/online_mri/ft_omri_pipeline), [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance)  
+**cfg.correctMotion** - [ft_omri_pipeline](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline.m), [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m)  
 
 
-**cfg.correctSliceTime** - [ft_omri_pipeline](/reference/realtime/online_mri/ft_omri_pipeline), [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance)  
+**cfg.correctSliceTime** - [ft_omri_pipeline](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline.m), [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m)  
 
 
-**cfg.correctm** - [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.correctm** - [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.correcttail** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.correcttail** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.coupling** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.coupling** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.covariance** - [ft_timelockanalysis](/reference/ft_timelockanalysis)  
+**cfg.covariance** - [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)  
 
 
-**cfg.covariancewindow** - [ft_timelockanalysis](/reference/ft_timelockanalysis)  
+**cfg.covariancewindow** - [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)  
 
 
-**cfg.covmat** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.covmat** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.covmethod** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.covmethod** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.crosshair** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.crosshair** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.csp.classlabels** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.csp.classlabels** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.csp.numfilters** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.csp.numfilters** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.cutoff** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample)  
+**cfg.cutoff** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m)  
 
 
-**cfg.cvar** - [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.cvar** - [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
 ## D 
 
-**cfg.data_labels** - [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive)  
+**cfg.data_labels** - [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m)  
 
 
-**cfg.datafile** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_definetrial](/reference/ft_definetrial), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.datafile** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.dataformat** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_definetrial](/reference/ft_definetrial), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.dataformat** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.datahdr** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser)  
+**cfg.datahdr** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m)  
 
 
-**cfg.dataset** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_definetrial](/reference/ft_definetrial), [ft_headmovement](/reference/ft_headmovement), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample), [ft_spikefixdmafile](/reference/contrib/spike/ft_spikefixdmafile), [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting)  
+**cfg.dataset** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_headmovement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headmovement.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m), [ft_spikefixdmafile](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikefixdmafile.m), [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m)  
 
 
-**cfg.datatype** - [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.datatype** - [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.debias** - [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr)  
+**cfg.debias** - [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m)  
 
 
-**cfg.debug** - [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy)  
+**cfg.debug** - [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m)  
 
 
-**cfg.decimate** - [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy)  
+**cfg.decimate** - [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m)  
 
 
-**cfg.decimation** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample)  
+**cfg.decimation** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m)  
 
 
-**cfg.deformweight** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.deformweight** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.degree** - [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity)  
+**cfg.degree** - [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m)  
 
 
-**cfg.delay** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.delay** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.demean** - [ft_channelnormalise](/reference/ft_channelnormalise), [ft_combineplanar](/reference/ft_combineplanar), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_denoise_amm](/reference/ft_denoise_amm), [ft_denoise_dssp](/reference/ft_denoise_dssp), [ft_denoise_sss](/reference/ft_denoise_sss), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_rejectcomponent](/reference/ft_rejectcomponent), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.demean** - [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_combineplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_combineplanar.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m), [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m), [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.demeandata** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.demeandata** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.demeanrefdata** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.demeanrefdata** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.density** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn)  
+**cfg.density** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m)  
 
 
-**cfg.derivative** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.derivative** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.design** - [ft_freqstatistics](/reference/ft_freqstatistics)  
+**cfg.design** - [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m)  
 
 
-**cfg.detrend** - [ft_preprocessing](/reference/ft_preprocessing), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.detrend** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.dewar** - [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.dewar** - [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.dftbandwidth** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.dftbandwidth** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.dftfilter** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.dftfilter** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.dftfreq** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.dftfreq** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.dftneighbourwidth** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.dftneighbourwidth** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.dftreplace** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.dftreplace** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.dim** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_volumereslice](/reference/ft_volumereslice)  
+**cfg.dim** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)  
 
 
-**cfg.dip.pos** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.dip.pos** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.dipfit.checkinside** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.dipfit.checkinside** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.dipfit.display** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.dipfit.display** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.dipfit.maxiter** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.dipfit.maxiter** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.dipfit.optimfun** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.dipfit.optimfun** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.dipole** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.dipole** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.dipolestyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.dipolestyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.dipoleunit** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.dipoleunit** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.direction** - [ft_appendlayout](/reference/ft_appendlayout), [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.direction** - [ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.directionality** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.directionality** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.distance** - [ft_appendlayout](/reference/ft_appendlayout)  
+**cfg.distance** - [ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m)  
 
 
-**cfg.distmat** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.distmat** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.downsample** - [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_sourceinterpolate](/reference/ft_sourceinterpolate), [ft_sourceplot](/reference/ft_sourceplot), [ft_volumedownsample](/reference/ft_volumedownsample), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumereslice](/reference/ft_volumereslice), [ft_volumesegment](/reference/ft_volumesegment), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.downsample** - [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.downscale** - [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting)  
+**cfg.downscale** - [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m)  
 
 
-**cfg.dss.denf.function** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.dss.denf.function** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.dss.denf.params** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.dss.denf.params** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.dssp** - [ft_denoise_dssp](/reference/ft_denoise_dssp)  
+**cfg.dssp** - [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m)  
 
 
-**cfg.dssp.n_in** - [ft_denoise_dssp](/reference/ft_denoise_dssp)  
+**cfg.dssp.n_in** - [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m)  
 
 
-**cfg.dssp.n_intersect** - [ft_denoise_dssp](/reference/ft_denoise_dssp)  
+**cfg.dssp.n_intersect** - [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m)  
 
 
-**cfg.dssp.n_out** - [ft_denoise_dssp](/reference/ft_denoise_dssp)  
+**cfg.dssp.n_out** - [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m)  
 
 
-**cfg.dssp.n_space** - [ft_denoise_dssp](/reference/ft_denoise_dssp)  
+**cfg.dssp.n_space** - [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m)  
 
 
-**cfg.dt** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn)  
+**cfg.dt** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m)  
 
 
-**cfg.duneuro** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.duneuro** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.duration** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.duration** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
 ## E 
 
-**cfg.ecgscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.ecgscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.ectopicbeatcorrect** - [ft_heartrate](/reference/ft_heartrate)  
+**cfg.ectopicbeatcorrect** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m)  
 
 
-**cfg.ectopicbeatthreshold** - [ft_heartrate](/reference/ft_heartrate)  
+**cfg.ectopicbeatthreshold** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m)  
 
 
-**cfg.edgartnan** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.edgartnan** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.edgecolor** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.edgecolor** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.eegscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.eegscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.elec** - [ft_channelrepair](/reference/ft_channelrepair), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_electroderealign](/reference/ft_electroderealign), [ft_geometryplot](/reference/ft_geometryplot), [ft_layoutplot](/reference/ft_layoutplot), [ft_meshrealign](/reference/ft_meshrealign), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_sensorplacement](/reference/ft_sensorplacement), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.elec** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.elecstyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.elecstyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.emgscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.emgscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.ems** - [ft_mvaranalysis](/reference/ft_mvaranalysis)  
+**cfg.ems** - [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m)  
 
 
-**cfg.enableedit** - [ft_neighbourplot](/reference/ft_neighbourplot)  
+**cfg.enableedit** - [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m)  
 
 
-**cfg.endsample** - [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.endsample** - [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.envelopewindow** - [ft_heartrate](/reference/ft_heartrate), [ft_respiration](/reference/ft_respiration)  
+**cfg.envelopewindow** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_respiration](https://github.com/fieldtrip/fieldtrip/blob/master/ft_respiration.m)  
 
 
-**cfg.eogscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.eogscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.equalbinavg** - [ft_stratify](/reference/ft_stratify)  
+**cfg.equalbinavg** - [ft_stratify](https://github.com/fieldtrip/fieldtrip/blob/master/ft_stratify.m)  
 
 
-**cfg.errorbars** - [ft_spike_plot_psth](/reference/contrib/spike/ft_spike_plot_psth), [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.errorbars** - [ft_spike_plot_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_psth.m), [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.eta** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.eta** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.eventcolor** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.eventcolor** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.eventfile** - [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.eventfile** - [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.eventformat** - [ft_definetrial](/reference/ft_definetrial), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.eventformat** - [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.eventtype** - [ft_recodeevent](/reference/ft_recodeevent)  
+**cfg.eventtype** - [ft_recodeevent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_recodeevent.m)  
 
 
-**cfg.eventvalue** - [ft_recodeevent](/reference/ft_recodeevent)  
+**cfg.eventvalue** - [ft_recodeevent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_recodeevent.m)  
 
 
-**cfg.export.dataformat** - [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder)  
+**cfg.export.dataformat** - [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m)  
 
 
-**cfg.export.dataset** - [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder)  
+**cfg.export.dataset** - [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m)  
 
 
-**cfg.extrapval** - [ft_resampledata](/reference/ft_resampledata)  
+**cfg.extrapval** - [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
 ## F 
 
-**cfg.facecolor** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.facecolor** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.fastica.a1** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.a1** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.a2** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.a2** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.approach** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.approach** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.dewhiteMat** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.dewhiteMat** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.displayInterval** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.displayInterval** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.displayMode** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.displayMode** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.epsilon** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.epsilon** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.finetune** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.finetune** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.firstEig** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.firstEig** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.g** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.g** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.initGuess** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.initGuess** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.interactivePCA** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.interactivePCA** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.lastEig** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.lastEig** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.maxFinetune** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.maxFinetune** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.maxNumIterations** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.maxNumIterations** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.mu** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.mu** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.numOfIC** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.numOfIC** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.only** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.only** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.pcaD** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.pcaD** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.pcaE** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.pcaE** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.sampleSize** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.sampleSize** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.stabilization** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.stabilization** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.verbose** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.verbose** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.whiteMat** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.whiteMat** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.fastica.whiteSig** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.fastica.whiteSig** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.features** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.features** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.feedback** - [ft_analysispipeline](/reference/ft_analysispipeline), [ft_badchannel](/reference/ft_badchannel), [ft_baddata](/reference/ft_baddata), [ft_badsegment](/reference/ft_badsegment), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_defacevolume](/reference/ft_defacevolume), [ft_denoise_hfc](/reference/ft_denoise_hfc), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_electroderealign](/reference/ft_electroderealign), [ft_electrodermalactivity](/reference/ft_electrodermalactivity), [ft_freqanalysis_mvar](/reference/ft_freqanalysis_mvar), [ft_headcircumference](/reference/ft_headcircumference), [ft_heartrate](/reference/ft_heartrate), [ft_interpolatenan](/reference/ft_interpolatenan), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy), [ft_realtime_micromedproxy](/reference/realtime/example/ft_realtime_micromedproxy), [ft_realtime_modeegproxy](/reference/realtime/example/ft_realtime_modeegproxy), [ft_resampledata](/reference/ft_resampledata), [ft_respiration](/reference/ft_respiration), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_sourcedescriptives](/reference/ft_sourcedescriptives), [ft_spikesorting](/reference/contrib/spike/ft_spikesorting), [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting), [ft_spiketriggeredaverage](/reference/contrib/spike/ft_spiketriggeredaverage), [ft_spiketriggeredinterpolation](/reference/contrib/spike/ft_spiketriggeredinterpolation), [ft_spiketriggeredspectrum_fft](/reference/contrib/spike/ft_spiketriggeredspectrum_fft), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo), [ft_statistics_stats](/reference/ft_statistics_stats), [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.feedback** - [ft_analysispipeline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_analysispipeline.m), [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_baddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_baddata.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m), [ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_electrodermalactivity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodermalactivity.m), [ft_freqanalysis_mvar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis_mvar.m), [ft_headcircumference](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headcircumference.m), [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_interpolatenan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interpolatenan.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m), [ft_realtime_micromedproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_micromedproxy.m), [ft_realtime_modeegproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_modeegproxy.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m), [ft_respiration](https://github.com/fieldtrip/fieldtrip/blob/master/ft_respiration.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m), [ft_spikesorting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesorting.m), [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m), [ft_spiketriggeredaverage](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredaverage.m), [ft_spiketriggeredinterpolation](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredinterpolation.m), [ft_spiketriggeredspectrum_fft](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_fft.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m), [ft_statistics_stats](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_stats.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.fiducial** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.fiducial** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.fiducial.ac** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.ac** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fiducial.bregma** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.bregma** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fiducial.ini** - [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_headcircumference](/reference/ft_headcircumference)  
+**cfg.fiducial.ini** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_headcircumference](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headcircumference.m)  
 
 
-**cfg.fiducial.lambda** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.lambda** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fiducial.lpa** - [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_headcircumference](/reference/ft_headcircumference), [ft_meshrealign](/reference/ft_meshrealign), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.fiducial.lpa** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_headcircumference](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headcircumference.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.fiducial.nas** - [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_headcircumference](/reference/ft_headcircumference), [ft_meshrealign](/reference/ft_meshrealign), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.fiducial.nas** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_headcircumference](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headcircumference.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.fiducial.pc** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.pc** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fiducial.rpa** - [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_headcircumference](/reference/ft_headcircumference), [ft_meshrealign](/reference/ft_meshrealign), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.fiducial.rpa** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_headcircumference](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headcircumference.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.fiducial.xzpoint** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.xzpoint** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fiducial.yzpoint** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.yzpoint** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fiducial.zpoint** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fiducial.zpoint** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.figure** - [ft_clusterplot](/reference/ft_clusterplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_geometryplot](/reference/ft_geometryplot), [ft_layoutplot](/reference/ft_layoutplot), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotCC](/reference/ft_topoplotCC), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.figure** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.figurename** - [ft_clusterplot](/reference/ft_clusterplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_geometryplot](/reference/ft_geometryplot), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.figurename** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.filename** - [ft_analysispipeline](/reference/ft_analysispipeline), [ft_realtime_modeegproxy](/reference/realtime/example/ft_realtime_modeegproxy), [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy), [ft_sourcewrite](/reference/ft_sourcewrite), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.filename** - [ft_analysispipeline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_analysispipeline.m), [ft_realtime_modeegproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_modeegproxy.m), [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m), [ft_sourcewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcewrite.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.filetype** - [ft_analysispipeline](/reference/ft_analysispipeline), [ft_sourcewrite](/reference/ft_sourcewrite), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.filetype** - [ft_analysispipeline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_analysispipeline.m), [ft_sourcewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcewrite.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.fitind** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.fitind** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.fixedori** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.fixedori** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.flank.mindist** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.flank.mindist** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.flank.offset** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.flank.offset** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.flank.value** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.flank.value** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.flank.ztransform** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.flank.ztransform** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.flip** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.flip** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.flipdim** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.flipdim** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.flipori** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.flipori** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.flipsignal** - [ft_heartrate](/reference/ft_heartrate)  
+**cfg.flipsignal** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m)  
 
 
-**cfg.foi** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqanalysis_mvar](/reference/ft_freqanalysis_mvar), [ft_laggedcoherence](/reference/contrib/misc/ft_laggedcoherence), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.foi** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqanalysis_mvar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis_mvar.m), [ft_laggedcoherence](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_laggedcoherence.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.foilim** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_freqinterpolate](/reference/ft_freqinterpolate), [ft_icabrowser](/reference/contrib/misc/ft_icabrowser), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_spiketriggeredspectrum_fft](/reference/contrib/spike/ft_spiketriggeredspectrum_fft)  
+**cfg.foilim** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_freqinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqinterpolate.m), [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_spiketriggeredspectrum_fft](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_fft.m)  
 
 
-**cfg.fontsize** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.fontsize** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.fontunits** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.fontunits** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.fontweight** - [ft_multiplotTFR](/reference/ft_multiplotTFR)  
+**cfg.fontweight** - [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)  
 
 
-**cfg.format** - [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting)  
+**cfg.format** - [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m)  
 
 
-**cfg.framesfile** - [ft_movieplotTFR](/reference/ft_movieplotTFR)  
+**cfg.framesfile** - [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m)  
 
 
-**cfg.framespersec** - [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR)  
+**cfg.framespersec** - [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m)  
 
 
-**cfg.freqhigh** - [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis)  
+**cfg.freqhigh** - [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m)  
 
 
-**cfg.freqlow** - [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis)  
+**cfg.freqlow** - [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m)  
 
 
-**cfg.freqscale** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.freqscale** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.frequency** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.frequency** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.freqwin** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.freqwin** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.fsample** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy), [ft_realtime_sensysproxy](/reference/realtime/example/ft_realtime_sensysproxy), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample), [ft_steadystatesimulation](/reference/ft_steadystatesimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.fsample** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m), [ft_realtime_sensysproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_sensysproxy.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m), [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.fshome** - [ft_electroderealign](/reference/ft_electroderealign), [ft_prepare_mesh](/reference/ft_prepare_mesh)  
+**cfg.fshome** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)  
 
 
-**cfg.fsl.costfun** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fsl.costfun** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fsl.dof** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fsl.dof** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fsl.interpmethod** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fsl.interpmethod** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fsl.path** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fsl.path** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.fsl.reslice** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.fsl.reslice** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.funcolorlim** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.funcolorlim** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.funcolormap** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.funcolormap** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.funparameter** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_sourcemovie](/reference/ft_sourcemovie), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.funparameter** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_sourcemovie](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcemovie.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
 ## G 
 
-**cfg.gaussvar** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth)  
+**cfg.gaussvar** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m)  
 
 
-**cfg.gbve.alpha** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.alpha** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.disp_log** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.disp_log** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.distance** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.distance** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.exponent** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.exponent** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.latency** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.latency** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.show_pca** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.show_pca** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.show_trial_number** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.show_trial_number** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.sigma** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.sigma** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.use_maximum** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.use_maximum** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.verbose** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.verbose** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.gbve.xwin** - [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis)  
+**cfg.gbve.xwin** - [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m)  
 
 
-**cfg.generalize** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.generalize** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.grad** - [ft_channelrepair](/reference/ft_channelrepair), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_geometryplot](/reference/ft_geometryplot), [ft_layoutplot](/reference/ft_layoutplot), [ft_meshrealign](/reference/ft_meshrealign), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sensorplacement](/reference/ft_sensorplacement), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.grad** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.gradient** - [ft_denoise_synthetic](/reference/ft_denoise_synthetic)  
+**cfg.gradient** - [ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m)  
 
 
-**cfg.gradscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.gradscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.gradstyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.gradstyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.grid.corner1** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.grid.corner1** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.grid.corner2** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.grid.corner2** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.grid.corner3** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.grid.corner3** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.grid.corner4** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.grid.corner4** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.grid_filename** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.grid_filename** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.gridscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.gridscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.gridsearch** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.gridsearch** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.groupchans** - [ft_prepare_montage](/reference/ft_prepare_montage), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.groupchans** - [ft_prepare_montage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_montage.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.gwidth** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.gwidth** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
 ## H 
 
-**cfg.has_diff** - [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive)  
+**cfg.has_diff** - [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m)  
 
 
-**cfg.hbf.batchsize** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield)  
+**cfg.hbf.batchsize** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)  
 
 
-**cfg.hdr** - [ft_spike_maketrials](/reference/contrib/spike/ft_spike_maketrials)  
+**cfg.hdr** - [ft_spike_maketrials](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_maketrials.m)  
 
 
-**cfg.headerfile** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_definetrial](/reference/ft_definetrial), [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.headerfile** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.headerformat** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_definetrial](/reference/ft_definetrial), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fmriviewer](/reference/realtime/example/ft_realtime_fmriviewer), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_ouunpod](/reference/realtime/online_eeg/ft_realtime_ouunpod), [ft_realtime_powerestimate](/reference/realtime/example/ft_realtime_powerestimate), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography)  
+**cfg.headerformat** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fmriviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriviewer.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_ouunpod](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_ouunpod.m), [ft_realtime_powerestimate](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_powerestimate.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m)  
 
 
-**cfg.headmodel** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_geometryplot](/reference/ft_geometryplot), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_meshrealign](/reference/ft_meshrealign), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.headmodel** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.headmodel.type** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.headmodel.type** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.headmodelstyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.headmodelstyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.headmovement** - [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.headmovement** - [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.headshape** - [ft_electroderealign](/reference/ft_electroderealign), [ft_electrodeselection](/reference/ft_electrodeselection), [ft_geometryplot](/reference/ft_geometryplot), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.headshape** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.headshape.headshape** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.headshape.headshape** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.headshape.icp** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.headshape.icp** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.headshape.interactive** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.headshape.interactive** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.headshape.scalpsmooth** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.headshape.scalpsmooth** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.headshape.scalpthreshold** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.headshape.scalpthreshold** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.headshapestyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.headshapestyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.headshapestyle.edgecolor** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.headshapestyle.edgecolor** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.headshapestyle.facecolor** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.headshapestyle.facecolor** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.height** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.height** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.highlight** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.highlight** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.highlightchannel** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.highlightchannel** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.highlightcolor** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.highlightcolor** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.highlightcolorneg** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.highlightcolorneg** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.highlightcolorpos** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.highlightcolorpos** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.highlightfontsize** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.highlightfontsize** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.highlightseries** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.highlightseries** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.highlightsize** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.highlightsize** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.highlightsizeseries** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.highlightsizeseries** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.highlightsymbol** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.highlightsymbol** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.highlightsymbolseries** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.highlightsymbolseries** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.hilbert** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hilbert** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.host** - [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy)  
+**cfg.host** - [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m)  
 
 
-**cfg.hotkeys** - [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.hotkeys** - [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.hpfiltdev** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpfiltdev** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hpfiltdf** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpfiltdf** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hpfiltdir** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpfiltdir** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hpfilter** - [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy)  
+**cfg.hpfilter** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m)  
 
 
-**cfg.hpfiltord** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpfiltord** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hpfilttype** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpfilttype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hpfiltwintype** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpfiltwintype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hpfreq** - [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy)  
+**cfg.hpfreq** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m)  
 
 
-**cfg.hpinstabilityfix** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.hpinstabilityfix** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.hset** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.hset** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
 ## I 
 
-**cfg.icasso.Niter** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.icasso.Niter** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.icasso.mode** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.icasso.mode** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.image** - [ft_layoutplot](/reference/ft_layoutplot), [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.image** - [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.implicitref** - [ft_prepare_montage](/reference/ft_prepare_montage), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.implicitref** - [ft_prepare_montage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_montage.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.individual.elec** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.elec** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.grad** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.grad** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.headmodel** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.headmodel** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.headmodelstyle** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.headmodelstyle** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.headshape** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.headshape** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.headshapestyle** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.headshapestyle** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.mesh** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.mesh** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.mri** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.mri** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.individual.opto** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.individual.opto** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.initial** - [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.initial** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.input** - [ft_omri_pipeline](/reference/realtime/online_mri/ft_omri_pipeline), [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance), [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality), [ft_realtime_dicomproxy](/reference/realtime/example/ft_realtime_dicomproxy)  
+**cfg.input** - [ft_omri_pipeline](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline.m), [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m), [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m), [ft_realtime_dicomproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_dicomproxy.m)  
 
 
-**cfg.inputfile** - [ft_analysispipeline](/reference/ft_analysispipeline), [ft_annotate](/reference/ft_annotate), [ft_anonymizedata](/reference/ft_anonymizedata), [ft_appenddata](/reference/ft_appenddata), [ft_appendfreq](/reference/ft_appendfreq), [ft_appendtimelock](/reference/ft_appendtimelock), [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_nan](/reference/ft_artifact_nan), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_channelnormalise](/reference/ft_channelnormalise), [ft_channelrepair](/reference/ft_channelrepair), [ft_clusterplot](/reference/ft_clusterplot), [ft_combineplanar](/reference/ft_combineplanar), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_denoise_synthetic](/reference/ft_denoise_synthetic), [ft_detect_movement](/reference/ft_detect_movement), [ft_dipolefitting](/reference/ft_dipolefitting), [ft_electrodeselection](/reference/ft_electrodeselection), [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis), [ft_examplefunction](/reference/ft_examplefunction), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqanalysis_mvar](/reference/ft_freqanalysis_mvar), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_freqinterpolate](/reference/ft_freqinterpolate), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_globalmeanfield](/reference/ft_globalmeanfield), [ft_interpolatenan](/reference/ft_interpolatenan), [ft_lateralizedpotential](/reference/ft_lateralizedpotential), [ft_layoutplot](/reference/ft_layoutplot), [ft_math](/reference/ft_math), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_meshrealign](/reference/ft_meshrealign), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_networkanalysis](/reference/ft_networkanalysis), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_preprocessing](/reference/ft_preprocessing), [ft_redefinetrial](/reference/ft_redefinetrial), [ft_regressconfound](/reference/ft_regressconfound), [ft_rejectartifact](/reference/ft_rejectartifact), [ft_rejectcomponent](/reference/ft_rejectcomponent), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_removetemplateartifact](/reference/ft_removetemplateartifact), [ft_resampledata](/reference/ft_resampledata), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_singleplotER](/reference/ft_singleplotER), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_sourcedescriptives](/reference/ft_sourcedescriptives), [ft_sourcegrandaverage](/reference/ft_sourcegrandaverage), [ft_sourceinterpolate](/reference/ft_sourceinterpolate), [ft_sourcemovie](/reference/ft_sourcemovie), [ft_sourceplot](/reference/ft_sourceplot), [ft_sourcewrite](/reference/ft_sourcewrite), [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_timelockbaseline](/reference/ft_timelockbaseline), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage), [ft_timelockstatistics](/reference/ft_timelockstatistics), [ft_topoplotCC](/reference/ft_topoplotCC), [ft_topoplotTFR](/reference/ft_topoplotTFR), [ft_volumedownsample](/reference/ft_volumedownsample), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumereslice](/reference/ft_volumereslice), [ft_volumesegment](/reference/ft_volumesegment), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.inputfile** - [ft_analysispipeline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_analysispipeline.m), [ft_annotate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_annotate.m), [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m), [ft_appenddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appenddata.m), [ft_appendfreq](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendfreq.m), [ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m), [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_nan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_nan.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_combineplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_combineplanar.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m), [ft_detect_movement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_detect_movement.m), [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m), [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m), [ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqanalysis_mvar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis_mvar.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_freqinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqinterpolate.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_globalmeanfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_globalmeanfield.m), [ft_interpolatenan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interpolatenan.m), [ft_lateralizedpotential](https://github.com/fieldtrip/fieldtrip/blob/master/ft_lateralizedpotential.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_networkanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_networkanalysis.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m), [ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m), [ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m), [ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_removetemplateartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_removetemplateartifact.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m), [ft_sourcegrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcegrandaverage.m), [ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m), [ft_sourcemovie](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcemovie.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_sourcewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcewrite.m), [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_timelockbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockbaseline.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m), [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.interactive** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sliceinterp](/reference/ft_sliceinterp), [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.interactive** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.intermediatename** - [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.intermediatename** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.interplimits** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.interplimits** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.interpmethod** - [ft_sourceinterpolate](/reference/ft_sourceinterpolate)  
+**cfg.interpmethod** - [ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m)  
 
 
-**cfg.interpolate** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth), [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform)  
+**cfg.interpolate** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m), [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m)  
 
 
-**cfg.interpolatenan** - [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.interpolatenan** - [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.interpolation** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.interpolation** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.interptoi** - [ft_spiketriggeredinterpolation](/reference/contrib/spike/ft_spiketriggeredinterpolation)  
+**cfg.interptoi** - [ft_spiketriggeredinterpolation](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredinterpolation.m)  
 
 
-**cfg.inwardshift** - [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.inwardshift** - [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.isodistance** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.isodistance** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.isolatedsource** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.isolatedsource** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.iti** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.iti** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.ivar** - [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.ivar** - [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
 ## J 
 
-**cfg.jackknife** - [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.jackknife** - [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.jumptoeof** - [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect), [ft_realtime_signalrecorder](/reference/realtime/example/ft_realtime_signalrecorder), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous)  
+**cfg.jumptoeof** - [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m), [ft_realtime_signalrecorder](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalrecorder.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m)  
 
 
 ## K 
 
-**cfg.kappa** - [ft_denoise_prewhiten](/reference/ft_denoise_prewhiten)  
+**cfg.kappa** - [ft_denoise_prewhiten](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_prewhiten.m)  
 
 
-**cfg.keepbrain** - [ft_defacevolume](/reference/ft_defacevolume)  
+**cfg.keepbrain** - [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)  
 
 
-**cfg.keepchannel** - [ft_electroderealign](/reference/ft_electroderealign), [ft_rejectvisual](/reference/ft_rejectvisual)  
+**cfg.keepchannel** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)  
 
 
-**cfg.keepcsd** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.keepcsd** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.keepfield** - [ft_anonymizedata](/reference/ft_anonymizedata)  
+**cfg.keepfield** - [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m)  
 
 
-**cfg.keepindividual** - [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_sourcegrandaverage](/reference/ft_sourcegrandaverage), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage)  
+**cfg.keepindividual** - [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_sourcegrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcegrandaverage.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m)  
 
 
-**cfg.keepinside** - [ft_volumedownsample](/reference/ft_volumedownsample), [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.keepinside** - [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.keepintermediate** - [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.keepintermediate** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.keepleadfield** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.keepleadfield** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.keepmom** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.keepmom** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.keepnoisecsd** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.keepnoisecsd** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.keepnoisemom** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.keepnoisemom** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.keepnumeric** - [ft_anonymizedata](/reference/ft_anonymizedata)  
+**cfg.keepnumeric** - [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m)  
 
 
-**cfg.keeppartial** - [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.keeppartial** - [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.keepsampleinfo** - [ft_appenddata](/reference/ft_appenddata), [ft_appendtimelock](/reference/ft_appendtimelock)  
+**cfg.keepsampleinfo** - [ft_appenddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appenddata.m), [ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m)  
 
 
-**cfg.keeptapers** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.keeptapers** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.keeptrial** - [ft_rejectvisual](/reference/ft_rejectvisual)  
+**cfg.keeptrial** - [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)  
 
 
-**cfg.keeptrials** - [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_sourcedescriptives](/reference/ft_sourcedescriptives), [ft_spike_jpsth](/reference/contrib/spike/ft_spike_jpsth), [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_rate](/reference/contrib/spike/ft_spike_rate), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity), [ft_spiketriggeredaverage](/reference/contrib/spike/ft_spiketriggeredaverage), [ft_timelockanalysis](/reference/ft_timelockanalysis)  
+**cfg.keeptrials** - [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m), [ft_spike_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_jpsth.m), [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_rate](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m), [ft_spiketriggeredaverage](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredaverage.m), [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)  
 
 
-**cfg.keepvalue** - [ft_anonymizedata](/reference/ft_anonymizedata)  
+**cfg.keepvalue** - [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m)  
 
 
-**cfg.kmeans** - [ft_spikesorting](/reference/contrib/spike/ft_spikesorting)  
+**cfg.kmeans** - [ft_spikesorting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesorting.m)  
 
 
-**cfg.kurtosis** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.kurtosis** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
 ## L 
 
-**cfg.lambda** - [ft_channelrepair](/reference/ft_channelrepair), [ft_denoise_prewhiten](/reference/ft_denoise_prewhiten), [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity)  
+**cfg.lambda** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_denoise_prewhiten](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_prewhiten.m), [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m)  
 
 
-**cfg.latency** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_sourceplot](/reference/ft_sourceplot), [ft_spike_isi](/reference/contrib/spike/ft_spike_isi), [ft_spike_jpsth](/reference/contrib/spike/ft_spike_jpsth), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth), [ft_spike_plot_psth](/reference/contrib/spike/ft_spike_plot_psth), [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster), [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_rate](/reference/contrib/spike/ft_spike_rate), [ft_spike_select](/reference/contrib/spike/ft_spike_select), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample), [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting), [ft_spiketriggeredaverage](/reference/contrib/spike/ft_spiketriggeredaverage), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage), [ft_timelockstatistics](/reference/ft_timelockstatistics)  
+**cfg.latency** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_spike_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_isi.m), [ft_spike_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_jpsth.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m), [ft_spike_plot_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_psth.m), [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m), [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_rate](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate.m), [ft_spike_select](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_select.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m), [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m), [ft_spiketriggeredaverage](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredaverage.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m)  
 
 
-**cfg.layout** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_icabrowser](/reference/contrib/misc/ft_icabrowser), [ft_layoutplot](/reference/ft_layoutplot), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_topoplotCC](/reference/ft_topoplotCC), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.layout** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.layouttopo** - [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.layouttopo** - [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.leadfield** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.leadfield** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.length** - [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.length** - [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.level1.condition** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.level1.condition** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.level1.gain** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.level1.gain** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.level2.condition** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.level2.condition** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.level2.gain** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.level2.gain** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.level3.condition** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.level3.condition** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.level3.gain** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.level3.gain** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.limittext** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR)  
+**cfg.limittext** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)  
 
 
-**cfg.linecolor** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.linecolor** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.linestyle** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.linestyle** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.linewidth** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_singleplotER](/reference/ft_singleplotER), [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.linewidth** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.location** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.location** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.locationcoordinates** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.locationcoordinates** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.loi** - [ft_laggedcoherence](/reference/contrib/misc/ft_laggedcoherence)  
+**cfg.loi** - [ft_laggedcoherence](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_laggedcoherence.m)  
 
 
-**cfg.lpfiltdev** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.lpfiltdev** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.lpfiltdf** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.lpfiltdf** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.lpfiltdir** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.lpfiltdir** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.lpfilter** - [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.lpfilter** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.lpfiltord** - [ft_preprocessing](/reference/ft_preprocessing), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.lpfiltord** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.lpfilttype** - [ft_preprocessing](/reference/ft_preprocessing), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.lpfilttype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.lpfiltwintype** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.lpfiltwintype** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.lpfreq** - [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_resampledata](/reference/ft_resampledata)  
+**cfg.lpfreq** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.lpinstabilityfix** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.lpinstabilityfix** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
 ## M 
 
-**cfg.magradius** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.magradius** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.magscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.magscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.magtype** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.magtype** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.markcorner** - [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.markcorner** - [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.marker** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.marker** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.markercolor** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.markercolor** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.markerfontsize** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.markerfontsize** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.markersize** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.markersize** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.markersymbol** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.markersymbol** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.markfiducial** - [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.markfiducial** - [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.markorigin** - [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.markorigin** - [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.mask** - [ft_layoutplot](/reference/ft_layoutplot), [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.mask** - [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.maskalpha** - [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.maskalpha** - [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.maskclipmax** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.maskclipmax** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.maskclipmin** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.maskclipmin** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.maskclipsym** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.maskclipsym** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.maskcolmin** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.maskcolmin** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.maskfacealpha** - [ft_multiplotER](/reference/ft_multiplotER), [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.maskfacealpha** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.maskmap** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.maskmap** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.masknans** - [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.masknans** - [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.maskparameter** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sliceinterp](/reference/ft_sliceinterp), [ft_sourcemovie](/reference/ft_sourcemovie), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR), [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.maskparameter** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_sourcemovie](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcemovie.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m), [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.maskstyle** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.maskstyle** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.match** - [ft_recodeevent](/reference/ft_recodeevent)  
+**cfg.match** - [ft_recodeevent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_recodeevent.m)  
 
 
-**cfg.matrix** - [ft_math](/reference/ft_math)  
+**cfg.matrix** - [ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)  
 
 
-**cfg.maxAbs** - [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.maxAbs** - [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.maxRel** - [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.maxRel** - [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.maxblocksize** - [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.maxblocksize** - [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.maxiter** - [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.maxiter** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.maxlag** - [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr)  
+**cfg.maxlag** - [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m)  
 
 
-**cfg.maxqueryrange** - [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.maxqueryrange** - [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.maxradius** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.maxradius** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.medianfilter** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.medianfilter** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.medianfiltord** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.medianfiltord** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.medianwindow** - [ft_electrodermalactivity](/reference/ft_electrodermalactivity)  
+**cfg.medianwindow** - [ft_electrodermalactivity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodermalactivity.m)  
 
 
-**cfg.megscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.megscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.memory** - [ft_appendfreq](/reference/ft_appendfreq), [ft_appendtimelock](/reference/ft_appendtimelock), [ft_artifact_zvalue](/reference/ft_artifact_zvalue)  
+**cfg.memory** - [ft_appendfreq](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendfreq.m), [ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)  
 
 
-**cfg.mesh** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.mesh** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.meshstyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.meshstyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.method** - [ft_artifact_tms](/reference/ft_artifact_tms), [ft_channelnormalise](/reference/ft_channelnormalise), [ft_channelrepair](/reference/ft_channelrepair), [ft_combineplanar](/reference/ft_combineplanar), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_connectivityanalysis](/reference/ft_connectivityanalysis), [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_crossfrequencyanalysis](/reference/ft_crossfrequencyanalysis), [ft_defacemesh](/reference/ft_defacemesh), [ft_defacevolume](/reference/ft_defacevolume), [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_detect_movement](/reference/ft_detect_movement), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_electroderealign](/reference/ft_electroderealign), [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqinterpolate](/reference/ft_freqinterpolate), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_globalmeanfield](/reference/ft_globalmeanfield), [ft_headmovement](/reference/ft_headmovement), [ft_heartrate](/reference/ft_heartrate), [ft_interpolatenan](/reference/ft_interpolatenan), [ft_meshrealign](/reference/ft_meshrealign), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_networkanalysis](/reference/ft_networkanalysis), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_preprocessing](/reference/ft_preprocessing), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_resampledata](/reference/ft_resampledata), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_sourceparcellate](/reference/ft_sourceparcellate), [ft_sourceplot](/reference/ft_sourceplot), [ft_sourcestatistics](/reference/ft_sourcestatistics), [ft_spike_jpsth](/reference/contrib/spike/ft_spike_jpsth), [ft_spike_rate_orituning](/reference/contrib/spike/ft_spike_rate_orituning), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample), [ft_spikesorting](/reference/contrib/spike/ft_spikesorting), [ft_spiketriggeredinterpolation](/reference/contrib/spike/ft_spiketriggeredinterpolation), [ft_spiketriggeredspectrum](/reference/contrib/spike/ft_spiketriggeredspectrum), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_statistics_stats](/reference/ft_statistics_stats), [ft_stratify](/reference/ft_stratify), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage), [ft_timelockstatistics](/reference/ft_timelockstatistics), [ft_virtualchannel](/reference/ft_virtualchannel), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumereslice](/reference/ft_volumereslice)  
+**cfg.method** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_combineplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_combineplanar.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_connectivityanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityanalysis.m), [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_crossfrequencyanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_crossfrequencyanalysis.m), [ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m), [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m), [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_detect_movement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_detect_movement.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqinterpolate.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_globalmeanfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_globalmeanfield.m), [ft_headmovement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headmovement.m), [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_interpolatenan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interpolatenan.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_networkanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_networkanalysis.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_sourceparcellate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceparcellate.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_sourcestatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcestatistics.m), [ft_spike_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_jpsth.m), [ft_spike_rate_orituning](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate_orituning.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m), [ft_spikesorting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesorting.m), [ft_spiketriggeredinterpolation](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredinterpolation.m), [ft_spiketriggeredspectrum](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_statistics_stats](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_stats.m), [ft_stratify](https://github.com/fieldtrip/fieldtrip/blob/master/ft_stratify.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m), [ft_virtualchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_virtualchannel.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)  
 
 
-**cfg.metric** - [ft_badchannel](/reference/ft_badchannel), [ft_baddata](/reference/ft_baddata), [ft_badsegment](/reference/ft_badsegment), [ft_rejectvisual](/reference/ft_rejectvisual)  
+**cfg.metric** - [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_baddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_baddata.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)  
 
 
-**cfg.mfunc** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.mfunc** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.minblocksize** - [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.minblocksize** - [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.minchange** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.minchange** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.mindistance** - [ft_heartrate](/reference/ft_heartrate)  
+**cfg.mindistance** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m)  
 
 
-**cfg.minlength** - [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.minlength** - [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.minqueryrange** - [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.minqueryrange** - [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.minspace** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.minspace** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.missingchannel** - [ft_channelrepair](/reference/ft_channelrepair)  
+**cfg.missingchannel** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m)  
 
 
-**cfg.mix** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.mix** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.model** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.model** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.montage** - [ft_layoutplot](/reference/ft_layoutplot), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.montage** - [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.moveinward** - [ft_electroderealign](/reference/ft_electroderealign), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.moveinward** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.movetocentroids** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.movetocentroids** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.moviefreq** - [ft_movieplotTFR](/reference/ft_movieplotTFR)  
+**cfg.moviefreq** - [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m)  
 
 
-**cfg.movietime** - [ft_movieplotTFR](/reference/ft_movieplotTFR)  
+**cfg.movietime** - [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m)  
 
 
-**cfg.mri** - [ft_electroderealign](/reference/ft_electroderealign), [ft_geometryplot](/reference/ft_geometryplot), [ft_meshrealign](/reference/ft_meshrealign), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.mri** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.mristyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.mristyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.mtmadapt** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.mtmadapt** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.mva** - [ft_statistics_crossvalidate](/reference/ft_statistics_crossvalidate)  
+**cfg.mva** - [ft_statistics_crossvalidate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_crossvalidate.m)  
 
 
-**cfg.mvarmethod** - [ft_mvaranalysis](/reference/ft_mvaranalysis)  
+**cfg.mvarmethod** - [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m)  
 
 
-**cfg.mvpa.classifier** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.classifier** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.cv** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.cv** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.feedback** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.feedback** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.fold** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.fold** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.hyperparameter** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.hyperparameter** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.k** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.k** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.metric** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.metric** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.model** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.model** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.p** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.p** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.repeat** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.repeat** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mvpa.stratify** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.mvpa.stratify** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.mychan** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.mychan** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.mychanscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.mychanscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
 ## N 
 
-**cfg.n1.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.n1.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.n1.bpfreq** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.n1.bpfreq** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.n2.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.n2.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.n2.bpfreq** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.n2.bpfreq** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.name** - [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.name** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.nanmean** - [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage)  
+**cfg.nanmean** - [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m)  
 
 
-**cfg.nbdetect** - [ft_badchannel](/reference/ft_badchannel), [ft_badsegment](/reference/ft_badsegment)  
+**cfg.nbdetect** - [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m)  
 
 
-**cfg.nbits** - [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy)  
+**cfg.nbits** - [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m)  
 
 
-**cfg.nearestto** - [ft_recodeevent](/reference/ft_recodeevent)  
+**cfg.nearestto** - [ft_recodeevent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_recodeevent.m)  
 
 
-**cfg.neighbourdist** - [ft_prepare_neighbours](/reference/ft_prepare_neighbours)  
+**cfg.neighbourdist** - [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m)  
 
 
-**cfg.neighbours** - [ft_badchannel](/reference/ft_badchannel), [ft_badsegment](/reference/ft_badsegment), [ft_channelrepair](/reference/ft_channelrepair), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_megplanar](/reference/ft_megplanar), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo), [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.neighbours** - [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m), [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m), [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.nfold** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.nfold** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.nfolds** - [ft_statistics_crossvalidate](/reference/ft_statistics_crossvalidate)  
+**cfg.nfolds** - [ft_statistics_crossvalidate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_crossvalidate.m)  
 
 
-**cfg.nirsscale** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR)  
+**cfg.nirsscale** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)  
 
 
-**cfg.noise.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.noise.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.noisecov** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.noisecov** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.nonlinear** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_electroderealign](/reference/ft_electroderealign), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.nonlinear** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.normalization** - [ft_spike_jpsth](/reference/contrib/spike/ft_spike_jpsth)  
+**cfg.normalization** - [ft_spike_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_jpsth.m)  
 
 
-**cfg.normalize** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_regressconfound](/reference/ft_regressconfound), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform)  
+**cfg.normalize** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m)  
 
 
-**cfg.normalizeparam** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.normalizeparam** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.normalizevar** - [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage)  
+**cfg.normalizevar** - [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m)  
 
 
-**cfg.npackets** - [ft_realtime_packettimer](/reference/realtime/example/ft_realtime_packettimer)  
+**cfg.npackets** - [ft_realtime_packettimer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_packettimer.m)  
 
 
-**cfg.nsignal** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.nsignal** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.nslices** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.nslices** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.ntrials** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.ntrials** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.numDummy** - [ft_omri_pipeline](/reference/realtime/online_mri/ft_omri_pipeline), [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance), [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.numDummy** - [ft_omri_pipeline](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline.m), [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m), [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.numRegr** - [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance)  
+**cfg.numRegr** - [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m)  
 
 
-**cfg.numbin** - [ft_stratify](/reference/ft_stratify)  
+**cfg.numbin** - [ft_stratify](https://github.com/fieldtrip/fieldtrip/blob/master/ft_stratify.m)  
 
 
-**cfg.numbootstrap** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.numbootstrap** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.numchan** - [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.numchan** - [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.numchans** - [ft_spikefixdmafile](/reference/contrib/spike/ft_spikefixdmafile)  
+**cfg.numchans** - [ft_spikefixdmafile](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikefixdmafile.m)  
 
 
-**cfg.numclusters** - [ft_headmovement](/reference/ft_headmovement)  
+**cfg.numclusters** - [ft_headmovement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headmovement.m)  
 
 
-**cfg.numcomponent** - [ft_componentanalysis](/reference/ft_componentanalysis), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_virtualchannel](/reference/ft_virtualchannel)  
+**cfg.numcomponent** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_virtualchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_virtualchannel.m)  
 
 
-**cfg.numcycles** - [ft_laggedcoherence](/reference/contrib/misc/ft_laggedcoherence)  
+**cfg.numcycles** - [ft_laggedcoherence](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_laggedcoherence.m)  
 
 
-**cfg.numdipoles** - [ft_dipolefitting](/reference/ft_dipolefitting)  
+**cfg.numdipoles** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)  
 
 
-**cfg.numelec** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.numelec** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.numiter** - [ft_stratify](/reference/ft_stratify)  
+**cfg.numiter** - [ft_stratify](https://github.com/fieldtrip/fieldtrip/blob/master/ft_stratify.m)  
 
 
-**cfg.nummidline** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.nummidline** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.numpermutation** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.numpermutation** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.numrandomization** - [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.numrandomization** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
-**cfg.numsideline** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.numsideline** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.numtrl** - [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.numtrl** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.numvertices** - [ft_prepare_mesh](/reference/ft_prepare_mesh)  
+**cfg.numvertices** - [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)  
 
 
-**cfg.nwindow** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.nwindow** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
 ## O 
 
-**cfg.offset** - [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous), [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.offset** - [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.opacitylim** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.opacitylim** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.opacitymap** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.opacitymap** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.openmeeg.batchsize** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield)  
+**cfg.openmeeg.batchsize** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)  
 
 
-**cfg.openmeeg.dsm** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield)  
+**cfg.openmeeg.dsm** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)  
 
 
-**cfg.openmeeg.keepdsm** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield)  
+**cfg.openmeeg.keepdsm** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)  
 
 
-**cfg.openmeeg.nonadaptive** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield)  
+**cfg.openmeeg.nonadaptive** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)  
 
 
-**cfg.operation** - [ft_math](/reference/ft_math)  
+**cfg.operation** - [ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)  
 
 
-**cfg.option1** - [ft_examplefunction](/reference/ft_examplefunction)  
+**cfg.option1** - [ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m)  
 
 
-**cfg.option2** - [ft_examplefunction](/reference/ft_examplefunction)  
+**cfg.option2** - [ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m)  
 
 
-**cfg.option3** - [ft_examplefunction](/reference/ft_examplefunction)  
+**cfg.option3** - [ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m)  
 
 
-**cfg.opto** - [ft_channelrepair](/reference/ft_channelrepair), [ft_geometryplot](/reference/ft_geometryplot), [ft_layoutplot](/reference/ft_layoutplot), [ft_meshrealign](/reference/ft_meshrealign), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.opto** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.optostyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.optostyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.opts** - [ft_volumebiascorrect](/reference/ft_volumebiascorrect), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.opts** - [ft_volumebiascorrect](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumebiascorrect.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.order** - [ft_channelrepair](/reference/ft_channelrepair), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity)  
+**cfg.order** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m)  
 
 
-**cfg.ori** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.ori** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.ostream** - [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous)  
+**cfg.ostream** - [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m)  
 
 
-**cfg.outline** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.outline** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.output** - [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_layoutplot](/reference/ft_layoutplot), [ft_omri_pipeline](/reference/realtime/online_mri/ft_omri_pipeline), [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_recodeevent](/reference/ft_recodeevent), [ft_regressconfound](/reference/ft_regressconfound), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample), [ft_spikefixdmafile](/reference/contrib/spike/ft_spikefixdmafile), [ft_spikesplitting](/reference/contrib/spike/ft_spikesplitting), [ft_volumelookup](/reference/ft_volumelookup), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.output** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_omri_pipeline](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline.m), [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_recodeevent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_recodeevent.m), [ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m), [ft_spikefixdmafile](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikefixdmafile.m), [ft_spikesplitting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesplitting.m), [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.outputfile** - [ft_annotate](/reference/ft_annotate), [ft_anonymizedata](/reference/ft_anonymizedata), [ft_appenddata](/reference/ft_appenddata), [ft_appendfreq](/reference/ft_appendfreq), [ft_appendtimelock](/reference/ft_appendtimelock), [ft_channelnormalise](/reference/ft_channelnormalise), [ft_channelrepair](/reference/ft_channelrepair), [ft_combineplanar](/reference/ft_combineplanar), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_denoise_synthetic](/reference/ft_denoise_synthetic), [ft_detect_movement](/reference/ft_detect_movement), [ft_dipolefitting](/reference/ft_dipolefitting), [ft_electrodeselection](/reference/ft_electrodeselection), [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis), [ft_examplefunction](/reference/ft_examplefunction), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqanalysis_mvar](/reference/ft_freqanalysis_mvar), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_freqinterpolate](/reference/ft_freqinterpolate), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_globalmeanfield](/reference/ft_globalmeanfield), [ft_icabrowser](/reference/contrib/misc/ft_icabrowser), [ft_interpolatenan](/reference/ft_interpolatenan), [ft_lateralizedpotential](/reference/ft_lateralizedpotential), [ft_math](/reference/ft_math), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_meshrealign](/reference/ft_meshrealign), [ft_mvaranalysis](/reference/ft_mvaranalysis), [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_preprocessing](/reference/ft_preprocessing), [ft_redefinetrial](/reference/ft_redefinetrial), [ft_regressconfound](/reference/ft_regressconfound), [ft_rejectcomponent](/reference/ft_rejectcomponent), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_removetemplateartifact](/reference/ft_removetemplateartifact), [ft_resampledata](/reference/ft_resampledata), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_sourcedescriptives](/reference/ft_sourcedescriptives), [ft_sourcegrandaverage](/reference/ft_sourcegrandaverage), [ft_sourceinterpolate](/reference/ft_sourceinterpolate), [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_timelockbaseline](/reference/ft_timelockbaseline), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage), [ft_timelockstatistics](/reference/ft_timelockstatistics), [ft_volumedownsample](/reference/ft_volumedownsample), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumereslice](/reference/ft_volumereslice), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.outputfile** - [ft_annotate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_annotate.m), [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m), [ft_appenddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appenddata.m), [ft_appendfreq](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendfreq.m), [ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m), [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_combineplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_combineplanar.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m), [ft_detect_movement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_detect_movement.m), [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m), [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m), [ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqanalysis_mvar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis_mvar.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_freqinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqinterpolate.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_globalmeanfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_globalmeanfield.m), [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m), [ft_interpolatenan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interpolatenan.m), [ft_lateralizedpotential](https://github.com/fieldtrip/fieldtrip/blob/master/ft_lateralizedpotential.m), [ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m), [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m), [ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m), [ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_removetemplateartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_removetemplateartifact.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m), [ft_sourcegrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcegrandaverage.m), [ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m), [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_timelockbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockbaseline.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m), [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.outputfolder** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.outputfolder** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.outputunit** - [ft_spike_isi](/reference/contrib/spike/ft_spike_isi), [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_rate](/reference/contrib/spike/ft_spike_rate), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity)  
+**cfg.outputunit** - [ft_spike_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_isi.m), [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_rate](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m)  
 
 
-**cfg.outwardshift** - [ft_sensorplacement](/reference/ft_sensorplacement)  
+**cfg.outwardshift** - [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)  
 
 
-**cfg.overlap** - [ft_prepare_layout](/reference/ft_prepare_layout), [ft_realtime_asynchronous](/reference/realtime/example/ft_realtime_asynchronous), [ft_realtime_topography](/reference/realtime/example/ft_realtime_topography), [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.overlap** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_realtime_asynchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asynchronous.m), [ft_realtime_topography](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_topography.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
 ## P 
 
-**cfg.pad** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.pad** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.padding** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.padding** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.padtype** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.padtype** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.pairmethod** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.pairmethod** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.pairtrials** - [ft_stratify](/reference/ft_stratify)  
+**cfg.pairtrials** - [ft_stratify](https://github.com/fieldtrip/fieldtrip/blob/master/ft_stratify.m)  
 
 
-**cfg.param** - [ft_spike_isi](/reference/contrib/spike/ft_spike_isi)  
+**cfg.param** - [ft_spike_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_isi.m)  
 
 
-**cfg.parameter** - [ft_appendfreq](/reference/ft_appendfreq), [ft_connectivityplot](/reference/ft_connectivityplot), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_freqbaseline](/reference/ft_freqbaseline), [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_freqstatistics](/reference/ft_freqstatistics), [ft_math](/reference/ft_math), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_networkanalysis](/reference/ft_networkanalysis), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourcegrandaverage](/reference/ft_sourcegrandaverage), [ft_sourceinterpolate](/reference/ft_sourceinterpolate), [ft_sourceparcellate](/reference/ft_sourceparcellate), [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive), [ft_sourcestatistics](/reference/ft_sourcestatistics), [ft_sourcewrite](/reference/ft_sourcewrite), [ft_timelockbaseline](/reference/ft_timelockbaseline), [ft_timelockgrandaverage](/reference/ft_timelockgrandaverage), [ft_timelockstatistics](/reference/ft_timelockstatistics), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR), [ft_volumedownsample](/reference/ft_volumedownsample), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.parameter** - [ft_appendfreq](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendfreq.m), [ft_connectivityplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityplot.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_freqbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqbaseline.m), [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_freqstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqstatistics.m), [ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_networkanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_networkanalysis.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourcegrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcegrandaverage.m), [ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m), [ft_sourceparcellate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceparcellate.m), [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m), [ft_sourcestatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcestatistics.m), [ft_sourcewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcewrite.m), [ft_timelockbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockbaseline.m), [ft_timelockgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockgrandaverage.m), [ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m), [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.params** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.params** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.parcel** - [ft_virtualchannel](/reference/ft_virtualchannel)  
+**cfg.parcel** - [ft_virtualchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_virtualchannel.m)  
 
 
-**cfg.parcellation** - [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_sourceparcellate](/reference/ft_sourceparcellate), [ft_virtualchannel](/reference/ft_virtualchannel)  
+**cfg.parcellation** - [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_sourceparcellate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceparcellate.m), [ft_virtualchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_virtualchannel.m)  
 
 
-**cfg.peakseparation** - [ft_heartrate](/reference/ft_heartrate), [ft_respiration](/reference/ft_respiration)  
+**cfg.peakseparation** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_respiration](https://github.com/fieldtrip/fieldtrip/blob/master/ft_respiration.m)  
 
 
-**cfg.perchannel** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.perchannel** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.performance** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.performance** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.permutation** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.permutation** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.pertrial** - [ft_denoise_amm](/reference/ft_denoise_amm), [ft_denoise_dssp](/reference/ft_denoise_dssp), [ft_denoise_pca](/reference/ft_denoise_pca)  
+**cfg.pertrial** - [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m), [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m), [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m)  
 
 
-**cfg.planarmethod** - [ft_megplanar](/reference/ft_megplanar)  
+**cfg.planarmethod** - [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m)  
 
 
-**cfg.ploteventlabels** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.ploteventlabels** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.plotevents** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.plotevents** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.plotfiltresp** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.plotfiltresp** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.plotfit** - [ft_spike_plot_isi](/reference/contrib/spike/ft_spike_plot_isi)  
+**cfg.plotfit** - [ft_spike_plot_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isi.m)  
 
 
-**cfg.plotlabels** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.plotlabels** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.plotselection** - [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.plotselection** - [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.point** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.point** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.polhemus** - [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)  
+**cfg.polhemus** - [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)  
 
 
-**cfg.polyorder** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.polyorder** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.polyremoval** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.polyremoval** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.port** - [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy)  
+**cfg.port** - [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m)  
 
 
-**cfg.pos** - [ft_virtualchannel](/reference/ft_virtualchannel)  
+**cfg.pos** - [ft_virtualchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_virtualchannel.m)  
 
 
-**cfg.position** - [ft_clusterplot](/reference/ft_clusterplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_geometryplot](/reference/ft_geometryplot), [ft_layoutplot](/reference/ft_layoutplot), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.position** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.poststim** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.poststim** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.postwindow** - [ft_interpolatenan](/reference/ft_interpolatenan)  
+**cfg.postwindow** - [ft_interpolatenan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interpolatenan.m)  
 
 
-**cfg.pow_label** - [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive)  
+**cfg.pow_label** - [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m)  
 
 
-**cfg.powmethod** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.powmethod** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.powscale** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.powscale** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.precision** - [ft_preprocessing](/reference/ft_preprocessing), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_sourcewrite](/reference/ft_sourcewrite)  
+**cfg.precision** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_sourcewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcewrite.m)  
 
 
-**cfg.prefix** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.prefix** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.preproc.baselinewindow** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.baselinewindow** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.boxcar** - [ft_rejectvisual](/reference/ft_rejectvisual)  
+**cfg.preproc.boxcar** - [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)  
 
 
-**cfg.preproc.bpfiltdir** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.bpfiltdir** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.bpfilter** - [ft_heartrate](/reference/ft_heartrate), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_respiration](/reference/ft_respiration), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.bpfilter** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_respiration](https://github.com/fieldtrip/fieldtrip/blob/master/ft_respiration.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.bpfiltord** - [ft_rejectvisual](/reference/ft_rejectvisual), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.bpfiltord** - [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.bpfilttype** - [ft_rejectvisual](/reference/ft_rejectvisual), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.bpfilttype** - [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.bpfreq** - [ft_heartrate](/reference/ft_heartrate), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_respiration](/reference/ft_respiration), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.bpfreq** - [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_respiration](https://github.com/fieldtrip/fieldtrip/blob/master/ft_respiration.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.demean** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.demean** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.detrend** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.detrend** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.dftfilter** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.dftfilter** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.hilbert** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.hilbert** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.hpfiltdir** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.hpfiltdir** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.hpfilter** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.hpfilter** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.hpfiltord** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.hpfiltord** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.hpfilttype** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.hpfilttype** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.hpfreq** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.hpfreq** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lnfilter** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lnfilter** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lnfiltord** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lnfiltord** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lnfreq** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lnfreq** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lpfiltdir** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lpfiltdir** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lpfilter** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lpfilter** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lpfiltord** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lpfiltord** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lpfilttype** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lpfilttype** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.lpfreq** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.lpfreq** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.medianfilter** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.medianfilter** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.medianfiltord** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.medianfiltord** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.preproc.rectify** - [ft_rejectvisual](/reference/ft_rejectvisual), [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.preproc.rectify** - [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.prestim** - [ft_artifact_tms](/reference/ft_artifact_tms)  
+**cfg.prestim** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m)  
 
 
-**cfg.prewindow** - [ft_interpolatenan](/reference/ft_interpolatenan)  
+**cfg.prewindow** - [ft_interpolatenan](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interpolatenan.m)  
 
 
-**cfg.projcomb** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.projcomb** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.projection** - [ft_layoutplot](/reference/ft_layoutplot), [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.projection** - [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.projectmom** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.projectmom** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.projmethod** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.projmethod** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.projthresh** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.projthresh** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.projvec** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.projvec** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.projweight** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.projweight** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.pseudovalue** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.pseudovalue** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.psth** - [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth)  
+**cfg.psth** - [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m)  
 
 
 ## Q 
 
-**cfg.querymethod** - [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.querymethod** - [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.queryrange** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.queryrange** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
 ## R 
 
-**cfg.radius** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.radius** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.randomization** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.randomization** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.randomseed** - [ft_componentanalysis](/reference/ft_componentanalysis), [ft_connectivitysimulation](/reference/ft_connectivitysimulation), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo), [ft_steadystatesimulation](/reference/ft_steadystatesimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.randomseed** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m), [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.rawtrial** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.rawtrial** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.readevent** - [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy), [ft_realtime_signalviewer](/reference/realtime/example/ft_realtime_signalviewer)  
+**cfg.readevent** - [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m), [ft_realtime_signalviewer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalviewer.m)  
 
 
-**cfg.rectify** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.rectify** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.reducerank** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_megplanar](/reference/ft_megplanar), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.reducerank** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.refchan** - [ft_realtime_coillocalizer](/reference/realtime/online_meg/ft_realtime_coillocalizer), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.refchan** - [ft_realtime_coillocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_coillocalizer.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.refchannel** - [ft_denoise_pca](/reference/ft_denoise_pca), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_prepare_montage](/reference/ft_prepare_montage), [ft_preprocessing](/reference/ft_preprocessing), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.refchannel** - [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_prepare_montage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_montage.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.refdip** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.refdip** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.reflags** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.reflags** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.refmethod** - [ft_prepare_montage](/reference/ft_prepare_montage), [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.refmethod** - [ft_prepare_montage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_montage.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.rejcomp** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.rejcomp** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.reject** - [ft_regressconfound](/reference/ft_regressconfound)  
+**cfg.reject** - [ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m)  
 
 
-**cfg.rejectclippedspikes** - [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform)  
+**cfg.rejectclippedspikes** - [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m)  
 
 
-**cfg.rejectonpeak** - [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform)  
+**cfg.rejectonpeak** - [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m)  
 
 
-**cfg.rellim** - [ft_realtime_packettimer](/reference/realtime/example/ft_realtime_packettimer)  
+**cfg.rellim** - [ft_realtime_packettimer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_packettimer.m)  
 
 
-**cfg.relnoise** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.relnoise** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.removefield** - [ft_anonymizedata](/reference/ft_anonymizedata)  
+**cfg.removefield** - [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m)  
 
 
-**cfg.removemean** - [ft_timelockanalysis](/reference/ft_timelockanalysis)  
+**cfg.removemean** - [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)  
 
 
-**cfg.removevalue** - [ft_anonymizedata](/reference/ft_anonymizedata)  
+**cfg.removevalue** - [ft_anonymizedata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_anonymizedata.m)  
 
 
-**cfg.renderer** - [ft_clusterplot](/reference/ft_clusterplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_electrodeplacement](/reference/ft_electrodeplacement), [ft_geometryplot](/reference/ft_geometryplot), [ft_layoutplot](/reference/ft_layoutplot), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotCC](/reference/ft_topoplotCC), [ft_topoplotIC](/reference/ft_topoplotIC)  
+**cfg.renderer** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)  
 
 
-**cfg.representation** - [ft_definetrial](/reference/ft_definetrial)  
+**cfg.representation** - [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.reproducescript** - [ft_reproducescript](/reference/ft_reproducescript)  
+**cfg.reproducescript** - [ft_reproducescript](https://github.com/fieldtrip/fieldtrip/blob/master/ft_reproducescript.m)  
 
 
-**cfg.reref** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.reref** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.resample** - [ft_sliceinterp](/reference/ft_sliceinterp), [ft_statistics_crossvalidate](/reference/ft_statistics_crossvalidate)  
+**cfg.resample** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_statistics_crossvalidate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_crossvalidate.m)  
 
 
-**cfg.resamplefs** - [ft_resampledata](/reference/ft_resampledata)  
+**cfg.resamplefs** - [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.residualcheck** - [ft_denoise_hfc](/reference/ft_denoise_hfc)  
+**cfg.residualcheck** - [ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)  
 
 
-**cfg.residualthresh** - [ft_denoise_hfc](/reference/ft_denoise_hfc)  
+**cfg.residualthresh** - [ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)  
 
 
-**cfg.resolution** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis), [ft_volumereslice](/reference/ft_volumereslice)  
+**cfg.resolution** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m), [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)  
 
 
-**cfg.resolutionmatrix** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.resolutionmatrix** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.roi** - [ft_sourceplot](/reference/ft_sourceplot), [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.roi** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.rotate** - [ft_defacemesh](/reference/ft_defacemesh), [ft_defacevolume](/reference/ft_defacevolume), [ft_layoutplot](/reference/ft_layoutplot), [ft_prepare_layout](/reference/ft_prepare_layout), [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.rotate** - [ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m), [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m), [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.rotx** - [ft_sensorplacement](/reference/ft_sensorplacement)  
+**cfg.rotx** - [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)  
 
 
-**cfg.roty** - [ft_sensorplacement](/reference/ft_sensorplacement)  
+**cfg.roty** - [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)  
 
 
-**cfg.rotz** - [ft_sensorplacement](/reference/ft_sensorplacement)  
+**cfg.rotz** - [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)  
 
 
-**cfg.round2nearestvoxel** - [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.round2nearestvoxel** - [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.rows** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.rows** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.runica.anneal** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.anneal** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.annealdeg** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.annealdeg** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.bias** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.bias** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.block** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.block** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.extended** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.extended** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.interput** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.interput** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.logfile** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.logfile** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.lrate** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.lrate** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.maxsteps** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.maxsteps** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.momentum** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.momentum** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.pca** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.pca** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.posact** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.posact** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.specgram** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.specgram** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.sphering** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.sphering** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.stop** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.stop** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.verbose** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.verbose** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.runica.weights** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.runica.weights** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
 ## S 
 
-**cfg.s1.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.s1.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.s1.freq** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s1.freq** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s1.numcycli** - [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.s1.numcycli** - [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.s1.phase** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s1.phase** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s2.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.s2.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.s2.freq** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s2.freq** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s2.numcycli** - [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.s2.numcycli** - [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.s2.phase** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s2.phase** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s3.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.s3.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.s3.freq** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s3.freq** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s3.numcycli** - [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.s3.numcycli** - [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.s3.phase** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s3.phase** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s4.ampl** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s4.ampl** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s4.freq** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s4.freq** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.s4.phase** - [ft_freqsimulation](/reference/ft_freqsimulation)  
+**cfg.s4.phase** - [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m)  
 
 
-**cfg.samperframe** - [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR)  
+**cfg.samperframe** - [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m)  
 
 
-**cfg.sampleindex** - [ft_resampledata](/reference/ft_resampledata)  
+**cfg.sampleindex** - [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)  
 
 
-**cfg.saveaspng** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.saveaspng** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.saveplot** - [ft_realtime_packettimer](/reference/realtime/example/ft_realtime_packettimer)  
+**cfg.saveplot** - [ft_realtime_packettimer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_packettimer.m)  
 
 
-**cfg.scalar** - [ft_math](/reference/ft_math)  
+**cfg.scalar** - [ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)  
 
 
-**cfg.scale** - [ft_channelnormalise](/reference/ft_channelnormalise), [ft_defacemesh](/reference/ft_defacemesh), [ft_defacevolume](/reference/ft_defacevolume)  
+**cfg.scale** - [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m), [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)  
 
 
-**cfg.scaling** - [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.scaling** - [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.scalpsmooth** - [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.scalpsmooth** - [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.scalpthreshold** - [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.scalpthreshold** - [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.scatter** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn)  
+**cfg.scatter** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m)  
 
 
-**cfg.searchrange** - [ft_recodeevent](/reference/ft_recodeevent)  
+**cfg.searchrange** - [ft_recodeevent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_recodeevent.m)  
 
 
-**cfg.selcfg** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.selcfg** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.seldat** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.seldat** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.select** - [ft_multiplotER](/reference/ft_multiplotER), [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.select** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.selectfeature** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.selectfeature** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.selection** - [ft_defacemesh](/reference/ft_defacemesh), [ft_defacevolume](/reference/ft_defacevolume)  
+**cfg.selection** - [ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m), [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)  
 
 
-**cfg.selectmode** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.selectmode** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.selfun** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.selfun** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.senstype** - [ft_channelrepair](/reference/ft_channelrepair)  
+**cfg.senstype** - [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m)  
 
 
-**cfg.serial** - [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.serial** - [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.serialport** - [ft_realtime_sensysproxy](/reference/realtime/example/ft_realtime_sensysproxy)  
+**cfg.serialport** - [ft_realtime_sensysproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_sensysproxy.m)  
 
 
-**cfg.shading** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.shading** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.shaft.along** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.shaft.along** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.shaft.distance** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.shaft.distance** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.shaft.tip** - [ft_electrodeplacement](/reference/ft_electrodeplacement)  
+**cfg.shaft.tip** - [ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)  
 
 
-**cfg.showRawVariation** - [ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)  
+**cfg.showRawVariation** - [ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)  
 
 
-**cfg.showcallinfo** - [ft_icabrowser](/reference/contrib/misc/ft_icabrowser)  
+**cfg.showcallinfo** - [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)  
 
 
-**cfg.showcomment** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR)  
+**cfg.showcomment** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)  
 
 
-**cfg.showinfo** - [ft_analysispipeline](/reference/ft_analysispipeline)  
+**cfg.showinfo** - [ft_analysispipeline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_analysispipeline.m)  
 
 
-**cfg.showlabels** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR)  
+**cfg.showlabels** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)  
 
 
-**cfg.showlegend** - [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.showlegend** - [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.showlocations** - [ft_singleplotER](/reference/ft_singleplotER)  
+**cfg.showlocations** - [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)  
 
 
-**cfg.showoutline** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR)  
+**cfg.showoutline** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)  
 
 
-**cfg.showscale** - [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR)  
+**cfg.showscale** - [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)  
 
 
-**cfg.singleshell.batchsize** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield)  
+**cfg.singleshell.batchsize** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)  
 
 
-**cfg.skipcomnt** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.skipcomnt** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.skipscale** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.skipscale** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.skullsmooth** - [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.skullsmooth** - [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.skullthreshold** - [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.skullthreshold** - [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.slice** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.slice** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.slicedim** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.slicedim** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.slicepos** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.slicepos** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.slicerange** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.slicerange** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.smooth** - [ft_defacevolume](/reference/ft_defacevolume), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_volumedownsample](/reference/ft_volumedownsample)  
+**cfg.smooth** - [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m)  
 
 
-**cfg.smoothFWHM** - [ft_omri_pipeline](/reference/realtime/online_mri/ft_omri_pipeline), [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance)  
+**cfg.smoothFWHM** - [ft_omri_pipeline](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline.m), [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m)  
 
 
-**cfg.snapshot** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.snapshot** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.snapshotfile** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.snapshotfile** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.sobi.n_sources** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.sobi.n_sources** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.sobi.p_correlations** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.sobi.p_correlations** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.source.datafile** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.datafile** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.source.dataformat** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.dataformat** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.source.dataset** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.dataset** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.source.eventfile** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.eventfile** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.source.eventformat** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.eventformat** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.source.headerfile** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.headerfile** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.source.headerformat** - [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy)  
+**cfg.source.headerformat** - [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m)  
 
 
-**cfg.sourcemodel** - [ft_denoise_dssp](/reference/ft_denoise_dssp), [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.sourcemodel** - [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m), [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.sourcemodel.amplitude** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.sourcemodel.amplitude** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.sourcemodel.dim** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.sourcemodel.dim** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.sourcemodel.filter** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.sourcemodel.filter** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.sourcemodel.frequency** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.sourcemodel.frequency** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.sourcemodel.inside** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.sourcemodel.inside** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.sourcemodel.lbex** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.sourcemodel.lbex** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.sourcemodel.leadfield** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.sourcemodel.leadfield** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.sourcemodel.mom** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.sourcemodel.mom** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.sourcemodel.phase** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.sourcemodel.phase** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.sourcemodel.pos** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.sourcemodel.pos** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.sourcemodel.signal** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.sourcemodel.signal** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.sourcemodel.subspace** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.sourcemodel.subspace** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.sourcemodel.tri** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.sourcemodel.tri** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.sourcemodel.unit** - [ft_dipolesimulation](/reference/ft_dipolesimulation)  
+**cfg.sourcemodel.unit** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)  
 
 
-**cfg.sourcemodelstyle** - [ft_geometryplot](/reference/ft_geometryplot)  
+**cfg.sourcemodelstyle** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m)  
 
 
-**cfg.spacemax** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.spacemax** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.spacemin** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.spacemin** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.speed** - [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy)  
+**cfg.speed** - [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m)  
 
 
-**cfg.speedup** - [ft_realtime_dicomproxy](/reference/realtime/example/ft_realtime_dicomproxy)  
+**cfg.speedup** - [ft_realtime_dicomproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_dicomproxy.m)  
 
 
-**cfg.sphere** - [ft_volumelookup](/reference/ft_volumelookup)  
+**cfg.sphere** - [ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)  
 
 
-**cfg.spheremesh** - [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign)  
+**cfg.spheremesh** - [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m)  
 
 
-**cfg.sphereradius** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.sphereradius** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.spherify** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.spherify** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.spikechannel** - [ft_spike_isi](/reference/contrib/spike/ft_spike_isi), [ft_spike_plot_isi](/reference/contrib/spike/ft_spike_plot_isi), [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn), [ft_spike_plot_psth](/reference/contrib/spike/ft_spike_plot_psth), [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster), [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_rate](/reference/contrib/spike/ft_spike_rate), [ft_spike_select](/reference/contrib/spike/ft_spike_select), [ft_spike_waveform](/reference/contrib/spike/ft_spike_waveform), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity), [ft_spiketriggeredaverage](/reference/contrib/spike/ft_spiketriggeredaverage), [ft_spiketriggeredinterpolation](/reference/contrib/spike/ft_spiketriggeredinterpolation), [ft_spiketriggeredspectrum_fft](/reference/contrib/spike/ft_spiketriggeredspectrum_fft), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat)  
+**cfg.spikechannel** - [ft_spike_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_isi.m), [ft_spike_plot_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isi.m), [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m), [ft_spike_plot_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_psth.m), [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m), [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_rate](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate.m), [ft_spike_select](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_select.m), [ft_spike_waveform](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_waveform.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m), [ft_spiketriggeredaverage](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredaverage.m), [ft_spiketriggeredinterpolation](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredinterpolation.m), [ft_spiketriggeredspectrum_fft](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_fft.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m)  
 
 
-**cfg.spikelength** - [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.spikelength** - [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.spikesel** - [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat)  
+**cfg.spikesel** - [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m)  
 
 
-**cfg.split** - [ft_componentanalysis](/reference/ft_componentanalysis), [ft_denoise_prewhiten](/reference/ft_denoise_prewhiten)  
+**cfg.split** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_denoise_prewhiten](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_prewhiten.m)  
 
 
-**cfg.spm.cost_fun** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.cost_fun** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.fwhm** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.fwhm** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.params** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.params** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.regtype** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.regtype** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.sep** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.sep** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.smoref** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.smoref** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.smosrc** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.smosrc** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spm.tol** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.spm.tol** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.spmmethod** - [ft_electroderealign](/reference/ft_electroderealign), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.spmmethod** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.spmparams** - [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.spmparams** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.spmversion** - [ft_electroderealign](/reference/ft_electroderealign), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_volumebiascorrect](/reference/ft_volumebiascorrect), [ft_volumedownsample](/reference/ft_volumedownsample), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumerealign](/reference/ft_volumerealign), [ft_volumesegment](/reference/ft_volumesegment), [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.spmversion** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_volumebiascorrect](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumebiascorrect.m), [ft_volumedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumedownsample.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m), [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.ssp** - [ft_denoise_ssp](/reference/ft_denoise_ssp)  
+**cfg.ssp** - [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)  
 
 
-**cfg.sss** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.sss** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.sss.chunkszie** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.sss.chunkszie** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.sss.order_in** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.sss.order_in** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.sss.order_out** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.sss.order_out** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.sss.origin** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.sss.origin** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.sss.thr** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.sss.thr** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.standardisedata** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.standardisedata** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.standardiserefdata** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.standardiserefdata** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.statistic** - [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_crossvalidate](/reference/ft_statistics_crossvalidate), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo), [ft_statistics_stats](/reference/ft_statistics_stats)  
+**cfg.statistic** - [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_crossvalidate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_crossvalidate.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m), [ft_statistics_stats](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_stats.m)  
 
 
-**cfg.stimuli** - [ft_spike_rate_orituning](/reference/contrib/spike/ft_spike_rate_orituning)  
+**cfg.stimuli** - [ft_spike_rate_orituning](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate_orituning.m)  
 
 
-**cfg.stimulus1.isi** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.isi** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.isijitter** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.isijitter** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.kernelduration** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.kernelduration** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.kernelshape** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.kernelshape** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.mode** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.mode** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.number** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.number** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.onset** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.onset** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus1.onsetjitter** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus1.onsetjitter** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.condition** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.condition** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.gain** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.gain** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.isi** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.isi** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.isijitter** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.isijitter** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.kernelduration** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.kernelduration** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.kernelshape** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.kernelshape** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.mode** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.mode** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.number** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.number** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.onset** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.onset** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.stimulus2.onsetjitter** - [ft_steadystatesimulation](/reference/ft_steadystatesimulation)  
+**cfg.stimulus2.onsetjitter** - [ft_steadystatesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_steadystatesimulation.m)  
 
 
-**cfg.style** - [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.style** - [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.submethod** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.submethod** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.subplotsize** - [ft_clusterplot](/reference/ft_clusterplot)  
+**cfg.subplotsize** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m)  
 
 
-**cfg.supchan** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.supchan** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.supdip** - [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.supdip** - [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.supmethod** - [ft_sourcedescriptives](/reference/ft_sourcedescriptives)  
+**cfg.supmethod** - [ft_sourcedescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcedescriptives.m)  
 
 
-**cfg.surfdownsample** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.surfdownsample** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.surffile** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.surffile** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.surfinflated** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.surfinflated** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.symmetry** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.symmetry** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
 ## T 
 
-**cfg.t_ftimwin** - [ft_mvaranalysis](/reference/ft_mvaranalysis)  
+**cfg.t_ftimwin** - [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m)  
 
 
-**cfg.tail** - [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo), [ft_statistics_stats](/reference/ft_statistics_stats)  
+**cfg.tail** - [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m), [ft_statistics_stats](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_stats.m)  
 
 
-**cfg.taper** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_spiketriggeredspectrum_fft](/reference/contrib/spike/ft_spiketriggeredspectrum_fft)  
+**cfg.taper** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_spiketriggeredspectrum_fft](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_fft.m)  
 
 
-**cfg.tapsmofrq** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_spiketriggeredspectrum_convol](/reference/contrib/spike/ft_spiketriggeredspectrum_convol), [ft_spiketriggeredspectrum_fft](/reference/contrib/spike/ft_spiketriggeredspectrum_fft)  
+**cfg.tapsmofrq** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_spiketriggeredspectrum_convol](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_convol.m), [ft_spiketriggeredspectrum_fft](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_fft.m)  
 
 
-**cfg.target** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.target** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.target.datafile** - [ft_realtime_asaproxy](/reference/realtime/example/ft_realtime_asaproxy), [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_ctfproxy](/reference/realtime/example/ft_realtime_ctfproxy), [ft_realtime_dicomproxy](/reference/realtime/example/ft_realtime_dicomproxy), [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy), [ft_realtime_fmriproxy](/reference/realtime/example/ft_realtime_fmriproxy), [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy), [ft_realtime_micromedproxy](/reference/realtime/example/ft_realtime_micromedproxy), [ft_realtime_modeegproxy](/reference/realtime/example/ft_realtime_modeegproxy), [ft_realtime_neuralynxproxy](/reference/realtime/example/ft_realtime_neuralynxproxy), [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy), [ft_realtime_sensysproxy](/reference/realtime/example/ft_realtime_sensysproxy), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.target.datafile** - [ft_realtime_asaproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asaproxy.m), [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_ctfproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_ctfproxy.m), [ft_realtime_dicomproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_dicomproxy.m), [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m), [ft_realtime_fmriproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriproxy.m), [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m), [ft_realtime_micromedproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_micromedproxy.m), [ft_realtime_modeegproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_modeegproxy.m), [ft_realtime_neuralynxproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_neuralynxproxy.m), [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m), [ft_realtime_sensysproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_sensysproxy.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.target.dataformat** - [ft_realtime_asaproxy](/reference/realtime/example/ft_realtime_asaproxy), [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_ctfproxy](/reference/realtime/example/ft_realtime_ctfproxy), [ft_realtime_downsample](/reference/realtime/example/ft_realtime_downsample), [ft_realtime_fileproxy](/reference/realtime/example/ft_realtime_fileproxy), [ft_realtime_jaga16proxy](/reference/realtime/example/ft_realtime_jaga16proxy), [ft_realtime_micromedproxy](/reference/realtime/example/ft_realtime_micromedproxy), [ft_realtime_modeegproxy](/reference/realtime/example/ft_realtime_modeegproxy), [ft_realtime_neuralynxproxy](/reference/realtime/example/ft_realtime_neuralynxproxy), [ft_realtime_pooraudioproxy](/reference/realtime/example/ft_realtime_pooraudioproxy), [ft_realtime_sensysproxy](/reference/realtime/example/ft_realtime_sensysproxy), [ft_realtime_signalproxy](/reference/realtime/example/ft_realtime_signalproxy), [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.target.dataformat** - [ft_realtime_asaproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_asaproxy.m), [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_ctfproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_ctfproxy.m), [ft_realtime_downsample](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_downsample.m), [ft_realtime_fileproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fileproxy.m), [ft_realtime_jaga16proxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_jaga16proxy.m), [ft_realtime_micromedproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_micromedproxy.m), [ft_realtime_modeegproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_modeegproxy.m), [ft_realtime_neuralynxproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_neuralynxproxy.m), [ft_realtime_pooraudioproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_pooraudioproxy.m), [ft_realtime_sensysproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_sensysproxy.m), [ft_realtime_signalproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_signalproxy.m), [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.target.eventfile** - [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_micromedproxy](/reference/realtime/example/ft_realtime_micromedproxy)  
+**cfg.target.eventfile** - [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_micromedproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_micromedproxy.m)  
 
 
-**cfg.target.eventformat** - [ft_realtime_brainampproxy](/reference/realtime/example/ft_realtime_brainampproxy), [ft_realtime_micromedproxy](/reference/realtime/example/ft_realtime_micromedproxy)  
+**cfg.target.eventformat** - [ft_realtime_brainampproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_brainampproxy.m), [ft_realtime_micromedproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_micromedproxy.m)  
 
 
-**cfg.target.label** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.target.label** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.target.pos** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.target.pos** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.tempdir** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.tempdir** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.template** - [ft_megrealign](/reference/ft_megrealign), [ft_prepare_mesh](/reference/ft_prepare_mesh), [ft_prepare_neighbours](/reference/ft_prepare_neighbours), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_sensorplacement](/reference/ft_sensorplacement), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.template** - [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m), [ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.template.axes** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.axes** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.elec** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.elec** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.grad** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.grad** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.headmodel** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.headmodel** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.headmodelstyle** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.headmodelstyle** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.headshape** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.headshape** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.headshapestyle** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.headshapestyle** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.mesh** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.mesh** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.mri** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.mri** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.template.opto** - [ft_interactiverealign](/reference/ft_interactiverealign)  
+**cfg.template.opto** - [ft_interactiverealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_interactiverealign.m)  
 
 
-**cfg.templatecoordsys** - [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.templatecoordsys** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.templatemask** - [ft_volumenormalise](/reference/ft_volumenormalise)  
+**cfg.templatemask** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)  
 
 
-**cfg.templatemri** - [ft_electroderealign](/reference/ft_electroderealign), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.templatemri** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.tempname** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.tempname** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.tensors_filename** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.tensors_filename** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.testtrials** - [ft_denoise_tsr](/reference/ft_denoise_tsr)  
+**cfg.testtrials** - [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m)  
 
 
-**cfg.threshold** - [ft_badchannel](/reference/ft_badchannel), [ft_baddata](/reference/ft_baddata), [ft_badsegment](/reference/ft_badsegment), [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_heartrate](/reference/ft_heartrate), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_realtime_heartbeatdetect](/reference/realtime/example/ft_realtime_heartbeatdetect)  
+**cfg.threshold** - [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_baddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_baddata.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m), [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_realtime_heartbeatdetect](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_heartbeatdetect.m)  
 
 
-**cfg.tight** - [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.tight** - [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.time** - [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_resampledata](/reference/ft_resampledata), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.time** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.time_label** - [ft_sourceplot_interactive](/reference/ft_sourceplot_interactive)  
+**cfg.time_label** - [ft_sourceplot_interactive](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot_interactive.m)  
 
 
-**cfg.timestampdefinition** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection), [ft_spikedownsample](/reference/contrib/spike/ft_spikedownsample)  
+**cfg.timestampdefinition** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m), [ft_spikedownsample](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedownsample.m)  
 
 
-**cfg.timestampspersecond** - [ft_spike_maketrials](/reference/contrib/spike/ft_spike_maketrials)  
+**cfg.timestampspersecond** - [ft_spike_maketrials](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_maketrials.m)  
 
 
-**cfg.timwin** - [ft_spikedensity](/reference/contrib/spike/ft_spikedensity), [ft_spiketriggeredaverage](/reference/contrib/spike/ft_spiketriggeredaverage), [ft_spiketriggeredinterpolation](/reference/contrib/spike/ft_spiketriggeredinterpolation), [ft_spiketriggeredspectrum_fft](/reference/contrib/spike/ft_spiketriggeredspectrum_fft), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.timwin** - [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m), [ft_spiketriggeredaverage](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredaverage.m), [ft_spiketriggeredinterpolation](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredinterpolation.m), [ft_spiketriggeredspectrum_fft](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_fft.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
-**cfg.tissue** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel), [ft_prepare_mesh](/reference/ft_prepare_mesh)  
+**cfg.tissue** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m), [ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)  
 
 
-**cfg.tissueval** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.tissueval** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.title** - [ft_geometryplot](/reference/ft_geometryplot), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_sliceinterp](/reference/ft_sliceinterp), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotIC](/reference/ft_topoplotIC)  
+**cfg.title** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)  
 
 
-**cfg.toi** - [ft_clusterplot](/reference/ft_clusterplot), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_mvaranalysis](/reference/ft_mvaranalysis)  
+**cfg.toi** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m)  
 
 
-**cfg.toilim** - [ft_freqgrandaverage](/reference/ft_freqgrandaverage), [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.toilim** - [ft_freqgrandaverage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqgrandaverage.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.tolerance** - [ft_appendfreq](/reference/ft_appendfreq), [ft_appendtimelock](/reference/ft_appendtimelock), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign)  
+**cfg.tolerance** - [ft_appendfreq](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendfreq.m), [ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m)  
 
 
-**cfg.topolabel** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.topolabel** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.topplotfunc** - [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.topplotfunc** - [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.topplotsize** - [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.topplotsize** - [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.tpm** - [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.tpm** - [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.transform** - [ft_prepare_headmodel](/reference/ft_prepare_headmodel)  
+**cfg.transform** - [ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)  
 
 
-**cfg.translate** - [ft_defacemesh](/reference/ft_defacemesh), [ft_defacevolume](/reference/ft_defacevolume)  
+**cfg.translate** - [ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m), [ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)  
 
 
-**cfg.trialborders** - [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster)  
+**cfg.trialborders** - [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m)  
 
 
-**cfg.trialdef** - [ft_definetrial](/reference/ft_definetrial)  
+**cfg.trialdef** - [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.trialdef.eventtype** - [ft_artifact_tms](/reference/ft_artifact_tms), [ft_definetrial](/reference/ft_definetrial)  
+**cfg.trialdef.eventtype** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.trialdef.eventvalue** - [ft_artifact_tms](/reference/ft_artifact_tms), [ft_definetrial](/reference/ft_definetrial)  
+**cfg.trialdef.eventvalue** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.trialdef.poststim** - [ft_definetrial](/reference/ft_definetrial)  
+**cfg.trialdef.poststim** - [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.trialdef.prestim** - [ft_definetrial](/reference/ft_definetrial)  
+**cfg.trialdef.prestim** - [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.trialdef.triallength** - [ft_definetrial](/reference/ft_definetrial)  
+**cfg.trialdef.triallength** - [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)  
 
 
-**cfg.trialfun** - [ft_artifact_tms](/reference/ft_artifact_tms), [ft_definetrial](/reference/ft_definetrial), [ft_realtime_average](/reference/realtime/example/ft_realtime_average), [ft_realtime_classification](/reference/realtime/example/ft_realtime_classification), [ft_realtime_oddball](/reference/realtime/online_eeg/ft_realtime_oddball), [ft_realtime_selectiveaverage](/reference/realtime/example/ft_realtime_selectiveaverage)  
+**cfg.trialfun** - [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m), [ft_realtime_average](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_average.m), [ft_realtime_classification](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_classification.m), [ft_realtime_oddball](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_eeg/ft_realtime_oddball.m), [ft_realtime_selectiveaverage](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_selectiveaverage.m)  
 
 
-**cfg.triallength** - [ft_connectivitysimulation](/reference/ft_connectivitysimulation)  
+**cfg.triallength** - [ft_connectivitysimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivitysimulation.m)  
 
 
-**cfg.trials** - [ft_badchannel](/reference/ft_badchannel), [ft_baddata](/reference/ft_baddata), [ft_badsegment](/reference/ft_badsegment), [ft_channelnormalise](/reference/ft_channelnormalise), [ft_channelrepair](/reference/ft_channelrepair), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_denoise_amm](/reference/ft_denoise_amm), [ft_denoise_dssp](/reference/ft_denoise_dssp), [ft_denoise_hfc](/reference/ft_denoise_hfc), [ft_denoise_pca](/reference/ft_denoise_pca), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_denoise_sss](/reference/ft_denoise_sss), [ft_denoise_synthetic](/reference/ft_denoise_synthetic), [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_detect_movement](/reference/ft_detect_movement), [ft_eventtiminganalysis](/reference/ft_eventtiminganalysis), [ft_freqanalysis](/reference/ft_freqanalysis), [ft_freqdescriptives](/reference/ft_freqdescriptives), [ft_megplanar](/reference/ft_megplanar), [ft_megrealign](/reference/ft_megrealign), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_preprocessing](/reference/ft_preprocessing), [ft_redefinetrial](/reference/ft_redefinetrial), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_resampledata](/reference/ft_resampledata), [ft_scalpcurrentdensity](/reference/ft_scalpcurrentdensity), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_spike_isi](/reference/contrib/spike/ft_spike_isi), [ft_spike_jpsth](/reference/contrib/spike/ft_spike_jpsth), [ft_spike_plot_raster](/reference/contrib/spike/ft_spike_plot_raster), [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_rate](/reference/contrib/spike/ft_spike_rate), [ft_spike_select](/reference/contrib/spike/ft_spike_select), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity), [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat), [ft_timelockanalysis](/reference/ft_timelockanalysis), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.trials** - [ft_badchannel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badchannel.m), [ft_baddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_baddata.m), [ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m), [ft_channelnormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelnormalise.m), [ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m), [ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m), [ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m), [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m), [ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m), [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_detect_movement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_detect_movement.m), [ft_eventtiminganalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_eventtiminganalysis.m), [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m), [ft_megplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megplanar.m), [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m), [ft_scalpcurrentdensity](https://github.com/fieldtrip/fieldtrip/blob/master/ft_scalpcurrentdensity.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_spike_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_isi.m), [ft_spike_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_jpsth.m), [ft_spike_plot_raster](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_raster.m), [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_rate](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate.m), [ft_spike_select](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_select.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m), [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m), [ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.trigger** - [ft_realtime_synchronous](/reference/realtime/example/ft_realtime_synchronous)  
+**cfg.trigger** - [ft_realtime_synchronous](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_synchronous.m)  
 
 
-**cfg.trl** - [ft_artifact_clip](/reference/ft_artifact_clip), [ft_artifact_ecg](/reference/ft_artifact_ecg), [ft_artifact_eog](/reference/ft_artifact_eog), [ft_artifact_jump](/reference/ft_artifact_jump), [ft_artifact_muscle](/reference/ft_artifact_muscle), [ft_artifact_threshold](/reference/ft_artifact_threshold), [ft_artifact_tms](/reference/ft_artifact_tms), [ft_artifact_zvalue](/reference/ft_artifact_zvalue), [ft_audiovideobrowser](/reference/ft_audiovideobrowser), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_headmovement](/reference/ft_headmovement), [ft_preprocessing](/reference/ft_preprocessing), [ft_redefinetrial](/reference/ft_redefinetrial), [ft_spike_maketrials](/reference/contrib/spike/ft_spike_maketrials)  
+**cfg.trl** - [ft_artifact_clip](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_clip.m), [ft_artifact_ecg](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_ecg.m), [ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m), [ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m), [ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m), [ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m), [ft_artifact_tms](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_tms.m), [ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m), [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_headmovement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headmovement.m), [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m), [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m), [ft_spike_maketrials](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_maketrials.m)  
 
 
-**cfg.trllen** - [ft_dipolesimulation](/reference/ft_dipolesimulation), [ft_freqsimulation](/reference/ft_freqsimulation), [ft_timelocksimulation](/reference/ft_timelocksimulation)  
+**cfg.trllen** - [ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m), [ft_freqsimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqsimulation.m), [ft_timelocksimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelocksimulation.m)  
 
 
-**cfg.trlunit** - [ft_spike_maketrials](/reference/contrib/spike/ft_spike_maketrials)  
+**cfg.trlunit** - [ft_spike_maketrials](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_maketrials.m)  
 
 
-**cfg.truncate** - [ft_denoise_pca](/reference/ft_denoise_pca)  
+**cfg.truncate** - [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m)  
 
 
-**cfg.tstep** - [ft_statistics_mvpa](/reference/ft_statistics_mvpa)  
+**cfg.tstep** - [ft_statistics_mvpa](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_mvpa.m)  
 
 
 ## U 
 
-**cfg.unit** - [ft_geometryplot](/reference/ft_geometryplot), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)  
+**cfg.unit** - [ft_geometryplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_geometryplot.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)  
 
 
-**cfg.unmixing** - [ft_componentanalysis](/reference/ft_componentanalysis)  
+**cfg.unmixing** - [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)  
 
 
-**cfg.updateheadposition** - [ft_denoise_sss](/reference/ft_denoise_sss)  
+**cfg.updateheadposition** - [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)  
 
 
-**cfg.updatesens** - [ft_combineplanar](/reference/ft_combineplanar), [ft_componentanalysis](/reference/ft_componentanalysis), [ft_denoise_amm](/reference/ft_denoise_amm), [ft_denoise_hfc](/reference/ft_denoise_hfc), [ft_denoise_pca](/reference/ft_denoise_pca), [ft_denoise_prewhiten](/reference/ft_denoise_prewhiten), [ft_denoise_ssp](/reference/ft_denoise_ssp), [ft_denoise_sss](/reference/ft_denoise_sss), [ft_denoise_synthetic](/reference/ft_denoise_synthetic), [ft_denoise_tsr](/reference/ft_denoise_tsr), [ft_rejectcomponent](/reference/ft_rejectcomponent)  
+**cfg.updatesens** - [ft_combineplanar](https://github.com/fieldtrip/fieldtrip/blob/master/ft_combineplanar.m), [ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m), [ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m), [ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m), [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m), [ft_denoise_prewhiten](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_prewhiten.m), [ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m), [ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m), [ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m), [ft_denoise_tsr](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_tsr.m), [ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)  
 
 
-**cfg.updatetrialinfo** - [ft_redefinetrial](/reference/ft_redefinetrial)  
+**cfg.updatetrialinfo** - [ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)  
 
 
-**cfg.usefftfilt** - [ft_preprocessing](/reference/ft_preprocessing)  
+**cfg.usefftfilt** - [ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)  
 
 
-**cfg.uvar** - [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.uvar** - [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
 ## V 
 
-**cfg.variance** - [ft_freqdescriptives](/reference/ft_freqdescriptives)  
+**cfg.variance** - [ft_freqdescriptives](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqdescriptives.m)  
 
 
-**cfg.vartriallen** - [ft_spike_psth](/reference/contrib/spike/ft_spike_psth), [ft_spike_rate](/reference/contrib/spike/ft_spike_rate), [ft_spike_xcorr](/reference/contrib/spike/ft_spike_xcorr), [ft_spikedensity](/reference/contrib/spike/ft_spikedensity)  
+**cfg.vartriallen** - [ft_spike_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_psth.m), [ft_spike_rate](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_rate.m), [ft_spike_xcorr](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_xcorr.m), [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m)  
 
 
-**cfg.velocity2D.kernel** - [ft_detect_movement](/reference/ft_detect_movement)  
+**cfg.velocity2D.kernel** - [ft_detect_movement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_detect_movement.m)  
 
 
-**cfg.verbose** - [ft_neighbourplot](/reference/ft_neighbourplot)  
+**cfg.verbose** - [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m)  
 
 
-**cfg.verify** - [ft_megrealign](/reference/ft_megrealign)  
+**cfg.verify** - [ft_megrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_megrealign.m)  
 
 
-**cfg.vertexcolor** - [ft_sourceplot](/reference/ft_sourceplot)  
+**cfg.vertexcolor** - [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)  
 
 
-**cfg.verticalpadding** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old)  
+**cfg.verticalpadding** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m)  
 
 
-**cfg.videofile** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser)  
+**cfg.videofile** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m)  
 
 
-**cfg.videohdr** - [ft_audiovideobrowser](/reference/ft_audiovideobrowser)  
+**cfg.videohdr** - [ft_audiovideobrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_audiovideobrowser.m)  
 
 
-**cfg.viewmode** - [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_multiplotER](/reference/ft_multiplotER), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.viewmode** - [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.viewpoint** - [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.viewpoint** - [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.viewresult** - [ft_volumerealign](/reference/ft_volumerealign)  
+**cfg.viewresult** - [ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)  
 
 
-**cfg.visible** - [ft_clusterplot](/reference/ft_clusterplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_layoutplot](/reference/ft_layoutplot), [ft_neighbourplot](/reference/ft_neighbourplot), [ft_sourceplot](/reference/ft_sourceplot), [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.visible** - [ft_clusterplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_clusterplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_layoutplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_layoutplot.m), [ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m), [ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m), [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.vmpversion** - [ft_volumewrite](/reference/ft_volumewrite)  
+**cfg.vmpversion** - [ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)  
 
 
-**cfg.voxels** - [ft_realtime_fmriproxy](/reference/realtime/example/ft_realtime_fmriproxy)  
+**cfg.voxels** - [ft_realtime_fmriproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriproxy.m)  
 
 
 ## W 
 
-**cfg.ward** - [ft_spikesorting](/reference/contrib/spike/ft_spikesorting)  
+**cfg.ward** - [ft_spikesorting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesorting.m)  
 
 
-**cfg.ward.distance** - [ft_spikesorting](/reference/contrib/spike/ft_spikesorting)  
+**cfg.ward.distance** - [ft_spikesorting](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikesorting.m)  
 
 
-**cfg.warp** - [ft_electroderealign](/reference/ft_electroderealign)  
+**cfg.warp** - [ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)  
 
 
-**cfg.weight** - [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.weight** - [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.whichEcho** - [ft_omri_pipeline_nuisance](/reference/realtime/online_mri/ft_omri_pipeline_nuisance)  
+**cfg.whichEcho** - [ft_omri_pipeline_nuisance](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_pipeline_nuisance.m)  
 
 
-**cfg.whitebg** - [ft_sliceinterp](/reference/ft_sliceinterp)  
+**cfg.whitebg** - [ft_sliceinterp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sliceinterp.m)  
 
 
-**cfg.width** - [ft_freqanalysis](/reference/ft_freqanalysis), [ft_prepare_layout](/reference/ft_prepare_layout)  
+**cfg.width** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m), [ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)  
 
 
-**cfg.widthparam** - [ft_topoplotCC](/reference/ft_topoplotCC)  
+**cfg.widthparam** - [ft_topoplotCC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotCC.m)  
 
 
-**cfg.window** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth)  
+**cfg.window** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m)  
 
 
-**cfg.windowlength** - [ft_freqanalysis](/reference/ft_freqanalysis)  
+**cfg.windowlength** - [ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)  
 
 
-**cfg.winfunc** - [ft_spikedensity](/reference/contrib/spike/ft_spikedensity)  
+**cfg.winfunc** - [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m)  
 
 
-**cfg.winfuncopt** - [ft_spikedensity](/reference/contrib/spike/ft_spikedensity)  
+**cfg.winfuncopt** - [ft_spikedensity](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedensity.m)  
 
 
-**cfg.winlen** - [ft_spike_plot_isireturn](/reference/contrib/spike/ft_spike_plot_isireturn), [ft_spike_plot_jpsth](/reference/contrib/spike/ft_spike_plot_jpsth)  
+**cfg.winlen** - [ft_spike_plot_isireturn](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isireturn.m), [ft_spike_plot_jpsth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_jpsth.m)  
 
 
-**cfg.winstepsize** - [ft_spiketriggeredspectrum_stat](/reference/contrib/spike/ft_spiketriggeredspectrum_stat)  
+**cfg.winstepsize** - [ft_spiketriggeredspectrum_stat](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spiketriggeredspectrum_stat.m)  
 
 
-**cfg.write** - [ft_sensorplacement](/reference/ft_sensorplacement), [ft_volumenormalise](/reference/ft_volumenormalise), [ft_volumesegment](/reference/ft_volumesegment)  
+**cfg.write** - [ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m), [ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m), [ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)  
 
 
-**cfg.writeaccel** - [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.writeaccel** - [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.writebattery** - [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.writebattery** - [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.writecounter** - [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.writecounter** - [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.writeeeg** - [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.writeeeg** - [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.writegyro** - [ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)  
+**cfg.writegyro** - [ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)  
 
 
-**cfg.wvar** - [ft_statistics_analytic](/reference/ft_statistics_analytic), [ft_statistics_montecarlo](/reference/ft_statistics_montecarlo)  
+**cfg.wvar** - [ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m), [ft_statistics_montecarlo](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_montecarlo.m)  
 
 
 ## X 
 
-**cfg.xgrid** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.xgrid** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.xlim** - [ft_connectivityplot](/reference/ft_connectivityplot), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.xlim** - [ft_connectivityplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityplot.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.xrange** - [ft_volumereslice](/reference/ft_volumereslice)  
+**cfg.xrange** - [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)  
 
 
-**cfg.xscale** - [ft_appendlayout](/reference/ft_appendlayout)  
+**cfg.xscale** - [ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m)  
 
 
 ## Y 
 
-**cfg.ygrid** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.ygrid** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.ylim** - [ft_connectivityplot](/reference/ft_connectivityplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotER](/reference/ft_multiplotER), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_rejectvisual](/reference/ft_rejectvisual), [ft_singleplotER](/reference/ft_singleplotER), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_spike_plot_isi](/reference/contrib/spike/ft_spike_plot_isi), [ft_spike_plot_psth](/reference/contrib/spike/ft_spike_plot_psth), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.ylim** - [ft_connectivityplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m), [ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_spike_plot_isi](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_isi.m), [ft_spike_plot_psth](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spike_plot_psth.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.yrange** - [ft_volumereslice](/reference/ft_volumereslice)  
+**cfg.yrange** - [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)  
 
 
-**cfg.yscale** - [ft_appendlayout](/reference/ft_appendlayout)  
+**cfg.yscale** - [ft_appendlayout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendlayout.m)  
 
 
 ## Z 
 
-**cfg.zgrid** - [ft_dipolefitting](/reference/ft_dipolefitting), [ft_prepare_leadfield](/reference/ft_prepare_leadfield), [ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel), [ft_sourceanalysis](/reference/ft_sourceanalysis)  
+**cfg.zgrid** - [ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m), [ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m), [ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m), [ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)  
 
 
-**cfg.zlim** - [ft_connectivityplot](/reference/ft_connectivityplot), [ft_databrowser](/reference/ft_databrowser), [ft_databrowser_old](/reference/ft_databrowser_old), [ft_icabrowser](/reference/contrib/misc/ft_icabrowser), [ft_movieplotER](/reference/ft_movieplotER), [ft_movieplotTFR](/reference/ft_movieplotTFR), [ft_multiplotTFR](/reference/ft_multiplotTFR), [ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer), [ft_singleplotTFR](/reference/ft_singleplotTFR), [ft_topoplotER](/reference/ft_topoplotER), [ft_topoplotIC](/reference/ft_topoplotIC), [ft_topoplotTFR](/reference/ft_topoplotTFR)  
+**cfg.zlim** - [ft_connectivityplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityplot.m), [ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m), [ft_databrowser_old](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser_old.m), [ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m), [ft_movieplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotER.m), [ft_movieplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_movieplotTFR.m), [ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m), [ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m), [ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m), [ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m), [ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m), [ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)  
 
 
-**cfg.zrange** - [ft_volumereslice](/reference/ft_volumereslice)  
+**cfg.zrange** - [ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)  
 
 
-**cfg.zscore** - [ft_denoise_pca](/reference/ft_denoise_pca), [ft_mvaranalysis](/reference/ft_mvaranalysis)  
+**cfg.zscore** - [ft_denoise_pca](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_pca.m), [ft_mvaranalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_mvaranalysis.m)  
 
 
-**cfg.zthresh.mindist** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.zthresh.mindist** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.zthresh.neg** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.zthresh.neg** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.zthresh.offset** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.zthresh.offset** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 
-**cfg.zthresh.pos** - [ft_spikedetection](/reference/contrib/spike/ft_spikedetection)  
+**cfg.zthresh.pos** - [ft_spikedetection](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/spike/ft_spikedetection.m)  
 
 

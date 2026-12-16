@@ -27,7 +27,7 @@ This particular iEEG dataset was chosen for three reasons. First, it contains ne
 
 ### The dataset used in this tutorial
 
-The original dataset (after defacing the imaging data with **[ft_defacevolume](/reference/ft_defacevolume)**) and the processed results are available for download from [zenodo](https://doi.org/10.5281/zenodo.1201560). Raw DICOM images and recording files are not shared to protect the subject's identity.
+The original dataset (after defacing the imaging data with **[ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)**) and the processed results are available for download from [zenodo](https://doi.org/10.5281/zenodo.1201560). Raw DICOM images and recording files are not shared to protect the subject's identity.
 
 The individual files can also be downloaded from our [download server](https://download.fieldtriptoolbox.org/tutorial/human_ecog/).  
 
@@ -126,7 +126,7 @@ CRITICAL STEP To correctly fuse the MRI and CT scans at a later step, accuracy i
     cfg.coordsys  = 'ctf';
     ct_ctf = ft_volumerealign(cfg, ct);
 
-**12**) Automatically convert the CT's coordinate system into an approximation of the ACPC coordinate system, the same system the anatomical MRI was aligned to. The call to **[ft_hastoolbox](/reference/utilities/ft_hastoolbox)** ensures that the required SPM toolbox is on the path.
+**12**) Automatically convert the CT's coordinate system into an approximation of the ACPC coordinate system, the same system the anatomical MRI was aligned to. The call to **[ft_hastoolbox](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_hastoolbox.m)** ensures that the required SPM toolbox is on the path.
 
     ft_hastoolbox('spm12', 1);
     ct_acpc = ft_convert_coordsys(ct_ctf, 'acpc');
@@ -158,19 +158,19 @@ CRITICAL STEP Accuracy of the fusion operation is important for correctly placin
 
 ### Electrode placement
 
-**16**) Import the header information from the recording file, if possible. By giving the electrode labels originating from the header as input to **[ft_electrodeplacement](/reference/ft_electrodeplacement)** in the next step, the labels will appear as a to-do list during the interactive electrode placement activity. A second benefit is that the electrode locations can be directly assigned to labels collected from the recording file, obviating the need to sort and rename electrodes to match the electrophysiological data.
+**16**) Import the header information from the recording file, if possible. By giving the electrode labels originating from the header as input to **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** in the next step, the labels will appear as a to-do list during the interactive electrode placement activity. A second benefit is that the electrode locations can be directly assigned to labels collected from the recording file, obviating the need to sort and rename electrodes to match the electrophysiological data.
 
 {% include markup/yellow %}
-Raw recording files are not shared, in order to protect the subject's identity. For tutorial purposes, load the header, which is normally obtained using **[ft_read_header](/reference/fileio/ft_read_header)**, and continue with step 17:
+Raw recording files are not shared, in order to protect the subject's identity. For tutorial purposes, load the header, which is normally obtained using **[ft_read_header](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_header.m)**, and continue with step 17:
 
     load([subjID '_hdr.mat']);
 {% include markup/end %}
 
     hdr = ft_read_header(<path to recording file>);
 
-**17**) Localize the electrodes in the post-implant CT with **[ft_electrodeplacement](/reference/ft_electrodeplacement)**, shown in the figure below. Clicking an electrode label in the list will directly assign that label to the current crosshair location ([Supplementary Video 4](https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-018-0009-6/MediaObjects/41596_2018_9_MOESM9_ESM.mp4)). Several in-app features facilitate efficient yet precise navigation of the anatomical image, such as a zoom mode, a magnet option that transports the crosshair to the nearest weighted maximum with subvoxel accuracy (or minimum in case of a post-implant MRI), and an interactive three-dimensional scatter figure that is linked to the two-dimensional volume representations.
+**17**) Localize the electrodes in the post-implant CT with **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)**, shown in the figure below. Clicking an electrode label in the list will directly assign that label to the current crosshair location ([Supplementary Video 4](https://static-content.springer.com/esm/art%3A10.1038%2Fs41596-018-0009-6/MediaObjects/41596_2018_9_MOESM9_ESM.mp4)). Several in-app features facilitate efficient yet precise navigation of the anatomical image, such as a zoom mode, a magnet option that transports the crosshair to the nearest weighted maximum with subvoxel accuracy (or minimum in case of a post-implant MRI), and an interactive three-dimensional scatter figure that is linked to the two-dimensional volume representations.
 
-Furthermore, passing on the pre-implant MRI, fsmri_acpc, to **[ft_electrodeplacement](/reference/ft_electrodeplacement)** allows toggling between CT and MRI views for the identification of specific electrodes based on their anatomical location. Generally, electrode #1 is the electrode farthest away from the craniotomy or burr hole in case of depths and single-row strips.
+Furthermore, passing on the pre-implant MRI, fsmri_acpc, to **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** allows toggling between CT and MRI views for the identification of specific electrodes based on their anatomical location. Generally, electrode #1 is the electrode farthest away from the craniotomy or burr hole in case of depths and single-row strips.
 
 The present subject had 6 bilateral depths targeting left and right amygdalae (LAM/RAM) and the heads/anterior and tails/posterior of both hippocampi (LHH/RHH & LTH/RTH). Furthermore, one depth targeted right occipital cortex (ROC). Careful notes taken during surgery and recording are critical for determining the numbering of grid and multi-row strip electrodes. For an example, see this [schematic drawing](https://zenodo.org/record/1201560/files/SubjectUCI29_grids.png?download=1) of the left parietal and temporal grids (LPG/LTG).
 

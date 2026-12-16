@@ -6,7 +6,7 @@ tags: [guidelines, development]
 When you add documentation, please consider the following documentation guidelines to keep it consistent with other documentation and to facilitate cross-linking.
 
 - FieldTrip should be written with capital "F" and capital "T"
-- All FieldTrip functions should be written in the text made **bold**, without .m, and with a link to the reference documentation: i.e. **[ft_preprocessing](/reference/ft_preprocessing)**
+- All FieldTrip functions should be written in the text made **bold**, without .m, and with a link to the reference documentation: i.e. **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
 - When you add a new page, please give it relevant [tags](#how-to-add-tags).
 - If you see something that needs to be fixed in the documentation, report it as issue on [GitHub](https://github.com/fieldtrip/website/issues)
 - Please structure new tutorials [in the following way](#how-to-structure-a-tutorial).
@@ -59,8 +59,8 @@ When using example data in tutorials, please use consistent naming.
 
 We link to the documentation on GitHub to allow people to look up the help of a function similar to what they would see with `help functionname` in MATLAB. This also encourages people to browse the code to look up implementation details. Rather than linking directly to GitHub, we use a http redirect from the reference section on the website. In the MarkDown code you should specify  this as follows.
 
-- `**[ft_preprocessing](/reference/ft_preprocessing)**` to link to **[ft_preprocessing](/reference/ft_preprocessing)**
-- `**[ft_selectdata](/reference/utilities/ft_selectdata)**` to link to **[ft_selectdata](/reference/utilities/ft_selectdata)**
+- `**[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**` to link to **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- `**[ft_selectdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_selectdata.m)**` to link to **[ft_selectdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_selectdata.m)**
 
 Note that by convention this includes the `**` to make the link appear in a bold font. The `.m` at the end of the filename should not be specified, and functions in subdirectories like `utilities` or `fileio` should include that subdirectory in the link.
 

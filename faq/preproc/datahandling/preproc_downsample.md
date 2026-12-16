@@ -7,7 +7,7 @@ redirect_from:
     - /faq/preproc_downsample/
 ---
 
-If your dataset is too large to fit into memory at once, you can preprocess one channel at a time With **[ft_preprocessing](/reference/ft_preprocessing)**, immediately combined with **[ft_resampledata](/reference/ft_resampledata)**. After gathering all downsampled channels, you can combine them again into a normal multi-channel data structure.
+If your dataset is too large to fit into memory at once, you can preprocess one channel at a time With **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, immediately combined with **[ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)**. After gathering all downsampled channels, you can combine them again into a normal multi-channel data structure.
 
 In summary, the code would look like this:
 

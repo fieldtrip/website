@@ -45,14 +45,14 @@ The procedure  starts with classifying each of the voxels in the anatomical MRI 
 
 The anatomical MRI of the [tutorial data set](/tutorial/meg_language) is available [here](https://download.fieldtriptoolbox.org/tutorial/Subject01.zip). Although we did not record EEG in this study, we will nevertheless use it as example MRI to make an BEM volume conduction model for EEG.
 
--   we read the anatomical data with **[ft_read_mri](/reference/fileio/ft_read_mri)**
--   if needed, we use **[ft_volumerealign](/reference/ft_volumerealign)** to align the MRI with the desired coordinate system
--   if needed, we use **[ft_volumereslice](/reference/ft_volumereslice)** to flip the volume so that it points up
--   we segment the anatomical information into different tissue types with **[ft_volumesegment](/reference/ft_volumesegment)**
--   we make a mesh that describes all tissue types with **[ft_prepare_mesh](/reference/ft_prepare_mesh)**
--   we create the headmodel with **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)**
+-   we read the anatomical data with **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)**
+-   if needed, we use **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** to align the MRI with the desired coordinate system
+-   if needed, we use **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)** to flip the volume so that it points up
+-   we segment the anatomical information into different tissue types with **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)**
+-   we make a mesh that describes all tissue types with **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)**
+-   we create the headmodel with **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**
 
-Throughout the process we use **[ft_sourceplot](/reference/ft_sourceplot)**, **[ft_plot_mesh](/reference/plotting/ft_plot_mesh)** and **[ft_plot_headmodel](/reference/plotting/ft_plot_headmodel)** to check that each of the steps was executed correctly.
+Throughout the process we use **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**, **[ft_plot_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_mesh.m)** and **[ft_plot_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_headmodel.m)** to check that each of the steps was executed correctly.
 
 {% include image src="/assets/img/tutorial/headmodel_eeg_fem/figure1.png" width="400" %}
 
@@ -70,9 +70,9 @@ Check that the homogenous transformation matrix in `mri_realigned` is the same a
 
 A common issue with anatomical MRI data is that it is plotted [upside down](/faq/source/anat_upsidedown). This is not necessarily a problem for the FEM model that we will make, as we know the position of each MRI voxel relative to the coordinate system, but it is a bit inconvenient in the plotting of MRI slices and quality control later in the pipeline.
 
-The **[ft_volumereslice](/reference/ft_volumereslice)** function can be used to flip the volume such that the 1st dimension of the three-dimensional `mri.anatomy` array corresponds approximately with the x-axis of the coordinate system, that the 2nd dimension corresponds approximately to the y-axis, and the 3rd dimension to the z-axis.
+The **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)** function can be used to flip the volume such that the 1st dimension of the three-dimensional `mri.anatomy` array corresponds approximately with the x-axis of the coordinate system, that the 2nd dimension corresponds approximately to the y-axis, and the 3rd dimension to the z-axis.
 
-Note that the axes of the coordinate system in general will not be exactly aligned with the orientation and direction of the slices of the MRI during acquisition.  You can also use **[ft_volumereslice](/reference/ft_volumereslice)** to properly reslice your anatomical MRI; in that case it will be interpolated onto a regular and isotropic grid in which the volume is aligned with the axes and the size of the voxel is identical in each direction. This is recommended when you use morphological image operations such as [imerode](https://www.mathworks.com/help/images/ref/imerode.html) and [imdilate](https://www.mathworks.com/help/images/ref/imdilate.html), which is common for constructing the segmentation that underlies the triangulated surfaces for the boundary element method (BEM).
+Note that the axes of the coordinate system in general will not be exactly aligned with the orientation and direction of the slices of the MRI during acquisition.  You can also use **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)** to properly reslice your anatomical MRI; in that case it will be interpolated onto a regular and isotropic grid in which the volume is aligned with the axes and the size of the voxel is identical in each direction. This is recommended when you use morphological image operations such as [imerode](https://www.mathworks.com/help/images/ref/imerode.html) and [imdilate](https://www.mathworks.com/help/images/ref/imdilate.html), which is common for constructing the segmentation that underlies the triangulated surfaces for the boundary element method (BEM).
 
 The following flips the volume such that the anatomical volume approximately aligns with the axes
 
@@ -82,7 +82,7 @@ The following flips the volume such that the anatomical volume approximately ali
 
     save mri_resliced mri_resliced
 
-If you would want to align it exactly with the axes and/or make the voxels isotropic, you could use the 'linear' method in **[ft_volumereslice](/reference/ft_volumereslice)**.
+If you would want to align it exactly with the axes and/or make the voxels isotropic, you could use the 'linear' method in **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)**.
 
 Following the reslicing, the MRI should be shown with the correct side up, the field-of-view should be symmetric from left to right. If you move along the first axis, you should see that the first voxel index `i` increase _and_ that the `x` position increases (idem for `j/y` and `k/z`).
 
@@ -98,7 +98,7 @@ You should check that all parts of the head are present in the resliced images, 
 
 ### Segmentation
 
-In this step, the voxels of the anatomical MRI are segmented or classified using **[ft_volumesegment](/reference/ft_volumesegment)** into the three different tissue types: scalp, skull, csf (cerebro-spinal fluid), gray and white matter. You can read more about how the tissue-types are represented in the output of this function in this [FAQ](/faq/source/datatype_segmentation). The resulting segmentation should be a binary representation of the 5 tissue types without overlap, i.e., each voxel belongs to exactly one tissue type.
+In this step, the voxels of the anatomical MRI are segmented or classified using **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)** into the three different tissue types: scalp, skull, csf (cerebro-spinal fluid), gray and white matter. You can read more about how the tissue-types are represented in the output of this function in this [FAQ](/faq/source/datatype_segmentation). The resulting segmentation should be a binary representation of the 5 tissue types without overlap, i.e., each voxel belongs to exactly one tissue type.
 
 {% include markup/yellow %}
 Note that the segmentation is quite time consuming (~15mins) and if you want you can load the result and skip ahead to the next step. You can download the segmented MRI of this tutorial data from the [download server](https://download.fieldtriptoolbox.org/tutorial/headmodel_eeg_fem/).
@@ -133,12 +133,12 @@ The `segmentedmri` data structure is similar to the `mri` data structure, but co
 The segmentation does not change the coordinate system, nor the size of the voxels or volume. You can see this in the first three fields (`dim`, `transform` and `coordsys`) which are the same as the corresponding fields in the MRI. The field `transform` aligns the 3D array in `gray`,, `white`, `csf`, `skull` and `scalp` to the coordinate system defined in the `coordsys` field, just like it did for the `anatomy` field in the anatomical MRI. It is good practice to check at this point in a figure, whether the segmented compartments look as expected.
 
 {% include markup/yellow %}
-Occasionally, the quality of the anatomical image is not sufficient to provide a good segmentation out-of-the-box. This for example happens if there are large spatial inhomogeneities in the MRI that are caused by the anatomical MRI being acquired while the subject was wearing an EEG cap. The **[ft_volumebiascorrect](/reference/ft_volumebiascorrect)** function allows correcting for these inhomogeneities. The **[ft_defacevolume](/reference/ft_defacevolume)** function can be used to erase parts of the MRI where there should be no signal, for example artifacts outside the head.
+Occasionally, the quality of the anatomical image is not sufficient to provide a good segmentation out-of-the-box. This for example happens if there are large spatial inhomogeneities in the MRI that are caused by the anatomical MRI being acquired while the subject was wearing an EEG cap. The **[ft_volumebiascorrect](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumebiascorrect.m)** function allows correcting for these inhomogeneities. The **[ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)** function can be used to erase parts of the MRI where there should be no signal, for example artifacts outside the head.
 
 For more information, you can consult this [frequently asked question](/faq/source/headmodel_meshingproblem).
 {% include markup/end %}
 
-The function **[ft_sourceplot](/reference/ft_sourceplot)** can be used to plot the segmented tissues. To see all tissues in one image, we use **[ft_datatype_segmentation](/reference/utilities/ft_datatype_segmentation)** to convert the segmentation structure to an [indexed representation](/faq/source/datatype_segmentation). Each tissue type has a different value and will be shown by a different color.
+The function **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** can be used to plot the segmented tissues. To see all tissues in one image, we use **[ft_datatype_segmentation](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_datatype_segmentation.m)** to convert the segmentation structure to an [indexed representation](/faq/source/datatype_segmentation). Each tissue type has a different value and will be shown by a different color.
 
     % convert from probabilistic/binary into indexed representation
     segmentedmri_indexed = ft_datatype_segmentation(segmentedmri, 'segmentationstyle', 'indexed');
@@ -160,7 +160,7 @@ _Figure. Binary representations of gray matter, white matter, csf, skull, and sc
 
 ### Meshing
 
-The next step is to create a geometrical description of the head by the **[ft_prepare_mesh](/reference/ft_prepare_mesh)** function. At the moment FieldTrip-SIMBIO only supports hexahedra. The hexahedral mesh elements consist of 8 vertices at the corners that are connected like cubes. Each hexahedron is assigned to one of the five tissue-types.
+The next step is to create a geometrical description of the head by the **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)** function. At the moment FieldTrip-SIMBIO only supports hexahedra. The hexahedral mesh elements consist of 8 vertices at the corners that are connected like cubes. Each hexahedron is assigned to one of the five tissue-types.
 
 To improve how the mesh approximates the head shape, a node-shift can be applied. This shifts vertices at the boundaries in the direction of those hexahedra that represent the minority around it (see figure). The magnitude of the shift is controlled by a shift parameter which can range from 0 (no shift) to 0.3.
 
@@ -208,7 +208,7 @@ The visualization can also be done using [Seg3D](/getting_started/othersoftware/
 
 ### Compute the FEM head model
 
-Now that gray matter, white matter, csf, skull and skin has been modeled as a mesh, we will create the volume conduction model. We will specify `cfg.method='simbio'` in **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)**. This methods also requires to specify the conductivities for each tissue-types. The headmodel can also be downloaded from our [download server](https://download.fieldtriptoolbox.org/tutorial/headmodel_eeg_fem/).
+Now that gray matter, white matter, csf, skull and skin has been modeled as a mesh, we will create the volume conduction model. We will specify `cfg.method='simbio'` in **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**. This methods also requires to specify the conductivities for each tissue-types. The headmodel can also be downloaded from our [download server](https://download.fieldtriptoolbox.org/tutorial/headmodel_eeg_fem/).
 
     cfg        = [];
     cfg.method = 'simbio';
@@ -238,7 +238,7 @@ Note that the unit of measurement used in the geometrical description of headmod
 
 ### Visualization
 
-The hexahedral mesh is a geometrical description of the head. It is built up from hexahedra. For visualization, it is possible to use the **[ft_plot_mesh](/reference/plotting/ft_plot_mesh)** function which is generally used for plotting any type of meshes in FieldTrip. Because of the large number of points in a mesh, it is advised to use the 'surfaceonly' option. In this case, the function will plot hexagonal surfaces of those hexahedra which create the outside surface of the head.
+The hexahedral mesh is a geometrical description of the head. It is built up from hexahedra. For visualization, it is possible to use the **[ft_plot_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_mesh.m)** function which is generally used for plotting any type of meshes in FieldTrip. Because of the large number of points in a mesh, it is advised to use the 'surfaceonly' option. In this case, the function will plot hexagonal surfaces of those hexahedra which create the outside surface of the head.
 
     ft_plot_mesh(mesh, 'edgecolor','none', 'facecolor', 'skin', 'facealpha', 0.7);
     ft_plot_axes(mesh)
@@ -267,7 +267,7 @@ This only shows the outside of the scalp. To see the other tissues, you can spli
     mesh_skull.hex = mesh.hex(mesh.tissue==4,:);
     mesh_white.hex = mesh.hex(mesh.tissue==5,:);
 
-Alternatively, you can write the mesh to a file on disk with **[ft_write_headshape](/reference/fileio/ft_write_headshape)** and use [ParaView](/getting_started/othersoftware/paraview) for visualization.
+Alternatively, you can write the mesh to a file on disk with **[ft_write_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_write_headshape.m)** and use [ParaView](/getting_started/othersoftware/paraview) for visualization.
 
 ### Align EEG electrodes
 
@@ -319,7 +319,7 @@ Using a final plot that includes the electrode labels, we can check that it all 
 
 _Figure; Realigned electrodes plotted together with the scalp surface._
 
-This electrode structure can be used later when the leadfield is computed with **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)** and **[ft_sourceanalysis](/reference/ft_sourceanalysis)**, or with **[ft_dipolefitting](/reference/ft_dipolefitting)**. During the computation of the leadfield, the electrodes will be projected exactly onto the scalp surface, so don't worry if the fit is not yet 100% perfect.
+This electrode structure can be used later when the leadfield is computed with **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)** and **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)**, or with **[ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)**. During the computation of the leadfield, the electrodes will be projected exactly onto the scalp surface, so don't worry if the fit is not yet 100% perfect.
 
 ### Construct source model
 

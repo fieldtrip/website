@@ -40,10 +40,10 @@ If you want to know more about tapers/ window functions you can have a look at t
 
 To calculate the time-frequency analysis for the example dataset we will perform the following steps:
 
-- Read the data into MATLAB using **[ft_definetrial](/reference/ft_definetrial)** and **[ft_preprocessing](/reference/ft_preprocessing)**
-- Seperate the trials from each condition using **[ft_selectdata](/reference/utilities/ft_selectdata)**
-- Compute the power values for each frequency bin and each time bin using the function **[ft_freqanalysis](/reference/ft_freqanalysis)**
-- Visualize the results. This can be done by creating time-frequency plots for one (**[ft_singleplotTFR](/reference/ft_singleplotTFR)**) or several channels (**[ft_multiplotTFR](/reference/ft_multiplotTFR)**), or by creating a topographic plot for a specified time- and frequency interval (**[ft_topoplotTFR](/reference/ft_topoplotTFR)**).
+- Read the data into MATLAB using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- Seperate the trials from each condition using **[ft_selectdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_selectdata.m)**
+- Compute the power values for each frequency bin and each time bin using the function **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)**
+- Visualize the results. This can be done by creating time-frequency plots for one (**[ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)**) or several channels (**[ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)**), or by creating a topographic plot for a specified time- and frequency interval (**[ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)**).
 
 {% include image src="/assets/img/workshop/neuroimaging2-2526/sped4/figure2.png" width="200" %}
 
@@ -53,7 +53,7 @@ In this tutorial, procedures of 4 types of time-frequency analysis will be shown
 
 ## Preprocessing
 
-The first step is to read the data using the function **[ft_preprocessing](/reference/ft_preprocessing)**. It is recommended to read larger time intervals than the time period of interest. In this example, the time of interest is from -0.5 s to 1.5 s (t = 0 s defines the time of stimulus); however, the script reads the data from -1.0 s to 2.0 s.
+The first step is to read the data using the function **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**. It is recommended to read larger time intervals than the time period of interest. In this example, the time of interest is from -0.5 s to 1.5 s (t = 0 s defines the time of stimulus); however, the script reads the data from -1.0 s to 2.0 s.
 
 {% include markup/skyblue %}
 **Exercise 1**: Why is it recommended to read in larger time intervals than the time window of interest when we want to do time-frequency analysis?
@@ -165,7 +165,7 @@ In general there are two possibilities for normalizing:
 
 There are three ways of graphically representing the data: 1) time-frequency plots of all channels, in a quasi-topographical layout, 2) time-frequency plot of an individual channel (or average of several channels), 3) topographical 2-D map of the power changes in a specified time-frequency interval.
 
-To plot the TFRs from all the sensors use the function **[ft_multiplotTFR](/reference/ft_multiplotTFR)**. Settings can be adjusted in the cfg structure. For example:
+To plot the TFRs from all the sensors use the function **[ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)**. Settings can be adjusted in the cfg structure. For example:
 
     cfg = [];
     cfg.baseline     = [-0.5 -0.1];
@@ -176,9 +176,9 @@ To plot the TFRs from all the sensors use the function **[ft_multiplotTFR](/refe
     figure
     ft_multiplotTFR(cfg, TFRhann);
 
-Note that using the options `cfg.baseline` and `cfg.baselinetype` results in baseline correction of the data, implicitly during the plotting call. Baseline correction can also be applied explicitly by calling **[ft_freqbaseline](/reference/ft_freqbaseline)**. Moreover, you can combine the various visualization options/functions interactively to explore your data.
+Note that using the options `cfg.baseline` and `cfg.baselinetype` results in baseline correction of the data, implicitly during the plotting call. Baseline correction can also be applied explicitly by calling **[ft_freqbaseline](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqbaseline.m)**. Moreover, you can combine the various visualization options/functions interactively to explore your data.
 
-An interesting effect seems to be present in the TFR of sensor MRC15. To make a plot of a single channel use the function **[ft_singleplotTFR](/reference/ft_singleplotTFR)**.
+An interesting effect seems to be present in the TFR of sensor MRC15. To make a plot of a single channel use the function **[ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)**.
 
     cfg = [];
     cfg.baseline     = [-0.5 -0.1];
@@ -189,7 +189,7 @@ An interesting effect seems to be present in the TFR of sensor MRC15. To make a 
     figure
     ft_singleplotTFR(cfg, TFRhann);
 
-From the previous figure you can see that there is an increase in power around 15-20 Hz in the time interval 0.9 to 1.3 s after stimulus onset. To show the topography of the beta increase use the function **[ft_topoplotTFR](/reference/ft_topoplotTFR)**.
+From the previous figure you can see that there is an increase in power around 15-20 Hz in the time interval 0.9 to 1.3 s after stimulus onset. To show the topography of the beta increase use the function **[ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)**.
 
     cfg = [];
     cfg.baseline     = [-0.5 -0.1];
@@ -235,7 +235,7 @@ Below is the configuration for a 7-cycle time window. The calculation is only do
     cfg.toi          = -0.5:0.05:1.5;
     TFRhann7 = ft_freqanalysis(cfg, dataFIC);
 
-To plot the result use **[ft_singleplotTFR](/reference/ft_singleplotTFR)**:
+To plot the result use **[ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)**:
 
     cfg              = [];
     cfg.baseline     = [-0.5 -0.1];
@@ -248,7 +248,7 @@ To plot the result use **[ft_singleplotTFR](/reference/ft_singleplotTFR)**:
     ft_singleplotTFR(cfg, TFRhann7);
 
 {% include markup/skyblue %}
-**Exercise 7**: Adjust the length of the time-window and thereby degree of smoothing. Use **[ft_singleplotTFR](/reference/ft_singleplotTFR)** to show the results. Discuss the consequences of changing these setting.
+**Exercise 7**: Adjust the length of the time-window and thereby degree of smoothing. Use **[ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)** to show the results. Discuss the consequences of changing these setting.
 {% include markup/end%}
 
 ## TFR III: Morlet wavelets
@@ -292,7 +292,7 @@ Plot the result:
 
 Multitapers (literally: multiple tapers per time window of interest) are sometimes used in order to achieve better control over the frequency smoothing. More tapers for a given time window will result in stronger smoothing. For frequencies above 30 Hz, smoothing has been shown to be advantageous, increasing sensitivity thanks to reduced variance in the estimates despite reduced effective spectral resolution. Oscillatory gamma activity (30-100 Hz) is quite broad band and thus analysis of this signal component benefits from multitapering, which trades spectral resolution against increased sensitivity. For signals lower than 30 Hz it is recommend to use only a single taper, e.g., a Hanning taper as shown above (beware that in the example below multitapers are used to analyze low frequencies because there are no effects in the gamma band in this dataset).
 
-Time-frequency analysis based on multitapers is also performed by **[ft_freqanalysis](/reference/ft_freqanalysis)**. The function uses a sliding time window for which the power is calculated for a given frequency. Prior to calculating the power by discrete Fourier transforms the data are 'tapered'. Several orthogonal tapers might be used for each time window. The power is calculated for each tapered data segment and then combined. In the example below we apply a time window which gradually becomes shorter for higher frequencies (similar to wavelet techniques). Note that this is not necessary, but up to the researcher to decide. The arguments for the chosen parameters are as follows:
+Time-frequency analysis based on multitapers is also performed by **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)**. The function uses a sliding time window for which the power is calculated for a given frequency. Prior to calculating the power by discrete Fourier transforms the data are 'tapered'. Several orthogonal tapers might be used for each time window. The power is calculated for each tapered data segment and then combined. In the example below we apply a time window which gradually becomes shorter for higher frequencies (similar to wavelet techniques). Note that this is not necessary, but up to the researcher to decide. The arguments for the chosen parameters are as follows:
 
 - `cfg.foi`, the frequencies of interest, here from 1 Hz to 30 Hz in steps of 2 Hz. The step size could be decreased (smaller steps) at the expense of computation time and redundancy, but leading to smoother plots.
 - `cfg.toi`, the time-interval of interest. This vector determines the center times for the time windows for which the power values should be calculated. The setting `cfg.toi = -0.5:0.05:1.5` results in power values from -0.5 to 1.5 s in steps of 50 ms. A finer time resolution will give redundant information and longer computation times, but a smoother graphical output.

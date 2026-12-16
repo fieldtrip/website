@@ -74,7 +74,7 @@ The figure below shows the sphere/head (red) with the hemisphere/helmet (grey), 
 
 The STL file of the spherical head and hemisphere shell are available from our [download server](https://download.fieldtriptoolbox.org/tutorial/opm_helmet_design).
 
-We read the two STL files into MATLAB and plot them together with the axes of the coordinate system. For this we use **[ft_read_headshape](/reference/fileio/ft_read_headshape)** which is a general function to read meshes, point clouds, 3D scans, etcetera.
+We read the two STL files into MATLAB and plot them together with the axes of the coordinate system. For this we use **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)** which is a general function to read meshes, point clouds, 3D scans, etcetera.
 
     headshape = ft_read_headshape('spherical-head.stl')
     helmet = ft_read_headshape('spherical-helmet.stl')
@@ -101,7 +101,7 @@ For the automatic placement we have to define positions on the headshape surface
     lpa = [0 +100 0];
     rpa = [0 -100 0];
 
-We can add the anatomical landmarks (often referred to as fiducials) to the headshape structure, and use **[ft_plot_headshape](/reference/ft_plot_headshape)** instead of **[ft_plot_mesh](/reference/ft_plot_mesh)**. The two functions are very similar, but the first automatically plots the fiducials (if present), whereas the second has more low-level options to optimize the figure.
+We can add the anatomical landmarks (often referred to as fiducials) to the headshape structure, and use **[ft_plot_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/ft_plot_headshape.m)** instead of **[ft_plot_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_plot_mesh.m)**. The two functions are very similar, but the first automatically plots the fiducials (if present), whereas the second has more low-level options to optimize the figure.
 
     headshape.fid.pos = [
         nas
@@ -124,7 +124,7 @@ We can add the anatomical landmarks (often referred to as fiducials) to the head
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/spherical2.png" width="600" %}
 
-Subsequently, we call **[ft_electrodeplacement](/reference/ft_electrodeplacement)** to automatically determine the electrode positions.
+Subsequently, we call **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** to automatically determine the electrode positions.
 
     % this places a lot of electrodes, see https://doi.org/10.1016/s1388-2457(00)00527-7
     cfg = [];
@@ -140,7 +140,7 @@ Subsequently, we call **[ft_electrodeplacement](/reference/ft_electrodeplacement
 
 Note that the head is now rotated about 90 degrees around the z-axis and that it is looking towards the left of the screen, whereas previously we had rotated it so that the x-axis (going through the nose) was pointing towards the right.
 
-In the next step, we use **[ft_sensorplacement](/reference/ft_sensorplacement)**, which reads the STL models for the sensor, the sensor holder, and for an STL model of a hole where the sensor holder needs to be glued. The **[ft_sensorplacement](/reference/ft_sensorplacement)** function will translate the STL objects to each of the selected electrode locations on the head shape, rotate the STL object such that it is perpendicular to the surface, and then move it outward a little bit.
+In the next step, we use **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)**, which reads the STL models for the sensor, the sensor holder, and for an STL model of a hole where the sensor holder needs to be glued. The **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** function will translate the STL objects to each of the selected electrode locations on the head shape, rotate the STL object such that it is perpendicular to the surface, and then move it outward a little bit.
 
     chansel = ft_channelselection({'eeg1020', '-Fpz', '-Oz'}, elec.label);
 
@@ -227,7 +227,7 @@ In the previous spherical helmet design, we had a hemisphere and hence the lowes
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/flattenedspherical1.png" width="600" %}
 
-You should check that the LPA and RPA landmarks are on the flat pieces that represent the temples, as it is easy to get it wrong and have them 90 degrees rotated relative to the model. Furthermore, you can see in the image that the landmarks are now slightly _below_ the axes. That is in general not what we want, since the axes of the coordinate system should pass through the fiducials. We could use **[ft_transform_geometry](/reference/ft_transform_geometry)** to move the head (and helmet) 10 mm up, and then give the fiducials a z-coordinate of 0 instead of -10. However, since it does not really affect the following steps, we will leave it like this and continue.
+You should check that the LPA and RPA landmarks are on the flat pieces that represent the temples, as it is easy to get it wrong and have them 90 degrees rotated relative to the model. Furthermore, you can see in the image that the landmarks are now slightly _below_ the axes. That is in general not what we want, since the axes of the coordinate system should pass through the fiducials. We could use **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/ft_transform_geometry.m)** to move the head (and helmet) 10 mm up, and then give the fiducials a z-coordinate of 0 instead of -10. However, since it does not really affect the following steps, we will leave it like this and continue.
 
     % specify the XYZ coordinate system as ALS, i.e. anterior-left-superior
     % it is not CTF, since the axes don't go through the nasion and ears
@@ -303,7 +303,7 @@ In part 4 of this tutorial we will explain how to combine the different STL file
 
 ### Individualized based on MRI
 
-We start by reading the individual anatomical MRI, either from a NIfTI file or from DICOM files. With **[ft_determine_coordsys](/reference/ft_determine_coordsys)** we can see that - although the axes are indicated as "unknown" - the x-axis goes through the nasion and the y-axis goes through the pre-auricular points, consistent with the [CTF coordinate system](/faq/coordsys).
+We start by reading the individual anatomical MRI, either from a NIfTI file or from DICOM files. With **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/ft_determine_coordsys.m)** we can see that - although the axes are indicated as "unknown" - the x-axis goes through the nasion and the y-axis goes through the pre-auricular points, consistent with the [CTF coordinate system](/faq/coordsys).
 
     mri = ft_read_mri('individual.nii');
 
@@ -338,7 +338,7 @@ Although the MRI already seemed to be aligned with the CTF coordinate system, we
     cfg.fiducial.rpa = rpa_vox;
     mri_realigned = ft_volumerealign(cfg, mri);
 
-We also want to know what the positions of the four landmarks are in head coordinates. We can check the position of each of the anatomical landmarks by using `cfg.location` in **[ft_sourceplot](/reference/ft_sourceplot)**, where `cfg.locationcoordinates` allows us to specify whether the three numbers are to be interpreted as (x, y, z) in head coordinates, or as (i, j, k) in voxel coordinates. The function **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)** allows us to apply a geometrical transformation on a Nx3 set of points or on a geometrical object like a mesh.
+We also want to know what the positions of the four landmarks are in head coordinates. We can check the position of each of the anatomical landmarks by using `cfg.location` in **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**, where `cfg.locationcoordinates` allows us to specify whether the three numbers are to be interpreted as (x, y, z) in head coordinates, or as (i, j, k) in voxel coordinates. The function **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)** allows us to apply a geometrical transformation on a Nx3 set of points or on a geometrical object like a mesh.
 
     % convert from voxel indices to head coordinates
     nas = ft_transform_geometry(mri.transform, nas_vox);
@@ -398,7 +398,7 @@ Subsequently, we proceed by segmenting the scalp and by creating a mesh that des
     cfg.numvertices = 4000;
     headshape = ft_prepare_mesh(cfg, mri_segmented);
 
-If we add the previously determined anatomical landmarks to the headshape structure, the **[ft_plot_headshape](/reference/ft_plot_headshape)** function will add those to the figure.
+If we add the previously determined anatomical landmarks to the headshape structure, the **[ft_plot_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/ft_plot_headshape.m)** function will add those to the figure.
 
     headshape.fid.pos = [
         nas
@@ -436,7 +436,7 @@ Since we don't need the helmet shell to go all the way down, we mark the lowest 
     mri_segmented.airgap = imdilate(mri_segmented.scalp,  strel('sphere', 1));
     mri_segmented.helmet = imdilate(mri_segmented.airgap, strel('sphere', 5));
 
-The `mri_segmented` structure now contains three binary volumes that largely overlap. For visualisation purposes we can change those into a single one with an indexed representation, i.e. where the tissues are not separate binary fields in the structure, but a single field with numeric values as 1, 2, 3. See **[ft_datatype_segmentation](/reference/ft_datatype_segmentation)** for details.
+The `mri_segmented` structure now contains three binary volumes that largely overlap. For visualisation purposes we can change those into a single one with an indexed representation, i.e. where the tissues are not separate binary fields in the structure, but a single field with numeric values as 1, 2, 3. See **[ft_datatype_segmentation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_datatype_segmentation.m)** for details.
 
     mri_indexed = ft_checkdata(mri_segmented, 'segmentationstyle', 'indexed');
 
@@ -451,7 +451,7 @@ The `mri_segmented` structure now contains three binary volumes that largely ove
 
 {% include markup/blue %}
 #### Exercise
-Get a better understanding of the indexed representation of the segmentation by using another colormap and by explicitly specifying the "functional" colors that are plotted. Add the following to the configuration for **[ft_sourceplot](/reference/ft_sourceplot)**. See also **[ft_colormap](/reference/plotting/ft_colormap)**.
+Get a better understanding of the indexed representation of the segmentation by using another colormap and by explicitly specifying the "functional" colors that are plotted. Add the following to the configuration for **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**. See also **[ft_colormap](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_colormap.m)**.
 
     cfg.funcolormap = ft_colormap('flag', 4); % or prism, or Set1
     cfg.funcolorlim = [0 4];)
@@ -563,7 +563,7 @@ The helmet that we just designed has a very close fit to the participants head. 
 
 ### Individualized based on 3D scan
 
-You could also design an individual helmet on the basis of a 3D scan of the participants head, for example while wearing a swimming cap so that the hair is pressed to the scalp and not in the way of the 3D scanner. However, since the meshes that result from a 3D scan often have (smaller and larger) holes, it is likely that the electrode placement procedure (which constructs follows contours over the whole head surface) will not work. The procedure that we recommend is to take an MRI of a template subject, and to process that as before. the head surface of that template MRi can subsequenrtly be spatially aligned and warped so that it fits the 3D scanned surface as good as possible. By applying the same transformation to the inside and outside meshes, you would have all ingredients on basis of which you can use the **[ft_electrodeplacement](/reference/ft_electrodeplacement)** procedure to design the location of the holders and the holes.
+You could also design an individual helmet on the basis of a 3D scan of the participants head, for example while wearing a swimming cap so that the hair is pressed to the scalp and not in the way of the 3D scanner. However, since the meshes that result from a 3D scan often have (smaller and larger) holes, it is likely that the electrode placement procedure (which constructs follows contours over the whole head surface) will not work. The procedure that we recommend is to take an MRI of a template subject, and to process that as before. the head surface of that template MRi can subsequenrtly be spatially aligned and warped so that it fits the 3D scanned surface as good as possible. By applying the same transformation to the inside and outside meshes, you would have all ingredients on basis of which you can use the **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** procedure to design the location of the holders and the holes.
 
 ### Adapted to percentile of population
 
@@ -611,7 +611,7 @@ The anatomical MRIs are not that large, so we start by reading them all in memor
 
 There are two cell-arrays, one with the MRIs and the other with the anatomical landmarks.
 
-The individual subjects' MRIs have all been aligned to the CTF coordinate system with the x-axis going through the nose. We can confirm this with **[ft_determine_coordsys](/reference/utilities/ft_determine_coordsys)**.
+The individual subjects' MRIs have all been aligned to the CTF coordinate system with the x-axis going through the nose. We can confirm this with **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)**.
 
     ft_determine_coordsys(mri{1}, 'interactive', 'no')
 
@@ -815,7 +815,7 @@ If you look carefully, you will see that the landmarks are not on the scalp surf
 Explain why the landmarks are not on the surface.
 {% include markup/end %}
 
-Although the **[ft_electrodeplacement](/reference/ft_electrodeplacement)** function will project the landmarks on the surface, the projected nasion landmark will not be on the nasion but rather on the nearest surface point, which happens to be to the side of the nose. This subsequently causes the 10-20 placement scheme to fail. We can shift all anatomical landmarks outward a little bit to ensure that the projections onto the surface are correct.
+Although the **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** function will project the landmarks on the surface, the projected nasion landmark will not be on the nasion but rather on the nearest surface point, which happens to be to the side of the nose. This subsequently causes the 10-20 placement scheme to fail. We can shift all anatomical landmarks outward a little bit to ensure that the projections onto the surface are correct.
 
     cfg = [];
     cfg.fiducial.nas = nas_avg + [+10 0 0];
@@ -827,15 +827,15 @@ Although the **[ft_electrodeplacement](/reference/ft_electrodeplacement)** funct
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/population7.png" width="600" %}
 
-From this point on the code is the same before, so we use **[ft_sensorplacement](/reference/ft_sensorplacement)** to rotate and translate the STL models to the desired sensor positions, we can visualize the result, and export it to STL files for postprocessing.
+From this point on the code is the same before, so we use **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** to rotate and translate the STL models to the desired sensor positions, we can visualize the result, and export it to STL files for postprocessing.
 
 ## Part 2 - sensor distributions
 
 ### 10-20 distribution
 
-In all examples above we used the **[ft_electrodeplacement](/reference/ft_electrodeplacement)** function to determine the positions of the extended 10-20 system on the scalp, took a subset of those positions, and rotated and translated the sensors, sensor holders, etcetera to those positions. This is a very powerful and flexible way, since there are more than 300 locations in the [5% electrode placement scheme](https://doi.org/10.1016/s1388-2457(00)00527-7).
+In all examples above we used the **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** function to determine the positions of the extended 10-20 system on the scalp, took a subset of those positions, and rotated and translated the sensors, sensor holders, etcetera to those positions. This is a very powerful and flexible way, since there are more than 300 locations in the [5% electrode placement scheme](https://doi.org/10.1016/s1388-2457(00)00527-7).
 
-The selection was made using the **[ft_channelselection](/reference/utilities/ft_channelselection)** helper function, which knows some default channel groups like 'eeg1020'. Furthermore, we excluded FPz and Oz, since we already have their close neighbours on both sides.
+The selection was made using the **[ft_channelselection](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_channelselection.m)** helper function, which knows some default channel groups like 'eeg1020'. Furthermore, we excluded FPz and Oz, since we already have their close neighbours on both sides.
 
     chansel = ft_channelselection({'eeg1020', '-Fpz', '-Oz'}, elec.label);
 
@@ -855,11 +855,11 @@ and similarly you can make your own list, for example by hand-picking locations 
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/distribution1.png" width="600" %}
 
-With the `cfg.feedback` option this creates a figure, but you could also use **[ft_plot_layout](/reference/plotting/ft_plot_layout)** to have more control over the figure. Note that in this simple 2D layout, the anatomical location of the electrodes is not correct with respect to the schematic nose and ears, as T9 and T10 should be in front of the ears, more or less on the same location as LPA and RPA.
+With the `cfg.feedback` option this creates a figure, but you could also use **[ft_plot_layout](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_layout.m)** to have more control over the figure. Note that in this simple 2D layout, the anatomical location of the electrodes is not correct with respect to the schematic nose and ears, as T9 and T10 should be in front of the ears, more or less on the same location as LPA and RPA.
 
 ### Equidistant
 
-We can also use **[ft_electrodeplacement](/reference/ft_electrodeplacement)** to make an approximate equidistant arrangement of an arbitrary number of OPM sensor locations. We can demonstrate this on the spherical headshape, but it works just as well on a realistic individual or population-based headshape.
+We can also use **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** to make an approximate equidistant arrangement of an arbitrary number of OPM sensor locations. We can demonstrate this on the spherical headshape, but it works just as well on a realistic individual or population-based headshape.
 
     headshape = ft_read_headshape('spherical-head.stl');
     headshape.coordsys = 'ctf';
@@ -890,27 +890,27 @@ As before, we specify the position of the anatomical landmarks to distribute the
 
 This results in an iteratively updating figure that shows the electrode positions over the left hemisphere. The positions are repeatedly updated to make the distance between them as equal as possible. There are a number of positions that remain fixed, which correspond to Fpz, Oz, T7 and T8. During optimization the electrodes are not allowed to go below the sideline over the ear, or across the midline. After optimization, the positions are copied to the right hemisphere and labels are assigned.
 
-We can plot the positions together with their labels using **[ft_plot_sens](/reference/ft_plot_sens)**. The position labeled with "1" corresponds to the "Fpz" position in the 10-20 system.
+We can plot the positions together with their labels using **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/ft_plot_sens.m)**. The position labeled with "1" corresponds to the "Fpz" position in the 10-20 system.
 
     {% include image src="/assets/img/tutorial/opm_helmet_design/distribution3.png" width="600" %}
 
 The total number of positions must be specified by you. The number of positions along the midline (running over the vertex) and over the sideline (above the ear) can also be specified.
 
-After determining the equidistant positions, you would proceed just as before with the **[ft_sensorplacement](/reference/ft_sensorplacement)** function to place the OPM sensors, sensor holders, etcetera.
+After determining the equidistant positions, you would proceed just as before with the **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** function to place the OPM sensors, sensor holders, etcetera.
 
 ### From a template
 
-The two sections above demonstrate how we can construct sensor positions on basis of distributing electrode positions. We could similarly start with [template electrode](/template/electrode) locations from FieldTrip, or from other software like EEGLAB. The **[ft_electroderealign](/reference/ft_electroderealign)** function can be used to translate, rotate and scale the electrodes such that they fit on your head surface.
+The two sections above demonstrate how we can construct sensor positions on basis of distributing electrode positions. We could similarly start with [template electrode](/template/electrode) locations from FieldTrip, or from other software like EEGLAB. The **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)** function can be used to translate, rotate and scale the electrodes such that they fit on your head surface.
 
-Again, after determining the positions from the template, you would proceed just as before with the **[ft_sensorplacement](/reference/ft_sensorplacement)** function to place the OPM sensors, sensor holders, etcetera.
+Again, after determining the positions from the template, you would proceed just as before with the **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** function to place the OPM sensors, sensor holders, etcetera.
 
 ### Interactive manual specification
 
-If you have a headshape, you can also use the "headshape" method in **[ft_electrodeplacement](/reference/ft_electrodeplacement)** This will show the headshape and allows you to click to manually specify where the positions are to be placed. This approach is described in more detail in the [tutorial on electrode placement](/tutorial/source/electrode).
+If you have a headshape, you can also use the "headshape" method in **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** This will show the headshape and allows you to click to manually specify where the positions are to be placed. This approach is described in more detail in the [tutorial on electrode placement](/tutorial/source/electrode).
 
 ## Part 3 - sensor orientation and rotation
 
-Besides determining _where_ to place the sensors on the head or helmet, we also need to decide how the sensors should be oriented. By default **[ft_sensorplacement](/reference/ft_sensorplacement)** will orient the sensors (and sensor holders, etc.) perpendicular to the headshape surface. This defines two of the three rotations, but still leaves the rotation around the (radial) axis to be determined.
+Besides determining _where_ to place the sensors on the head or helmet, we also need to decide how the sensors should be oriented. By default **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** will orient the sensors (and sensor holders, etc.) perpendicular to the headshape surface. This defines two of the three rotations, but still leaves the rotation around the (radial) axis to be determined.
 
 Let's first have a look at the sensor holder and how it is defined in 3D space.
 
@@ -932,9 +932,9 @@ Let's first have a look at the sensor holder and how it is defined in 3D space.
 
 The sensor is 15x13x35 mm, where the 15 mm corresponds to the x, the 13 mm to the y, and the 35 mm to the z direction. The STL model for the sensor is "decorated" with a small piece of the cable sticking out and a small dent corresponding to a screw hole. The cable is on the -x side, the screw hole is on the +x side. The bottom of the sensor holder is flush with the z=0 plane. The sensor itself is 1 mm shifted upwards, in the positive z-direction.
 
-The **[ft_sensorplacement](/reference/ft_sensorplacement)** function operates by shifting the object that is specified in `cfg.template` (so for example the sensor, or the sensor holder) with `cfg.outwardshift` in the positive z-direction. Subsequently the object is rotated so that it is perpendicular to the surface, and finally it is translated to its final position.
+The **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** function operates by shifting the object that is specified in `cfg.template` (so for example the sensor, or the sensor holder) with `cfg.outwardshift` in the positive z-direction. Subsequently the object is rotated so that it is perpendicular to the surface, and finally it is translated to its final position.
 
-The orientation and rotation are determined by a rotation around the z-axis, followed by a rotation around the y- and finally the x-axis. Since rotations are not [commutative](https://en.wikipedia.org/wiki/Commutative_property), the order in which they are applied matters. These rotations can be specified as `cfg.rotz`, `cfg.roty` and `cfg.rotx`, respectively. Besides the geometrical objects that can be plotted, **[ft_sensorplacement](/reference/ft_sensorplacement)** also returns the `cfg` structure as it was used in the placement, so if you did not explicitly specify the rotations in the input `cfg`, the output `cfg` will have the rotations, which allows you to change them and re-run the placement.
+The orientation and rotation are determined by a rotation around the z-axis, followed by a rotation around the y- and finally the x-axis. Since rotations are not [commutative](https://en.wikipedia.org/wiki/Commutative_property), the order in which they are applied matters. These rotations can be specified as `cfg.rotz`, `cfg.roty` and `cfg.rotx`, respectively. Besides the geometrical objects that can be plotted, **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** also returns the `cfg` structure as it was used in the placement, so if you did not explicitly specify the rotations in the input `cfg`, the output `cfg` will have the rotations, which allows you to change them and re-run the placement.
 
 ### Sensor orientation relative to the head
 
@@ -1042,7 +1042,7 @@ In the individual helmet design we identified that the sensors close to the ears
 Return to the individual MRI-based helmet design and update the orientation of the T7 and T8 sensor such that they are along the y-axis.
 {% include markup/end %}
 
-As an alternative to specifying the rotations around the z-, y- and x-axis, you can specify the orientation of each of the electrodes in the input `elec` structure. This is similar to specifying the coil orientation for MEG sensor arrays, and for electrodes also used in **[ft_plot_sens](/reference/ft_plot_sens)** when you show the electrode as a disc. The following takes the line connecting the point (0,0,40), which is more or less in between T7 and T8, and each of the electrodes, and uses that line to determine the orientation of each electrode.)
+As an alternative to specifying the rotations around the z-, y- and x-axis, you can specify the orientation of each of the electrodes in the input `elec` structure. This is similar to specifying the coil orientation for MEG sensor arrays, and for electrodes also used in **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/ft_plot_sens.m)** when you show the electrode as a disc. The following takes the line connecting the point (0,0,40), which is more or less in between T7 and T8, and each of the electrodes, and uses that line to determine the orientation of each electrode.)
 
     for i=1:numel(elec.label)
         elec.elecori(i,:) = elec.elecpos(i,:) - [0 0 40];
@@ -1185,7 +1185,7 @@ You can print the sensor holders with [FDM](https://en.wikipedia.org/wiki/Fused_
 To reconstruct the sources underlying the MEG recordings and for some of the denoising algorithms (see below), you need the specification of the [sensor definition](/faq/source/sensors_definition/#the-definition-of-meg-sensors). Although OPMs are commonly magnetometers, in FieldTrip we refer to this sensor definition as the `grad` structure. If you read in data from a SQUID MEG recording, you will get the `grad` structure in the raw data representation.
 
 {% include markup/green %}
-Some MEG denoising algorithms like **[ft_denoise_hfc](/reference/ft_denoise_hfc)**, **[ft_denoise_amm](/reference/ft_denoise_amm)**, and **[ft_denoise_sss](/reference/ft_denoise_sss)** make a spatial model of the field distribution and need the `grad` sensor definition, whereas others like **[ft_denoise_ssp](/reference/ft_denoise_ssp)**, **[ft_denoise_ssp](/reference/ft_denoise_ssp)**, and ICA do not need a sensor definition.
+Some MEG denoising algorithms like **[ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)**, **[ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)**, and **[ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)** make a spatial model of the field distribution and need the `grad` sensor definition, whereas others like **[ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)**, **[ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)**, and ICA do not need a sensor definition.
 {% include markup/end %}
 
 If you read in data from an OPM MEG recording (for example a fif file), you might also get the `grad` structure in the raw data representation. In some cases the sensor positions are known to the OPM system (for example when the measurement was done with the FieldLine smart helmet) or have been added by postprocessing the recording with custom software to add the sensor localization (for example with the QuSpin Halo).
@@ -1326,7 +1326,7 @@ The layout above only includes the radially oriented channels, i.e., the channel
     figure
     ft_plot_layout(layout_xyz)
 
-If you use this layout with **[ft_multiplotER](/reference/ft_multiplotER)** or **[ft_multiplotTFR](/reference/ft_multiplotTFR)**, you will automatically see the three "heads" with the different sensor orientations side-by-side.
+If you use this layout with **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)** or **[ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)**, you will automatically see the three "heads" with the different sensor orientations side-by-side.
 
 {% include image src="/assets/img/tutorial/opm_helmet_design/layout2.png" width="600" %}
 

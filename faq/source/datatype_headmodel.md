@@ -29,6 +29,6 @@ and the following common volume conduction models for MEG:
 
 Besides these volume conduction models for use on actual measured EEG and MEG data, there are a number of models implemented that are more experimental, still not 100% complete, or that are very specific for uncommon applications, e.g., for a laminar LFP probe in the cortex, or for magnetic dipoles that correspond to MEG head localizer coils.
 
-For more information on the methods, you can also check the reference documentation of **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)** and the section in the [references to implemented methods](/references_to_implemented_methods#eeg-and-meg-forward-modeling) page that is related to forward modeling.
+For more information on the methods, you can also check the reference documentation of **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)** and the section in the [references to implemented methods](/references_to_implemented_methods#eeg-and-meg-forward-modeling) page that is related to forward modeling.
 
 If you wish, you can also use a forward model for which you have computed the leadfield matrices yourself outside of FieldTrip. This can then be combined with the inverse source reconstruction algorithms that are implemented in FieldTrip. Some MATLAB code that demonstrates how to do it can be found [in this example](/example/source/beamformer_ownforward).

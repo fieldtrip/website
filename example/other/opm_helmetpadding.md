@@ -10,7 +10,7 @@ This example builds on the [designing a custom 3D-printed OPM helmet](/tutorial/
 
 ## Including padding in the sensor placement
 
-The **[ft_sensorplacement](/reference/ft_sensorplacement)** function can place not only the sensor, holder, and hole STL objects, but also a padding object. The padding is translated and rotated in the same way as the other objects.
+The **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** function can place not only the sensor, holder, and hole STL objects, but also a padding object. The padding is translated and rotated in the same way as the other objects.
 
     chansel = ft_channelselection({'eeg1020', '-Fpz', '-Oz'}, elec.label);
 

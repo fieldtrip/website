@@ -63,11 +63,11 @@ The following example is based on a Polhemus recording, which - besides a measur
 
 The procedure for this consists of the following steps:
 
-- Read in the headshape and change the coordinate system, using **[ft_read_headshape](/reference/fileio/ft_read_headshape)** and **[ft_convert_coordsys](/reference/utilities/ft_convert_coordsys)**. For visualization we use **[ft_plot_headshape](/reference/plotting/ft_plot_headshape)** and **[ft_plot_axes](/reference/plotting/ft_plot_axes)**.
+- Read in the headshape and change the coordinate system, using **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)** and **[ft_convert_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_convert_coordsys.m)**. For visualization we use **[ft_plot_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_headshape.m)** and **[ft_plot_axes](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_axes.m)**.
 - Identification of the reference points in the Polhemus measurement
-- Reading the template sensor positions using **[ft_read_sens](/reference/fileio/ft_read_sens)**
-- Calculation of the transformation parameters, using **[ft_electroderealign](/reference/ft_electroderealign)**.
-- Apply the transformation to the template sensors, using **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)**, and **[ft_plot_sens](/reference/plotting/ft_plot_sens)** for visualization.
+- Reading the template sensor positions using **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_sens.m)**
+- Calculation of the transformation parameters, using **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)**.
+- Apply the transformation to the template sensors, using **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)**, and **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_sens.m)** for visualization.
 
 ### Read the Polhemus file and impose a head-based coordinate system
 
@@ -103,7 +103,7 @@ From the figure we can see that the first X axis pointing to the nose or anterio
     ft_plot_axes(headshape)
     view([114 20])
 
-The nose is now just below the green +X axis, which now also specifies that it corresponds to the anterior direction. The **[ft_plot_axes](/reference/plotting/ft_plot_axes)** function automatically adds these labels whenever an object specifies the coordinate system. You can click in the figure with the right mouse button and change the view to any of top/bottom, left/right, and front/back.
+The nose is now just below the green +X axis, which now also specifies that it corresponds to the anterior direction. The **[ft_plot_axes](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_axes.m)** function automatically adds these labels whenever an object specifies the coordinate system. You can click in the figure with the right mouse button and change the view to any of top/bottom, left/right, and front/back.
 
 {% include image src="/assets/img/tutorial/coregistration_opm/figure2.png" width="400" %}
 _Figure: Adjusted headshape expressed in the RAS coordinate system._
@@ -131,11 +131,11 @@ To perform a later comparison, it is convenient to sort them from 1 to 8.
     [fid_measured.label, indx] = sort(fid_measured.label);
     fid_measured.pos = fid_measured.pos(indx,:);
 
-We can explicitly add the fiducials to the data structure that describes the head shape. The **[ft_plot_headshape](/reference/ft_plot_headshape)** function will in that case explicitly plot them, including their labels.
+We can explicitly add the fiducials to the data structure that describes the head shape. The **[ft_plot_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/ft_plot_headshape.m)** function will in that case explicitly plot them, including their labels.
 
     headshape.fid = fid_measured
 
-We also have the template specification of the OPM sensor locations with the corresponding set of reference points for the FieldLine beta 2 helmet. The **[ft_plot_sens](/reference/plotting/ft_plot_sens)** function will also plot the reference points or fiducials.
+We also have the template specification of the OPM sensor locations with the corresponding set of reference points for the FieldLine beta 2 helmet. The **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_sens.m)** function will also plot the reference points or fiducials.
 
     fieldlinebeta2 = ft_read_sens('fieldlinebeta2.mat'); % from fieldtrip/template/grad
     fieldlinebeta2 = ft_convert_units(fieldlinebeta2, 'mm');
@@ -151,11 +151,11 @@ We also have the template specification of the OPM sensor locations with the cor
 {% include image src="/assets/img/tutorial/coregistration_opm/figure3.png" width="400" %}
 _Figure: The reference points of the Polhemus measurement are **not** aligned with those of the OPM helmet; you can see the head stick out at the top of the helmet._
 
-We will proceed with **[ft_electroderealign](/reference/ft_electroderealign)**, which was originally implemented to align EEG electrode positions to a head surface. As it turns out, it can also be used more general to align two sets of points.
+We will proceed with **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)**, which was originally implemented to align EEG electrode positions to a head surface. As it turns out, it can also be used more general to align two sets of points.
 
 ### Calculation of the transformation parameters
 
-The alignment parameters can be estimated using the `template` method in **[ft_electroderealign](/reference/ft_electroderealign)**. Since we want to express the OPM sensors' coordinates in the head coordinate system, the Polhemus measured positions will be used as the target.
+The alignment parameters can be estimated using the `template` method in **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)**. Since we want to express the OPM sensors' coordinates in the head coordinate system, the Polhemus measured positions will be used as the target.
 
     %% estimate the alignment parameters
     cfg         = [];
@@ -213,11 +213,11 @@ We will analyze a ~1 minute segment of data during which the 3 HPI coils were en
 
 The procedure for this consists of the following steps:
 
-- To evaluate the MEG signal and the spectrum, we start off with **[ft_preprocessing](/reference/ft_preprocessing)**, **[ft_databrowser](/reference/ft_databrowser)**, **[ft_selectdata](/reference/utilities/ft_selectdata)** and **[ft_freqanalysis](/reference/ft_freqanalysis)**.
-- Processing of the data to get the contribution of each individual HPI coil, using **[ft_preprocessing](/reference/ft_preprocessing)**, .
-- Fitting of dipoles to the topographies of the first principal components of the bandpass filtered data, using **[ft_componentanalysis](/reference/ft_componentanalysis)**, and **[ft_dipolefitting](/reference/ft_dipolefitting)**. For visualization of the spatial topographies, we use **[ft_topoplotIC](/reference/ft_topoplotIC)**, and for the dipole fit we start with a grid search, and we use **[ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)** to create the search grid.
-- Calculation of the transformation matrix that moves the sensors to the head-based coordinate system, using **[ft_headcoordinates](/reference/utilities/ft_headcoordinates)**.
-- Apply the transformation matrix to the sensors, using **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)**.
+- To evaluate the MEG signal and the spectrum, we start off with **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**, **[ft_selectdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_selectdata.m)** and **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)**.
+- Processing of the data to get the contribution of each individual HPI coil, using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, .
+- Fitting of dipoles to the topographies of the first principal components of the bandpass filtered data, using **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**, and **[ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)**. For visualization of the spatial topographies, we use **[ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)**, and for the dipole fit we start with a grid search, and we use **[ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)** to create the search grid.
+- Calculation of the transformation matrix that moves the sensors to the head-based coordinate system, using **[ft_headcoordinates](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_headcoordinates.m)**.
+- Apply the transformation matrix to the sensors, using **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)**.
 
 ### Processing of the data to capture the signal of the HPI coils
 
@@ -227,7 +227,7 @@ The procedure for this consists of the following steps:
     cfg.coilaccuracy = 0;
     data_all         = ft_preprocessing(cfg);
 
-We can visualize the data with **[ft_databrowser](/reference/ft_databrowser)** to see where the sine-wave signals start and end.
+We can visualize the data with **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** to see where the sine-wave signals start and end.
 
     cfg = [];
     cfg.viewmode = 'vertical';
@@ -240,7 +240,7 @@ You can recognize four blocks of about 60 seconds each, followed by a final bloc
 There are two channels which have the wrong position/orientation information in the specific example data used here. We won't elaborate on it but simply remove those channels from further processing.
 {% include markup/end %}
 
-We cut out the relevant time segment using **[ft_selectdata](/reference/utilities/ft_selectdata)**. After this step the data is exactly 300000 samples long (60 seconds times 5000 samples/second).
+We cut out the relevant time segment using **[ft_selectdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_selectdata.m)**. After this step the data is exactly 300000 samples long (60 seconds times 5000 samples/second).
 
     % this is the time of a single sample
     tsample = 1./data_all.fsample
@@ -401,7 +401,7 @@ Now that we have identified the HPI coil locations, we can compute the coregistr
 
 ### Apply the transformation matrix to the sensors
 
-Converting the actual OPM positions from 'helmet' or sensor coordinates to 'head' coordinates is done using the **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)** function.
+Converting the actual OPM positions from 'helmet' or sensor coordinates to 'head' coordinates is done using the **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)** function.
 
     fieldlinebeta2_head = ft_transform_geometry(transform_sens2head, fieldlinebeta2);
 
@@ -430,12 +430,12 @@ The procedure that we follow here is published in [Zetter et al. 2019](https://d
 
 The procedure for this consists of the following steps:
 
-- Read the 3D scan, assign a meaningful coordinate system, and erase the irrelevant parts, using **[ft_read_headshape](/reference/ft_read_headshape)**, **[ft_meshrealign](/reference/ft_meshrealign)**, and **[ft_defacemesh](/reference/ft_defacemesh)**.
-- Read the anatomical MRI, assign a well defined head coordinate system, using **[ft_read_mri](/reference/fileio/ft_read_mri)**, and **[ft_volumerealign](/reference/ft_volumerealign)**.
-- Interactive alignment of the face - extracted from the 3D scan - with the face extracted from the anatomical MRI, using **[ft_volumesegment](/reference/ft_volumesegment)**, **[ft_prepare_mesh](/reference/ft_prepare_mesh)**, and **[ft_meshrealign](/reference/ft_meshrealign)**.
-- Interactive alignment of the helmet - extracted from the 3D scan - with the reference helmet and sensors, using **[ft_meshrealign](/reference/ft_meshrealign)**.
+- Read the 3D scan, assign a meaningful coordinate system, and erase the irrelevant parts, using **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/ft_read_headshape.m)**, **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)**, and **[ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m)**.
+- Read the anatomical MRI, assign a well defined head coordinate system, using **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)**, and **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)**.
+- Interactive alignment of the face - extracted from the 3D scan - with the face extracted from the anatomical MRI, using **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)**, **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)**, and **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)**.
+- Interactive alignment of the helmet - extracted from the 3D scan - with the reference helmet and sensors, using **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)**.
 - Combination of the obtained alignment parameters into a single transformation matrix
-- Application of the resulting transformation to the sensor array, using **[ft_transform_geometry](/reference/utility/ft_transform_geometry)**.
+- Application of the resulting transformation to the sensor array, using **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utility/ft_transform_geometry.m)**.
 
 ### Processing the optical 3D scan
 
@@ -679,7 +679,7 @@ We can see that the participant was not positioned very high in the FieldLine he
 {% include markup/yellow %}
 Here we have coregistered the OPM sensor positions of the template helmet with the anatomical MRI. However, the FieldLine smart helmet does not have fixed sensor positions but is designed to slide the OPM sensors inwards until they touch the scalp.
 
-For a real OPM measurement you should therefore not use this `fieldlinebeta2.mat` template helmet, but the OPM positions as they are determined in the fif file of your recording. Following **[ft_preprocessing](/reference/ft_preprpocessing)** the OPM sensor positions are represented in the `data.grad` field, which you can also read from the fif file using **[ft_read_sens](/reference/fileio/ft_read_sens)**.
+For a real OPM measurement you should therefore not use this `fieldlinebeta2.mat` template helmet, but the OPM positions as they are determined in the fif file of your recording. Following **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprpocessing.m)** the OPM sensor positions are represented in the `data.grad` field, which you can also read from the fif file using **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_sens.m)**.
 {% include markup/end %}
 
 ## Coregistration using the sensors following the head shape
@@ -694,9 +694,9 @@ The coregistration of individually designed 3D-printed helmets is mostly done du
 
 The procedure for this consists of the following steps:
 
-- Import the anatomical MRI from the participant with **[ft_read_mri](/reference/fileio/ft_read_mri)**, use **[ft_volumerealign](/reference/ft_volumerealign)** to align and **[ft_volumesegment](/reference/ft_volumesegment)** to segment the scalp surface. Then use **[ft_prepare_mesh](/reference/ft_prepare_mesh)** to construct a triangulated surface.
-- Alternatively to starting with an MRI, you can also start with a 3D scan of the participants head. while wearing a swimming cap or similar to press down the hair. In that case you proceed with **[ft_read_headshape](/reference/fileio/ft_read_headshape)**, **[ft_meshrealign](/reference/ft_meshrealign)** to align, and **[ft_defacemesh](/reference/ft_defacemesh)** to remove unwanted parts from the mesh, like the shoulders and/or the face.
-- You export the mesh as an STL file using **[ft_write_headshape](/reference/fileio/ft_write_headshape)** and import it in your favourite 3D design software like Fusion360, Solidworks or Blender. From there it is up to you to design the helmet, including the OPM sensor holders.
+- Import the anatomical MRI from the participant with **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)**, use **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** to align and **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)** to segment the scalp surface. Then use **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)** to construct a triangulated surface.
+- Alternatively to starting with an MRI, you can also start with a 3D scan of the participants head. while wearing a swimming cap or similar to press down the hair. In that case you proceed with **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)**, **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)** to align, and **[ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m)** to remove unwanted parts from the mesh, like the shoulders and/or the face.
+- You export the mesh as an STL file using **[ft_write_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_write_headshape.m)** and import it in your favourite 3D design software like Fusion360, Solidworks or Blender. From there it is up to you to design the helmet, including the OPM sensor holders.
 
 ## Summary and suggested further reading
 

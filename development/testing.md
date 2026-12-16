@@ -73,9 +73,9 @@ More background information about this test and others that are named `test_bugX
 
 When you modify or remove pre-existing code, you should find the necessary [test scripts](https://github.com/fieldtrip/fieldtrip/tree/master/test) and run them on your local computer. Note that these test scripts are also included in your own `fieldtrip/test` directory.
 
-For example, let's say you made a modification to the **[ft_preprocessing](/reference/ft_preprocessing)** function. You first need to see if the corresponding test for **[ft_preprocessing](/reference/ft_preprocessing)** exists. These tests are always starting with `test_ft_xxx` where `ft_xxx` is the function being tested. In our case **[test_ft_preprocessing](/reference/test/test_ft_preprocessing)** exists. So, we need to run this test first.
+For example, let's say you made a modification to the **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** function. You first need to see if the corresponding test for **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** exists. These tests are always starting with `test_ft_xxx` where `ft_xxx` is the function being tested. In our case **[test_ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/test/test_ft_preprocessing.m)** exists. So, we need to run this test first.
 
- If **[test_ft_preprocessing](/reference/test/test_ft_preprocessing)** did not exist or if you want to do a more detailed testing, you can list all test scripts together with their list of requirements and dependencies in a [MATLAB table](https://nl.mathworks.com/help/matlab/ref/table.html):
+ If **[test_ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/test/test_ft_preprocessing.m)** did not exist or if you want to do a more detailed testing, you can list all test scripts together with their list of requirements and dependencies in a [MATLAB table](https://nl.mathworks.com/help/matlab/ref/table.html):
 
     % determine where FieldTrip is installed
     [ftver, ftpath] = ft_version;
@@ -117,7 +117,7 @@ For example, let's say you made a modification to the **[ft_preprocessing](/refe
     % continue with the ones that specify the WALLTIME, MEG, DATA and DEPENDENCY
     filtered_test = test(~skip,:);
 
-You can then select the tests that for example depend on **[ft_preprocessing](/reference/ft_preprocessing)**.
+You can then select the tests that for example depend on **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**.
 
     keepRows = contains(filtered_test.dependency, 'ft_preprocessing');
     filtered_test = filtered_test(keepRows, :);
@@ -171,7 +171,7 @@ To link related scripts to background information on issues, please first file a
 
 **Method C**: If that is also not possible, the result of the algorithm on a particular real-world dataset has to be interpreted as being correct, and that solution should be reused as reference solution (i.e. regression testing). For example, if a function calculates the [forward solution](https://www.fieldtriptoolbox.org/tutorial/headmodel_meg/) for a certain subject then it should be tested against a reference solution, which could be the forward solution of a subject in MNI coordinates.
 
-Tests that need to load test data should include **[dccnpath](/reference/utilities/dccnpath)** to ensure that every user has the correct path to the test data. This function takes as _input_ the path to where the file is located on DCCN central storage and compute cluster; the _output_ is the corresponding path to the file on your local computer. Publicly available data is downloaded automatically from the [download server](https://download.fieldtriptoolbox.org/).
+Tests that need to load test data should include **[dccnpath](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/dccnpath.m)** to ensure that every user has the correct path to the test data. This function takes as _input_ the path to where the file is located on DCCN central storage and compute cluster; the _output_ is the corresponding path to the file on your local computer. Publicly available data is downloaded automatically from the [download server](https://download.fieldtriptoolbox.org/).
 
 When you create a new test script, you should always include a _list of requirements and dependencies_ at the beginning of the script. For instance:
 
@@ -207,5 +207,5 @@ Private test data is stored in the directory `/project/3031000.02/test`, which o
 Public test data is stored in the directory `/project/3031000.02/external/download`, which on the DCCN Windows desktops is available on `P:\3031000.02\external\download`. This data is also available from the [download server](https://download.fieldtriptoolbox.org/).
 
 {% include markup/skyblue %}
-Note that test scripts that do not require any data or those that depend on public data can be executed by everyone. If needed, the **[dccnpath](/reference/utilities/dccnpath)** function will download public data automatically.
+Note that test scripts that do not require any data or those that depend on public data can be executed by everyone. If needed, the **[dccnpath](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/dccnpath.m)** function will download public data automatically.
 {% include markup/end %}

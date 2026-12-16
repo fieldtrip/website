@@ -106,7 +106,7 @@ We can also plot the triangular surfaces that describe the boundaries between th
 
 #### Making an alternative segmentation
 
-You can also use **[ft_prepare_mesh](/reference/ft_prepare_mesh)** to make a tetrahedral or hexahedral mesh on basis of the SimNIBS segmentation.
+You can also use **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)** to make a tetrahedral or hexahedral mesh on basis of the SimNIBS segmentation.
 
     cfg = [];
     cfg.method = 'tetrahedral';

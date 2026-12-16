@@ -29,11 +29,11 @@ Additionally, we compute the distance from each dipole on the cortical sheet to 
 
 To compute and compare the sensitivity maps for different MEG sensor arrays, we will perform the following steps:
 
-- Load a segmented MRI, create a scalp surface and a volume conduction model using **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)**
-- Load a cortical sheet source model using **[ft_read_headshape](/reference/ft_read_headshape)**
-- Load and align the CTF sensor arrays (64, 151, 275 channels) using **[ft_read_sens](/reference/ft_read_sens)** and **[ft_electroderealign](/reference/ft_electroderealign)**
-- Compute the leadfield matrices using **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)**
-- Compute the sensitivity maps using **[ft_sensitivitymap](/reference/ft_sensitivitymap)**
+- Load a segmented MRI, create a scalp surface and a volume conduction model using **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**
+- Load a cortical sheet source model using **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/ft_read_headshape.m)**
+- Load and align the CTF sensor arrays (64, 151, 275 channels) using **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/ft_read_sens.m)** and **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)**
+- Compute the leadfield matrices using **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)**
+- Compute the sensitivity maps using **[ft_sensitivitymap](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensitivitymap.m)**
 - Visualize the sensitivity maps for individual arrays and compare across arrays
 - Repeat the analysis for the FieldLine beta2 OPM array
 

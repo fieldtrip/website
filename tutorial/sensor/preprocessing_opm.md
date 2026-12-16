@@ -17,7 +17,7 @@ An important difference between OPM-based and SQUID-based MEG systems is that OP
 
 This tutorial focusses on preprocessing of OPM data and some simple analyses. Following the computation of the ERFs, you could you could in principle continue with source reconstruction: the early components of the median nerve lend themselves well to dipole fitting. However, since no coregistration was performed between the head and sensors, it is not possible to construct an accurate headmodel or to plot the sources on top of the anatomical MRI of the participant.
 
-Most follow-up analyses are not specific to OPMs and are demonstrated in other tutorials. Detecting and dealing with large movements and suppressing environmental noise in the OPM magnetometers, for example using homogenous field compensation (HFC) with **[ft_denoise_hfc](/reference/ft_denoise_hfc)**, will also not be covered in this tutorial.
+Most follow-up analyses are not specific to OPMs and are demonstrated in other tutorials. Detecting and dealing with large movements and suppressing environmental noise in the OPM magnetometers, for example using homogenous field compensation (HFC) with **[ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)**, will also not be covered in this tutorial.
 
 ## Background
 
@@ -37,18 +37,18 @@ The data for this tutorial can be downloaded [here](https://download.fieldtripto
 
 In this tutorial we will take the following steps:
 
-- Initial look at the data using **[ft_databrowser](/reference/ft_databrowser)**
-- Define trials and read the data using **[ft_preprocessing](/reference/ft_preprocessing)**
+- Initial look at the data using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**
+- Define trials and read the data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
 - Renaming the channels using a montage
-- Removing artifacts using **[ft_rejectvisual](/reference/ft_rejectvisual)** and **[ft_badsegment](/reference/ft_badsegment)**
-- Compute the averaged ERFs using **[ft_timelockanalysis](/reference/ft_timelockanalysis)**
-- Concatenate the data over the three positions using **[ft_appendtimelock](/reference/ft_appendtimelock)**
-- Improve the whole-head ERF topoplot using **[ft_prepare_layout](/reference/ft_prepare_layout)**
-- Plotting the OPM sensor positions in 3D using **[ft_plot_sens](/reference/plotting/ft_plot_sens)**
+- Removing artifacts using **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** and **[ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m)**
+- Compute the averaged ERFs using **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**
+- Concatenate the data over the three positions using **[ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m)**
+- Improve the whole-head ERF topoplot using **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)**
+- Plotting the OPM sensor positions in 3D using **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_sens.m)**
 
 ## Initial look at the data
 
-We start with a quick initial look at the data in **[ft_databrowser](/reference/ft_databrowser)**. This allows us to check the signals but also some extra information such as how many channels the data contains, the channel labels, and how triggers are encoded.
+We start with a quick initial look at the data in **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**. This allows us to check the signals but also some extra information such as how many channels the data contains, the channel labels, and how triggers are encoded.
 
     cfg = [];
     cfg.dataset = 'MedianNerve_StimBreakStim2min_Pos1.fif';
@@ -59,7 +59,7 @@ We start with a quick initial look at the data in **[ft_databrowser](/reference/
 
 {% include image src="/assets/img/tutorial/preprocessing_opm/figure1.png" width="550" %}
 
-Another way to get information about the data in the file is by reading the header using the low-level **[ft_read_header](/reference/fileio/ft_read_header)** function.
+Another way to get information about the data in the file is by reading the header using the low-level **[ft_read_header](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_header.m)** function.
 
     hdr = ft_read_header('MedianNerve_StimBreakStim2min_Pos1.fif');
 
@@ -79,7 +79,7 @@ This shows that we have 9 channels (8 for the OPMs and one for the triggers), th
             chantype: {9x1 cell}
             chanunit: {9x1 cell}
 
-We can do the same for the events with the low-level **[ft_read_event](/reference/fileio/ft_read_event)** function:
+We can do the same for the events with the low-level **[ft_read_event](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_event.m)** function:
 
     event = ft_read_event('MedianNerve_StimBreakStim2min_Pos1.fif');
 
@@ -230,7 +230,7 @@ The `montage_pos1.tra` field is an identity matrix, which means that each channe
     montage_pos3.labelnew = pos3; % labels according to the helmet
     montage_pos3.tra = eye(8);
 
-Now that we have the three montages, we can use the cfg.montage option in **[ft_preprocessing](/reference/ft_preprocessing)**, or directly call the low-level **[ft_apply_montage](/reference/forward/ft_apply_montage)** function.
+Now that we have the three montages, we can use the cfg.montage option in **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, or directly call the low-level **[ft_apply_montage](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_apply_montage.m)** function.
 
     cfg = [];
     cfg.montage = montage_pos1;
@@ -269,7 +269,7 @@ We use the same method for the data at the other two positions:
 
 The variance threshold that we identified was 2e-24, which is in units of Tesla-squared. We can also use the standard deviation as the metric, which is the square root of the variance. That gives `sqrt(2e-24)` corresponding to a threshold of 1.4e-12 (or 1.4 pT).
 
-With **[ft_rejectvisual](/reference/ft_rejectvisual)** we manually click in the figure to select the threshold. If we know the threshold that we want to apply and we want to make it consistent over all recordings, we can also use the **[ft_badsegment](/reference/ft_badsegment)** function. That function does not reject the trials immediately, like ft_rejectvisual, but merely marks where the artifacts are, just like most other artifact detection functions. This is explained in more detail in the [introduction on dealing with artifacts](/tutorial/preproc/artifacts). The **[ft_rejectartifact](/reference/ft_rejectartifact)** function does the actual work in removing them from the raw data structures.
+With **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** we manually click in the figure to select the threshold. If we know the threshold that we want to apply and we want to make it consistent over all recordings, we can also use the **[ft_badsegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_badsegment.m)** function. That function does not reject the trials immediately, like ft_rejectvisual, but merely marks where the artifacts are, just like most other artifact detection functions. This is explained in more detail in the [introduction on dealing with artifacts](/tutorial/preproc/artifacts). The **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)** function does the actual work in removing them from the raw data structures.
 
     cfg = [];
     cfg.metric = 'std';
@@ -317,7 +317,7 @@ Now that we only have the clean trials left, we can average them to obtain the E
 
 ## Concatenate the data over the three positions
 
-The three data structures with the ERFs for the 3x8 positions can be concatenated using the **[ft_appendtimelock](/reference/ft_appendtimelock)** function.
+The three data structures with the ERFs for the 3x8 positions can be concatenated using the **[ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m)** function.
 
     cfg = [];
     cfg.appenddim = 'chan';
@@ -374,7 +374,7 @@ Interpolating (and extrapolating) is exactly what ft_topoplotER is supposed to d
 
 ## Improve the visualization of the ERFs
 
-The **[ft_multiplotER](/reference/ft_multiplotER)** function determines the intersection between the data and the layout and only shows those channels. We know that there are many more slots in the helmet and showing those can help to interpret the spatial distribution. We can achieve this by "padding" the ERF data with NaN or Not-a-Number values.
+The **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)** function determines the intersection between the data and the layout and only shows those channels. We know that there are many more slots in the helmet and showing those can help to interpret the spatial distribution. We can achieve this by "padding" the ERF data with NaN or Not-a-Number values.
 
 We fist identify the channels in the layout that are not present in the measurement:
 

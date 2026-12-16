@@ -31,7 +31,7 @@ The .lvm files are ASCII text files with a header, followed by a tabular section
     cfg.blocksize = 30; % seconds
     ft_databrowser()
 
-We have to read the file once more to parse the events in the trigger channels. We use **[ft_definetrial](/reference/ft_definetrial)** for this, which uses a trial function to select events and define segments around them as trials to be further processed.
+We have to read the file once more to parse the events in the trigger channels. We use **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** for this, which uses a trial function to select events and define segments around them as trials to be further processed.
 
     cfg = [];
     cfg.dataset = 'VEP-raw.lvm';

@@ -1,4 +1,4 @@
-The **[ft_definetrial](/reference/ft_definetrial)** and **[ft_preprocessing](/reference/ft_preprocessing)** functions require the original MEG dataset, which is available [here](https://download.fieldtriptoolbox.org/tutorial/Subject01.zip)
+The **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** functions require the original MEG dataset, which is available [here](https://download.fieldtriptoolbox.org/tutorial/Subject01.zip)
 
 Do the trial definition for the all conditions together:
 

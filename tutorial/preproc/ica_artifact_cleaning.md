@@ -25,17 +25,17 @@ For efficiency reasons we often do the preprocessing by first identifying the tr
 
 To clean the MEG data using ICA, we will follow the following procedure
 
--   read the data with minimal preprocessing using **[ft_preprocessing](/reference/ft_preprocessing)**
--   remove segments with infrequent atypical artifacts using either **[ft_rejectvisual](/reference/ft_rejectvisual)** or **[ft_databrowser](/reference/ft_databrowser) (or both)
--   ICA decomposition of the data using **[ft_componentanalysis](/reference/ft_componentanalysis)**
--   identifying the components that reflect eye and heart artifacts using **[ft_topoplotIC](/reference/ft_topoplotIC)** and **[ft_databrowser](/reference/ft_databrowser)
--   removing those components and backprojecting the data using **[ft_rejectcomponent](/reference/ft_rejectcomponent)**
+-   read the data with minimal preprocessing using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+-   remove segments with infrequent atypical artifacts using either **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** or **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m) (or both)
+-   ICA decomposition of the data using **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**
+-   identifying the components that reflect eye and heart artifacts using **[ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)** and **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)
+-   removing those components and backprojecting the data using **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)**
 
 {% include image src="/assets/img/tutorial/ica_artifact_cleaning/figure1.png" width="600" %}
 
-In the schematic outline of the procedure you can see that we will use either **[ft_rejectvisual](/reference/ft_rejectvisual)** or **[ft_databrowser](/reference/ft_databrowser)** to identify the atypical artifacts. The databrowser will give you a good understanding of the features in the data, which is especially relevant if you did not record it yourself. The visual summary mode can be very fast and efficient, which is especially important for datasets that have many channels or that are very long.
+In the schematic outline of the procedure you can see that we will use either **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** or **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** to identify the atypical artifacts. The databrowser will give you a good understanding of the features in the data, which is especially relevant if you did not record it yourself. The visual summary mode can be very fast and efficient, which is especially important for datasets that have many channels or that are very long.
 
-Furthermore, the schematic outline shows that we might have to cycle back to **[ft_rejectvisual](/reference/ft_rejectvisual)** or **[ft_databrowser](/reference/ft_databrowser)** in case we identify atypical artifacts or bad channels _after_ having done the ICA. In that case we iterate the initial cleaning and repeat the ICA.
+Furthermore, the schematic outline shows that we might have to cycle back to **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** or **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** in case we identify atypical artifacts or bad channels _after_ having done the ICA. In that case we iterate the initial cleaning and repeat the ICA.
 
 ## Preprocessing
 
@@ -69,7 +69,7 @@ ICA assumes a mixing of stationary components and cannot estimate more component
 
 ### Using ft_databrowser
 
-We can use **[ft_databrowser](/reference/ft_databrowser)** to have a look at the data. Since we are looking at infrequent artifacts that might happen anywhere in the data, we should look at _all_ channels and at the _complete_ time course. It helps to "zoom out" for the time, so that we see a large time window of the data at once.
+We can use **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** to have a look at the data. Since we are looking at infrequent artifacts that might happen anywhere in the data, we should look at _all_ channels and at the _complete_ time course. It helps to "zoom out" for the time, so that we see a large time window of the data at once.
 
     cfg                 = [];
     cfg.continuous      = 'yes; % this can also be used on trial-based data to paste them together
@@ -82,7 +82,7 @@ We can use **[ft_databrowser](/reference/ft_databrowser)** to have a look at the
     % remember the time of the artifacts
     cfg_artfctdef = cfg.artfctdef;
 
-Note that we are interested in the output `cfg` of **[ft_databrowser](/reference/ft_databrowser)**: that will contain the artifacts that we have marked.
+Note that we are interested in the output `cfg` of **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**: that will contain the artifacts that we have marked.
 
 {% include image src="/assets/img/tutorial/ica_artifact_cleaning/figure2.png" width="600" %}
 
@@ -120,7 +120,7 @@ Repeat the inspection with ft_databrowser on the original data, without high-pas
 Be aware that artifacts (and trials) are expressed in samples, so you can look at the same time in the recording, but you cannot refer to the artifacts in the original and downsampled data using the same sample numbers.
 {% include markup/end %}
 
-Following the identification of atypical artifacts, you can remove them from further analysis. For the purpose of this tutorial and working on continuous data, we will not reject them but rather fill them with NaNs (not-a-number values). It is also possible on the continuous data to use **[ft_rejectartifact](/reference/ft_rejectartifact)** with the option `cfg.artfctdef.reject = 'partial'`. Here we will use the option `nan`.
+Following the identification of atypical artifacts, you can remove them from further analysis. For the purpose of this tutorial and working on continuous data, we will not reject them but rather fill them with NaNs (not-a-number values). It is also possible on the continuous data to use **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)** with the option `cfg.artfctdef.reject = 'partial'`. Here we will use the option `nan`.
 
     cfg                   = [];
     cfg.artifactdef       = cfg_artfctdef;
@@ -135,7 +135,7 @@ To get back to the original data, you can always do `data = data_orig`.
 
 ### Using ft_rejectvisual
 
-Another strategy to remove infrequent and atypical artifacts is to use **[ft_rejectvisual](/reference/ft_rejectvisual)**. However, this requires the data to be segmented in trials. In this case we can segment the data in a continuous stream of one-second segments.
+Another strategy to remove infrequent and atypical artifacts is to use **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**. However, this requires the data to be segmented in trials. In this case we can segment the data in a continuous stream of one-second segments.
 
 Note that here we are relying on the `cfg.hpfilter='yes'` option during preprocessing. The low-frequency drift in the signal is of no interest and affects the ICA decomposition; hence we want to get rid of that anyway. Since we are working with continuous data, we use a high-pass filter. Had we started off with trial-based data, then `cfg.demean='yes'` at the stage of the very first preprocessing would have been an simpler option.
 
@@ -144,7 +144,7 @@ Note that here we are relying on the `cfg.hpfilter='yes'` option during preproce
     cfg.overlap = 0;
     data_segmented = ft_redefinetrial(cfg, data);
 
-Now that the data is cut into segments (aka trials) of a second each, we can identify the segments that have atypical artifacts. For that we use **[ft_rejectvisual](/reference/ft_rejectvisual)** with the summary method. This  directly returns the cleaned data. Since we don't want to exclude any channels from further analysis, we specify that we want to keep all channels. Since we want the data again to be continuously represented later on, we specify that artifacts are to be replaced by NaNs.
+Now that the data is cut into segments (aka trials) of a second each, we can identify the segments that have atypical artifacts. For that we use **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** with the summary method. This  directly returns the cleaned data. Since we don't want to exclude any channels from further analysis, we specify that we want to keep all channels. Since we want the data again to be continuously represented later on, we specify that artifacts are to be replaced by NaNs.
 
     cfg             = [];
     cfg.method      = 'summary';
@@ -166,7 +166,7 @@ If you inspect `data_clean`in ft_databrowser, you will see that parts of the dat
 
 ## ICA decomposition
 
-We use **[ft_componentanalysis](/reference/ft_componentanalysis)** for the ICA decomposition. It has many options, and supports different methods for decomposing the data, including PCA and different ICA algorithms. Here we will be using the Extended Infomax algorithm using the `runica` method from EEGLAB. You do not have to have EEGLAB installed for this, the required functions are included in the `fieldtrip/external` directory.
+We use **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)** for the ICA decomposition. It has many options, and supports different methods for decomposing the data, including PCA and different ICA algorithms. Here we will be using the Extended Infomax algorithm using the `runica` method from EEGLAB. You do not have to have EEGLAB installed for this, the required functions are included in the `fieldtrip/external` directory.
 
 {% include markup/green %}
 There are other ICA algorithms that you can consider. For example, the `fastica` algorithm is fast and does not need to do a complete decomposition of the data; it can also identify a few components only. The components that fastica identifies first are the components with the largest variance, these are often the artifacts. The `amica` algorithm is among the best algorithms for identifying biophysically plausible ICA components. It results in components that are _more_ independent than `runica`.
@@ -228,19 +228,19 @@ Both EEG and MEG give a relatively blurry representation of the physiological ac
 
 If that happens, you can use ft_databrowser on the component time series to identify when the jump or other short-lived artifact lives, you can bark the time window as visual artifact, andusing the output `cfg` of ft_databrowser you can goback and remove that section from the data prior to ICA decomposition (or fill that section with NaNs as we did here). Subsequently, you would redo the ICA decomposition and once more check the cpomponent topographies and time series.
 
-It can also happen that you find one or a few componens that are very localized in space due to the corresponding channels being bad or noisy over a long time segment. In that case you will want to reject those channels from your data and to do the ICA decomposition and backprojecting without those channels. If many of your participants have bad channels, and/or if those bad channels are very varying over participants, you may want to interpolate those channels using **[ft_channelrepair](/reference/ft_channelrepair)**; this is something you would do _after_ the backprojection of the components to get clean channel-level data, but _prior_ to doing time-locked ERP or frequency/time-frequency analysis.
+It can also happen that you find one or a few componens that are very localized in space due to the corresponding channels being bad or noisy over a long time segment. In that case you will want to reject those channels from your data and to do the ICA decomposition and backprojecting without those channels. If many of your participants have bad channels, and/or if those bad channels are very varying over participants, you may want to interpolate those channels using **[ft_channelrepair](https://github.com/fieldtrip/fieldtrip/blob/master/ft_channelrepair.m)**; this is something you would do _after_ the backprojection of the components to get clean channel-level data, but _prior_ to doing time-locked ERP or frequency/time-frequency analysis.
 
 With high-density EEG, you may sometimes see very localized muscle twitches, especially over the temporal region but possibly also elsewhere over the scalp. These can be less or more frequent, depending on your participant and task. Although these are spatially quite compact, they do represent a physiological source and ICA is an appropriate technique to remove them.
 
 ## Removing artifactual components
 
-After identification of the artifactual components you can use **[ft_rejectcomponent](/reference/ft_rejectcomponent)** to back-project all components to the channel-level representation of the data, excluding the artifacts.
+After identification of the artifactual components you can use **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)** to back-project all components to the channel-level representation of the data, excluding the artifacts.
 
     cfg = [];
     cfg.component = [10 12]; % to be removed
     data_clean = ft_rejectcomponent(cfg, comp)
 
-If you have computed the components on a resampled version of the data, you can also use **[ft_rejectcomponent](/reference/ft_rejectcomponent)** to project the artifacts out of the original data. That only requires the component topographies, which are then applied to unmix and re-mix the data at the original sampling rate.
+If you have computed the components on a resampled version of the data, you can also use **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)** to project the artifacts out of the original data. That only requires the component topographies, which are then applied to unmix and re-mix the data at the original sampling rate.
 
     cfg = [];
     cfg.component = [10 12]; % to be removed
@@ -250,9 +250,9 @@ If you have computed the components on a resampled version of the data, you can 
 
 In this tutorial we have looked at how to prepare your data for ICA decomposition, how todeal with infrequent and atypical artifacts. We shortly discussed different ICA approaches and, using a specific approach, show how you can speed up your ICA by downsampling the data and by reducing the number of components that are estimated. Given the ICA decomposition we demonstrated how to visualize them and identify the artifacts, and discussed that - if you get very focal components (in space and/or in time) you might want to remove that part of your data and start again. After obtaining a clean ICA decomposition, we explained how to back-project the components to a channel-level representation for further analysis or how to use the components to clean the original data.
 
-What we _did not_ show in this tutorial is that you can also interpret the ICA components as sources in the brain. Just as it is possible to use all FieldTrip plotting and analysis strategies on artifactual components, it is also possible to analyze the brain components. All of the components are represented as channel time-series and all channel-level analyses can be applied. For example, following segmentation of your data in stimulus-locked trials, you can use **[ft_timelockanalysis](/reference/ft_timelockanalysis)**, **[ft_freqanalysis](/reference/ft_freqanalysis)** or **[ft_componentanalysis](/reference/ft_componentanalysis)** to investigate each of the components of interest and to use statistics to compare them between conditions.
+What we _did not_ show in this tutorial is that you can also interpret the ICA components as sources in the brain. Just as it is possible to use all FieldTrip plotting and analysis strategies on artifactual components, it is also possible to analyze the brain components. All of the components are represented as channel time-series and all channel-level analyses can be applied. For example, following segmentation of your data in stimulus-locked trials, you can use **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**, **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** or **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)** to investigate each of the components of interest and to use statistics to compare them between conditions.
 
-The decomposition not only gives you the component time-series but also their topography. Besides using these to identify artifacts, you can also cleary recognize components that represent activity in the brain. You can use **[ft_dipolefitting](/reference/ft_dipolefitting)** to localize these components with simple dipole models, or **[ft_sourceanalysis](/reference/ft_sourceanalysis)** to localize them with distributed models. The only source reconstruction strategy that you cannot apply (easily) is beamforming, since at the component-level you only have a single topography, but no data covariance matrix. As a spatial filtering technique, beamforming is too similar to independent component analysis (although based on a biophysical model and the assumption of uncorrelated rather than independent sources).
+The decomposition not only gives you the component time-series but also their topography. Besides using these to identify artifacts, you can also cleary recognize components that represent activity in the brain. You can use **[ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)** to localize these components with simple dipole models, or **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)** to localize them with distributed models. The only source reconstruction strategy that you cannot apply (easily) is beamforming, since at the component-level you only have a single topography, but no data covariance matrix. As a spatial filtering technique, beamforming is too similar to independent component analysis (although based on a biophysical model and the assumption of uncorrelated rather than independent sources).
 
 ## Suggested further reading
 

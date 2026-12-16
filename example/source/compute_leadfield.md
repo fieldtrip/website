@@ -6,7 +6,7 @@ redirect_from:
     - /example/compute_leadfield/
 ---
 
-Rather than using the high-level **[ft_dipolesimulation](/reference/ft_dipolesimulation)**, this uses the low-level **[ft_compute_leadfield](/reference/forward/ft_compute_leadfield)**. Note that this makes you responsible of more bookkeeping.
+Rather than using the high-level **[ft_dipolesimulation](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolesimulation.m)**, this uses the low-level **[ft_compute_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_compute_leadfield.m)**. Note that this makes you responsible of more bookkeeping.
 
     % create a set of electrodes, randomly placed on a sphere
     elec = [];

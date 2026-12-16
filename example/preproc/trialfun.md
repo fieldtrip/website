@@ -7,7 +7,7 @@ redirect_from:
     - /example/trialfun/
 ---
 
-The **[ft_definetrial](/reference/ft_definetrial)** function allows you to specify your own MATLAB function for conditional selection of data segments or trials of interest. That is done using the `cfg.trialfun` option. Using a trial-function you can use an arbitrary complex conditional sequence of events to select data, e.g., only correct responses, or only responses that happened between 300 and 750 ms after the presentation of the stimulus. You can also use your own reading function to obtain the events, or you can read the data from an EMG channel to detect the onset of muscle activity.
+The **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** function allows you to specify your own MATLAB function for conditional selection of data segments or trials of interest. That is done using the `cfg.trialfun` option. Using a trial-function you can use an arbitrary complex conditional sequence of events to select data, e.g., only correct responses, or only responses that happened between 300 and 750 ms after the presentation of the stimulus. You can also use your own reading function to obtain the events, or you can read the data from an EMG channel to detect the onset of muscle activity.
 
 This trial-function should be a MATLAB function with the following function definition
 
@@ -15,7 +15,7 @@ This trial-function should be a MATLAB function with the following function defi
 
 The configuration structure will contain the fields cfg.dataset, cfg.headerfile and cfg.datafile. If you want to pass additional information (e.g., trigger value), then you should do that in the sub-structure cfg.trialdef.xxx. The second output argument of the trialfun is optional, it will be added to the configuration if present (i.e. for later reference).
 
-Ensure that your trial function is available on the MATLAB path for it to be found by MATLAB and invoked by the call to **[ft_definetrial](/reference/ft_definetrial)**.
+Ensure that your trial function is available on the MATLAB path for it to be found by MATLAB and invoked by the call to **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**.
 
 {% include markup/skyblue %}
 In the [fieldtrip/trialfun](https://github.com/fieldtrip/fieldtrip/tree/master/trialfun) directory you can find a number of example trial functions.
@@ -61,7 +61,7 @@ This is an example for a trial function that detects trigger code 7, followed by
     end
     end
 
-When calling **[ft_definetrial](/reference/ft_definetrial)**, you would specify
+When calling **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**, you would specify
 
     cfg = ...
     cfg.trialfun = 'trialfun_conditionaltrigger';
@@ -128,7 +128,7 @@ Let's say that your EEG acquisition system has separate inputs for the stimulus 
     trl(:,6) = reaction_time;
     trl(:,7) = (stimulus_value==3 & response_value==103) | (stimulus_value==4 & response_value==104);
 
-When calling **[ft_definetrial](/reference/ft_definetrial)**, you would specify
+When calling **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**, you would specify
 
     cfg = ...
     cfg.trialfun = 'trialfun_stimulusresponse';

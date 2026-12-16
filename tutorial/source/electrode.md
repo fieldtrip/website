@@ -36,11 +36,11 @@ This youtube video shows the procedure that is explained in this tutorial
 In this section we describe the procedure to acquire electrode positions with a 3D-Scanner
 
 - First we have to record the data using the 3D-scanner
-- then we will read the surface me with **[ft_read_headshape](/reference/fileio/ft_read_headshape)**
-- we convert the units of the mesh **[ft_convert_units](/reference/forward/ft_convert_units)**
-- we localise the fiducials on the head surface **[ft_electrodeplacement](/reference/ft_electrodeplacement)**
-- we realign the mesh on the bases of the fiducials to ctf-coordiantes **[ft_meshrealign](/reference/ft_meshrealign)**
-- now we are able to localise the electrode locations **[ft_electrodeplacement](/reference/ft_electrodeplacement)**
+- then we will read the surface me with **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)**
+- we convert the units of the mesh **[ft_convert_units](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_convert_units.m)**
+- we localise the fiducials on the head surface **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)**
+- we realign the mesh on the bases of the fiducials to ctf-coordiantes **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)**
+- now we are able to localise the electrode locations **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)**
 - finally we assign the electrode labels
 
 ### Recording data
@@ -77,7 +77,7 @@ and visualize the mesh surface
 {% include image src="/assets/img/tutorial/electrode/figure1.png" width="600" %}
 _Figure: Head shape as recorded with the Structure Sensor 3D-scanner_
 
-The head is shown upside down and rotated by about 45 degrees. We can use **[ft_meshrealign](/reference/ft_meshrealign)** to put it upright with the vertex along the z-axis and to have the nose point along the x- or y-axis. This is not strictly required, but it will facilitate the 3D rotation during the coregistration.
+The head is shown upside down and rotated by about 45 degrees. We can use **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)** to put it upright with the vertex along the z-axis and to have the nose point along the x- or y-axis. This is not strictly required, but it will facilitate the 3D rotation during the coregistration.
 
     cfg = [];
     cfg.method = 'interactive';
@@ -110,9 +110,9 @@ In the next step we will transform the mesh into [CTF coordinates](/faq/source/c
 {% include image src="/assets/img/tutorial/electrode/figure3.png" width="600" %}
 _Figure: ft_electrodeplacement graphical user interface_
 
-Immediately after starting **[ft_electrodeplacement](/reference/ft_electrodeplacement)** it will show a figure and print in the command window that "The coordinate system is not specified. Do you want to change the anatomical labels for the axes [Y, n]?". We know that the mesh is not yet expressed in a well-defined coordinate system; that is precisely what we are working towards. Hence you can type "n" for "no" and continue with the specification of the anatomical landmarks in the as-of-now unknown coordinate system.
+Immediately after starting **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** it will show a figure and print in the command window that "The coordinate system is not specified. Do you want to change the anatomical labels for the axes [Y, n]?". We know that the mesh is not yet expressed in a well-defined coordinate system; that is precisely what we are working towards. Hence you can type "n" for "no" and continue with the specification of the anatomical landmarks in the as-of-now unknown coordinate system.
 
-This video at [178 seconds](https://youtu.be/d6FZlZTf-Hg?t=178) demonstrates how to select anatomical landmarks, although it shows an older version of **[ft_electrodeplacement](/reference/ft_electrodeplacement)**. The 3-D figure rotation changed with MATLAB 2019 and in recent FieldTrip versions the GUI shows a list of electrode (or anatomical landmark) labels. You first select the anatomical landmark by clicking on the mesh, then select the corresponding label "nas" for the first anatomical landmark on the bridge of the nose. Then you enable 3D rotate, rotate the head to the left or right, disable 3D rotate, and repeat the click on the mesh and selection of the corresponding label. After assigning all three labels tro a position on the mesh, you can close the qindow or press "q".
+This video at [178 seconds](https://youtu.be/d6FZlZTf-Hg?t=178) demonstrates how to select anatomical landmarks, although it shows an older version of **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)**. The 3-D figure rotation changed with MATLAB 2019 and in recent FieldTrip versions the GUI shows a list of electrode (or anatomical landmark) labels. You first select the anatomical landmark by clicking on the mesh, then select the corresponding label "nas" for the first anatomical landmark on the bridge of the nose. Then you enable 3D rotate, rotate the head to the left or right, disable 3D rotate, and repeat the click on the mesh and selection of the corresponding label. After assigning all three labels tro a position on the mesh, you can close the qindow or press "q".
 
 The LPA and RPA landmarks correspond to the point where the jaw bone attaches to the upper skull. These points are best identified by palpating (i.e., feeling with your fingertips) while the participant opens and closes their jaw. To facilitate the offline identification in the 3D-scan, you can mark the locations of the LPA and RPA on your participant by pasting a small piece of tape in front of the ear and marking the LPA and RPA with a felt-tip marker. After the 3D scan, you can pull the piece of tape off again before proceeding with the EEG recording.
 
@@ -152,7 +152,7 @@ To keep track of which electrode (and which name) goes with which position, it h
 
 If you did not specify the electrode labels as `cfg.channel` in the previous step, you still will have to assign the labels to all electrodes.
 
-In the specific case here, we used an electrode cap from [Easycap](https://www.easycap.de) that has the electrodes in the [M10](http://www.easycap.de/e/electrodes/13_M10.htm) arrangement. The call to **[ft_electrodeplacement](/reference/ft_electrodeplacement)** by default returns default electrode labels as '1','2',... and so on, which also would have been correct for the first 60 electrodes.
+In the specific case here, we used an electrode cap from [Easycap](https://www.easycap.de) that has the electrodes in the [M10](http://www.easycap.de/e/electrodes/13_M10.htm) arrangement. The call to **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** by default returns default electrode labels as '1','2',... and so on, which also would have been correct for the first 60 electrodes.
 
 To assign the correct electrode labels to the last 5 positions that we clicked for the reference, the ground and the anatomical landmarks (NAS, LPA and RPA), we use the following piece of MATLAB code:
 

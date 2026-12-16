@@ -369,7 +369,7 @@ With some modifications to the code above, we can visualize the data stream that
 
 An important difference between filtering data in real-time versus reading continuous data in memory and then filtering it, is that real-time data arrives in small blocks. First of al, we cannot use a two-pass filter. Furthermore, we don't want filter edge artifacts and hence have to maintain the filter state between the blocks.
 
-In MATLAB this can be achieved with the low-level **[ft_preproc_online_filter_init](/reference/preproc/ft_preproc_online_filter_init)** and the **[ft_preproc_online_filter_apply](/reference/preproc/ft_preproc_online_filter_apply)** functions from the FieldTrip [preproc module](/development/module/preproc) (see also this [architecture](/development/architecture/#modular-organization) diagram).
+In MATLAB this can be achieved with the low-level **[ft_preproc_online_filter_init](https://github.com/fieldtrip/fieldtrip/blob/master/preproc/ft_preproc_online_filter_init.m)** and the **[ft_preproc_online_filter_apply](https://github.com/fieldtrip/fieldtrip/blob/master/preproc/ft_preproc_online_filter_apply.m)** functions from the FieldTrip [preproc module](/development/module/preproc) (see also this [architecture](/development/architecture/#modular-organization) diagram).
 
 In Python you should be able to use functions from the low-level [SciPy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.sosfilt.html) package or from [MNE-Python](https://mne.tools/stable/index.html).
 

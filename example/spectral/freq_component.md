@@ -8,9 +8,9 @@ When using a magnetic dipole or equivalent current dipole phantom with MEG, it i
 
 Auditory steady-state response (ASSR) and steady-state visual evoked potential (SSVEP) are also rhythmic brain responses to repeated sensory stimulation at a steady frequency. When using a fast computer screen or projector like a ProPix, the SSVEP is also known as rapid invisible frequency tagging (RIFT). Whereas with ASSR and SSVEP experimental designs we usually have a single frequency, RIFT is often used with multiple elements of the screen flickering at different frequencies.
 
-Using **[ft_freqanalysis](/reference/ft_freqanalysis)** we can compute the power at the frequency or frequencies of interest, but the signal power is alsways positive and does not relect the phase (or the plus-minus sign) of the signal. The topographic distribution of power is therefore not used for source reconstruction or other spatial analyses, like signal-space projection.
+Using **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** we can compute the power at the frequency or frequencies of interest, but the signal power is alsways positive and does not relect the phase (or the plus-minus sign) of the signal. The topographic distribution of power is therefore not used for source reconstruction or other spatial analyses, like signal-space projection.
 
-There are two strategies that can be used to estimate the spatial topography of spectral components that do retain the sign in the topography; we can use a band-pass filter and a PCA, or a spectral Fourier estimation with a PCA. The resulting topographies can be subjected to source reconstruction, for example with **[ft_dipolefitting](/reference/ft_dipolefitting)** or with distributed sources in **[ft_sourceanalysis](/reference/ft_sourceanalysis)**.
+There are two strategies that can be used to estimate the spatial topography of spectral components that do retain the sign in the topography; we can use a band-pass filter and a PCA, or a spectral Fourier estimation with a PCA. The resulting topographies can be subjected to source reconstruction, for example with **[ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)** or with distributed sources in **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)**.
 
 The following example is for MEG data with a signal at distinct frequencies due to three HPI coils. The procedure would be the same when using sensory stimulation paradigmns like RIFT, ASSR and SSVEP, with either one or multiple frequencies.
 
@@ -42,7 +42,7 @@ A potential problem with this approach can occur if the coil frequencies are ver
         pca{i} = ft_componentanalysis(cfg, data_filt{i});
     end
 
-Following the estimation of the largest PCA component of each coil, it is possible to reorganize this into a single structure as it would have been returned from a single call to **[ft_componentanalysis](/reference/ft_componentanalysis)**.
+Following the estimation of the largest PCA component of each coil, it is possible to reorganize this into a single structure as it would have been returned from a single call to **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**.
 
     comp = [];
     comp.topolabel = pca{1}.topolabel;
@@ -56,7 +56,7 @@ Following the estimation of the largest PCA component of each coil, it is possib
         end % trials
     end % coils
 
-Subsequently you can use **[ft_databrowser](/reference/ft_databrowser)** with `cfg.viewmode='component'` or **[ft_topoplotIC](/reference/ft_topoplotIC)** or **[ft_icabrowser](/reference/contrib/misc/ft_icabrowser)**.
+Subsequently you can use **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** with `cfg.viewmode='component'` or **[ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)** or **[ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)**.
 
 ## Fourier analysis and PCA
 
@@ -104,7 +104,7 @@ We estimate the complex valued Fourier coefficients, where the real and imaginar
         pca{i}.fourierspctrm = fr + fi*sqrt(-1);
     end
 
-It is again possible to reorganize this into a single structure as it would have been returned from a single call to **[ft_componentanalysis](/reference/ft_componentanalysis)**, which allows this to be plotted using **[ft_topoplotIC](/reference/ft_topoplotIC)** .
+It is again possible to reorganize this into a single structure as it would have been returned from a single call to **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**, which allows this to be plotted using **[ft_topoplotIC](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotIC.m)** .
 
     comp = [];
     comp.topolabel = pca{1}.topolabel;

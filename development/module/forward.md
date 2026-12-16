@@ -17,7 +17,7 @@ The objective of supplying these low-level functions as a separate module/toolbo
 
 The low-level functions for source estimation/reconstruction are contained in the [forward](/development/module/forward) and [inverse](/development/module/inverse) toolboxes, which are released together with FieldTrip. If you are interested in using them separately from the FieldTrip main functions, you can also download them separately [here](https://download.fieldtriptoolbox.org/modules). For reference: in the past the forward and inverse modules were combined in a single "forwinv" toolbox.
 
-Please note that if you are an end-user interested in analyzing experimental EEG/MEG data, you will probably want to use the high-level FieldTrip functions. The functions such as **[ft_preprocessing](/reference/ft_preprocessing)**, **[ft_timelockanalysis](/reference/ft_timelockanalysis)** and **[ft_sourceanalysis](/reference/ft_sourceanalysis)** provide a user-friendly interface that take care of all relevant analysis steps and the data bookkeeping.
+Please note that if you are an end-user interested in analyzing experimental EEG/MEG data, you will probably want to use the high-level FieldTrip functions. The functions such as **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)** and **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)** provide a user-friendly interface that take care of all relevant analysis steps and the data bookkeeping.
 
 ## Module layout
 
@@ -52,18 +52,18 @@ Normally, end-users of the FieldTrip toolbox would use the functions in the main
 
 Some high-level functions FieldTrip functions that are of relevance for forward modeling are
 
-- **[ft_read_mri](/reference/fileio/ft_read_mri)** and **[ft_read_sens](/reference/fileio/ft_read_sens)**
-- **[ft_volumerealign](/reference/ft_volumerealign)**, **[ft_volumereslice](/reference/ft_volumereslice)**, and **[ft_volumesegment](/reference/ft_volumesegment)**
-- **[ft_electroderealign](/reference/ft_electroderealign)**
-- **[ft_prepare_mesh](/reference/ft_prepare_mesh)**
-- **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)**, this calls ft_headmodel_xxx (see below)
-- **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)**, this calls ft_prepare_vol_sens and ft_compute_leadfield (see below)
+- **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)** and **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_sens.m)**
+- **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)**, **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)**, and **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)**
+- **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)**
+- **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)**
+- **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**, this calls ft_headmodel_xxx (see below)
+- **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)**, this calls ft_prepare_vol_sens and ft_compute_leadfield (see below)
 
 In addition, there are some utility functions (residing in fieldtrip/utilities) that may be relevant, but which are not part of the module
 
-- **[ft_determine_coordsys](/reference/utilities/ft_determine_coordsys)** 
-- **[ft_convert_coordsys](/reference/utilities/ft_convert_coordsys)**
-- **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)**
+- **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)** 
+- **[ft_convert_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_convert_coordsys.m)**
+- **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)**
 
 These are explained in more detail in the appropriate [tutorials](/tutorial).
 
@@ -71,7 +71,7 @@ These are explained in more detail in the appropriate [tutorials](/tutorial).
 
 Volume conduction models of the head are represented as a MATLAB structure, which content depends on the model details. In the subsequent documentation the volume conduction model structure is referred to as **headmodel**. The electrodes in case of EEG, or magnetometers or gradiometers in case of MEG, are described as a MATLAB structure. In the subsequent documentation this is referred to as `elec` for electrodes, `grad` for magnetometers and/or gradiometers, or `sens` to represent either electrodes or gradiometers.
 
-Using the FieldTrip [fileio](/development/module/fileio) module one can read in volume conduction models and the definition of the sensor array (electrodes or gradiometers) from file by using the **[ft_read_headmodel](/reference/fileio/ft_read_headmodel)** and/or **[ft_read_sens](/reference/fileio/ft_read_sens)** functions.
+Using the FieldTrip [fileio](/development/module/fileio) module one can read in volume conduction models and the definition of the sensor array (electrodes or gradiometers) from file by using the **[ft_read_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headmodel.m)** and/or **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_sens.m)** functions.
 
     [headmodel] = ft_read_headmodel(filename)
     [sens]      = ft_read_sens(filename)
@@ -99,32 +99,32 @@ Most of these functions take a geometrical description of the head, skull and/or
 
 Detailed information for each of the functions that creates a head model can be found in the respective reference documentation:
 
-- **[ft_headmodel_asa](/reference/forward/ft_headmodel_asa)**
-- **[ft_headmodel_bemcp](/reference/forward/ft_headmodel_bemcp)**
-- **[ft_headmodel_concentricspheres](/reference/forward/ft_headmodel_concentricspheres)**
-- **[ft_headmodel_dipoli](/reference/forward/ft_headmodel_dipoli)**
-- **[ft_headmodel_duneuro](/reference/forward/ft_headmodel_duneuro)**
-- **[ft_headmodel_halfspace](/reference/forward/ft_headmodel_halfspace)**
-- **[ft_headmodel_hbf](/reference/forward/ft_headmodel_hbf)**
-- **[ft_headmodel_infinite](/reference/forward/ft_headmodel_infinite)**
-- **[ft_headmodel_interpolate](/reference/forward/ft_headmodel_interpolate)**
-- **[ft_headmodel_localspheres](/reference/forward/ft_headmodel_localspheres)**
-- **[ft_headmodel_openmeeg](/reference/forward/ft_headmodel_openmeeg)**
-- **[ft_headmodel_simbio](/reference/forward/ft_headmodel_simbio)**
-- **[ft_headmodel_singleshell](/reference/forward/ft_headmodel_singleshell)**
-- **[ft_headmodel_singlesphere](/reference/forward/ft_headmodel_singlesphere)**
+- **[ft_headmodel_asa](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_asa.m)**
+- **[ft_headmodel_bemcp](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_bemcp.m)**
+- **[ft_headmodel_concentricspheres](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_concentricspheres.m)**
+- **[ft_headmodel_dipoli](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_dipoli.m)**
+- **[ft_headmodel_duneuro](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_duneuro.m)**
+- **[ft_headmodel_halfspace](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_halfspace.m)**
+- **[ft_headmodel_hbf](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_hbf.m)**
+- **[ft_headmodel_infinite](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_infinite.m)**
+- **[ft_headmodel_interpolate](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_interpolate.m)**
+- **[ft_headmodel_localspheres](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_localspheres.m)**
+- **[ft_headmodel_openmeeg](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_openmeeg.m)**
+- **[ft_headmodel_simbio](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_simbio.m)**
+- **[ft_headmodel_singleshell](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_singleshell.m)**
+- **[ft_headmodel_singlesphere](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_singlesphere.m)**
 
-An important prerequisite for correct forward computations, is that the geometrical information in the relevant data objects is comparable, i.e. that they are coregistered with respect to one another, and that the metric units, and the coordinate systems in which the spatial coordinates are expressed are the same. If needed, the units and coordinate system of data objects containing geometrical information can be explored using **[ft_determine_units](/reference/forward/ft_determine_units)** and **[ft_determine_coordsys](/reference/forward/ft_determine_coordsys)**. These functions require visualization functions from the [plotting](/development/module/plotting) module. If desired, the spatial coordinates of the geometries in the data objects can be manipulated with **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)**, **[ft_convert_units](/reference/forward/ft_convert_units)** and **[ft_convert_coordsys](/reference/utilities/ft_convert_coordsys)**
+An important prerequisite for correct forward computations, is that the geometrical information in the relevant data objects is comparable, i.e. that they are coregistered with respect to one another, and that the metric units, and the coordinate systems in which the spatial coordinates are expressed are the same. If needed, the units and coordinate system of data objects containing geometrical information can be explored using **[ft_determine_units](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_determine_units.m)** and **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_determine_coordsys.m)**. These functions require visualization functions from the [plotting](/development/module/plotting) module. If desired, the spatial coordinates of the geometries in the data objects can be manipulated with **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)**, **[ft_convert_units](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_convert_units.m)** and **[ft_convert_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_convert_coordsys.m)**
 
 Up to here the head model only depends on the geometrical description of the volume conductor and is independent of the data, with exception of the MEG localspheres model. The consequence is that the head model can be used for multiple experimental sessions, multiple electrode or gradiometer placements, or different selections of channels for a single session. The head model, i.e. the `headmodel` structure, can be saved to disk and re-used in an analysis on the next day.
 
-Following the initial set-up of the head model, but prior to the actual forward computations, the **[ft_prepare_vol_sens](/reference/forward/ft_prepare_vol_sens)** function should be called to link the head model and the sensors and make a data dependent forward model (consisting of the `headmodel` and `sens`).
+Following the initial set-up of the head model, but prior to the actual forward computations, the **[ft_prepare_vol_sens](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_prepare_vol_sens.m)** function should be called to link the head model and the sensors and make a data dependent forward model (consisting of the `headmodel` and `sens`).
 
     [headmodel, sens] = ft_prepare_vol_sens(headmodel, sens, ...)
 
-The **[ft_prepare_vol_sens](/reference/forward/ft_prepare_vol_sens)** function does a variety of things, depending on the peculiarities of the sensors and head model. It can be used for channel selection, which sometimes involves both the sensors and volume conduction model (e.g., in case of a localspheres MEG model). It will ensure that the positions of the EEG electrodes (which are described as a Nx3 set of points) are projected onto the scalp surface. It may provide a transfer matrix that specifies a linear mapping of the electric potential from boundary surface (BEM) or volumetric (FEM) elements onto the electrodes. In general the **[ft_prepare_vol_sens](/reference/forward/ft_prepare_vol_sens)** function tries to carry out as many preparations as possible, so that subsequently the leadfields can be computed as efficiently as possible. The computations performed by **[ft_prepare_vol_sens](/reference/forward/ft_prepare_vol_sens)** can take a long time (up to 10 hours) depending on the type and the spatial detail of the volume conduction model.
+The **[ft_prepare_vol_sens](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_prepare_vol_sens.m)** function does a variety of things, depending on the peculiarities of the sensors and head model. It can be used for channel selection, which sometimes involves both the sensors and volume conduction model (e.g., in case of a localspheres MEG model). It will ensure that the positions of the EEG electrodes (which are described as a Nx3 set of points) are projected onto the scalp surface. It may provide a transfer matrix that specifies a linear mapping of the electric potential from boundary surface (BEM) or volumetric (FEM) elements onto the electrodes. In general the **[ft_prepare_vol_sens](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_prepare_vol_sens.m)** function tries to carry out as many preparations as possible, so that subsequently the leadfields can be computed as efficiently as possible. The computations performed by **[ft_prepare_vol_sens](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_prepare_vol_sens.m)** can take a long time (up to 10 hours) depending on the type and the spatial detail of the volume conduction model.
 
-Finally the subsequent computation of the EEG potential or MEG field distribution is done with the **[ft_compute_leadfield](/reference/forward/ft_compute_leadfield)** function, which returns a nchan\*3 matrix or a nchan\*(3*ndipoles) matrix if you specify more than one dipole position.
+Finally the subsequent computation of the EEG potential or MEG field distribution is done with the **[ft_compute_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_compute_leadfield.m)** function, which returns a nchan\*3 matrix or a nchan\*(3*ndipoles) matrix if you specify more than one dipole position.
 
     [lf] = ft_compute_leadfield(pos, sens, headmodel, ...)
 

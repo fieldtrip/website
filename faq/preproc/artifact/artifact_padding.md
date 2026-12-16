@@ -11,10 +11,10 @@ Padding is an operation that extends a predetermined segment of data (usually re
 
 Besides the difference between data and zero padding, there are also differences how it is specified. Sometimes padding is specified as the desired total length of the segment: this is referred to as **padding to** the desired length. This is used in preprocessing and spectral analysis:
 
-- **[ft_preprocessing](/reference/ft_preprocessing)** uses data padding **to** a certain length, see the cfg.padding option.
-- **[ft_freqanalysis](/reference/ft_freqanalysis)** uses zero padding **to** a certain length, see the cfg.pad option.
+- **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** uses data padding **to** a certain length, see the cfg.padding option.
+- **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** uses zero padding **to** a certain length, see the cfg.pad option.
 
-The other approach specifies the padding as the amount of additional data with which the initial segment is extended, this is referred to as **padding with** a certain amount. This is used in the automatic artifacts detection functions, such as **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)**.
+The other approach specifies the padding as the amount of additional data with which the initial segment is extended, this is referred to as **padding with** a certain amount. This is used in the automatic artifacts detection functions, such as **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)**.
 
 There are different purposes for padding in the artifact detection functions:
 

@@ -32,7 +32,7 @@ You can find the template 3-D electrode sets included in FieldTrip [here](https:
 
 The following template electrode sets describe the 10-20 EEG electrodes and were constructed by Robert Oostenveld and described in [The five percent electrode system for high-resolution EEG and ERP measurements](https://doi.org/10.1016/s1388-2457(00)00527-7). More details on the electrode positioning and the different naming schemes can be found in the five percent paper and on Robert's [personal blog](http://robertoostenveld.nl/?p=5).
 
-The electrodes are stored in an ASA `.elc` file which can be read with **[ft_read_sens](/reference/fileio/ft_read_sens)**. The electrode positions are represented in mm in the MNI coordinate system and correspond to the template BEM volume conduction model detailed in [this publication](http://www.ncbi.nlm.nih.gov/pubmed/12842715) and that is available in the `fieldtrip/template/headmodel` directory as `standard_bem.mat`. See also [this page](/template/headmodel/#standard_bemmat).
+The electrodes are stored in an ASA `.elc` file which can be read with **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_sens.m)**. The electrode positions are represented in mm in the MNI coordinate system and correspond to the template BEM volume conduction model detailed in [this publication](http://www.ncbi.nlm.nih.gov/pubmed/12842715) and that is available in the `fieldtrip/template/headmodel` directory as `standard_bem.mat`. See also [this page](/template/headmodel/#standard_bemmat).
 
 - standard_1005.elc
 - standard_1020.elc

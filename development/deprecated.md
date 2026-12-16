@@ -49,7 +49,7 @@ September 2011: the following function should really not be used any more. Since
 
 - **ft_artifact_manual**
 
-October 2010: the following functions will be substituted by a single implementation of **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)**, which accomplishes the same results of the deprecated function with different cfg settings ([see HERE](/tutorial/preproc/artifacts)).
+October 2010: the following functions will be substituted by a single implementation of **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)**, which accomplishes the same results of the deprecated function with different cfg settings ([see HERE](/tutorial/preproc/artifacts)).
 
 - **ft_artifact_eog**
 - **ft_artifact_jump**

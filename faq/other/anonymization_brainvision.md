@@ -58,6 +58,6 @@ Alternatively, you can use the following code to anonymize the BrainVision recor
 
     ft_write_data(inputfile, dat, 'dataformat', 'brainvision_eeg', 'header', hdr, 'event', event)
 
-This reads and writes the data. The original header information in `hdr.orig` contains the full ASCII description and therefore is potentially identifying. Hence we remove it prior to  passing it on to **[ft_write_data](/reference/fileio/ft_write_data)**.
+This reads and writes the data. The original header information in `hdr.orig` contains the full ASCII description and therefore is potentially identifying. Hence we remove it prior to  passing it on to **[ft_write_data](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_write_data.m)**.
 
 A disadvantage of this approach is that there can be additional information such as filter settings, electrode positions, and impedance measurements in the `.vhdr` file that are not read or represented in the `hdr` structure, and hence also not written. Also comments in the `.vhdr` file (starting with a semicolon) will be removed by this as well.

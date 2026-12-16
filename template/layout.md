@@ -289,7 +289,7 @@ The following template layouts are for a sensor array of the Yokogawa MEG system
 
 Intracranial electrodes are in general placed according to a patient-specific implantation scheme, hence we don't have general template layouts. The layout tutorial contains a specific section that shows various ways to make a layout for various [sEEG and ECoG](/tutorial/layout/#making-a-layout-for-ieeg-electrodes) arrangements.
 
-Furthermore, this section from the **[ft_prepare_layout](/reference/ft_prepare_layout)** help is of relevance.
+Furthermore, this section from the **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** help is of relevance.
 
     % Alternatively you can specify the following options for systematic layouts which
     % will be generated for all channels present in the data. Note that these layouts are
@@ -318,7 +318,7 @@ Furthermore, this section from the **[ft_prepare_layout](/reference/ft_prepare_l
 
 ## NIRS layouts
 
-Since NIRS caps are in general custom-made with the transmitter and receiver optodes over specific ROIs, we don't have template NIRS layouts. The option `cfg.layout = 'ordered'` that is explained in the **[ft_prepare_layout](/reference/ft_prepare_layout)** help can be useful for a quick visualisation of all channels. The [layout tutorial](/tutorial/plotting/layout) explains in general how to create your own channel layout for plotting, and we have a [layout example](/example/plotting/nirs_layout) specific to NIRS.
+Since NIRS caps are in general custom-made with the transmitter and receiver optodes over specific ROIs, we don't have template NIRS layouts. The option `cfg.layout = 'ordered'` that is explained in the **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** help can be useful for a quick visualisation of all channels. The [layout tutorial](/tutorial/plotting/layout) explains in general how to create your own channel layout for plotting, and we have a [layout example](/example/plotting/nirs_layout) specific to NIRS.
 
 ## Plotting all layouts
 
@@ -355,6 +355,6 @@ for file in *.png ; do convert $file -trim $file ; done
 You can find all template 2-D layouts for plotting [here on GitHub](https://github.com/fieldtrip/fieldtrip/tree/master/template/layout/).
 {% include markup/end %}
 
-These layouts are meant for plotting on a 2D screen or on paper using **[ft_topoplotER](/reference/ft_topoplotER)**, **[ft_topoplotTFR](/reference/ft_topoplotTFR)**, or any of the other high-level plotting functions explained in [this tutorial](/tutorial/plotting). Furthermore, you can use them with the low-level **[ft_plot_topo](/reference/plotting/ft_plot_topo)** function.
+These layouts are meant for plotting on a 2D screen or on paper using **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**, **[ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)**, or any of the other high-level plotting functions explained in [this tutorial](/tutorial/plotting). Furthermore, you can use them with the low-level **[ft_plot_topo](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_topo.m)** function.
 
-If you are looking for 3D positions of the EEG electrodes or MEG sensors to be used for forward modeling and inverse source reconstruction, or for more fancy 3D visualisation of the measured EEG potential over the scalp or MEG field distribution around the head using **[ft_plot_topo3d](/reference/plotting/ft_plot_topo3d)**, you should look in the [electrode template](/template/electrode) and [gradiometer template](/template/gradiometer) documentation.
+If you are looking for 3D positions of the EEG electrodes or MEG sensors to be used for forward modeling and inverse source reconstruction, or for more fancy 3D visualisation of the measured EEG potential over the scalp or MEG field distribution around the head using **[ft_plot_topo3d](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_topo3d.m)**, you should look in the [electrode template](/template/electrode) and [gradiometer template](/template/gradiometer) documentation.

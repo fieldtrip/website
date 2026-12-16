@@ -7,7 +7,7 @@ redirect_from:
     - /tutorial/automatic_artifact_rejection/
 ---
 
-Automatic artifact rejection in FieldTrip is a sophisticated and complicated approach, that without full understanding of _all_ steps involved will unavoidably lead to more harm than good. Only when you fully understand your data and the artifacts you will be dealing with, will you be able to set appropriate parameters for automatic artifact rejection. We therefore advise to first [deal with artifacts visually or manually](/tutorial/preproc/visual_artifact_rejection), using either **[ft_databrowser](/reference/ft_databrowser)** or **[ft_rejectvisual](/reference/ft_rejectvisual)**. If what follows below is unclear at any point, ask your colleagues or post a question on the mailing list.
+Automatic artifact rejection in FieldTrip is a sophisticated and complicated approach, that without full understanding of _all_ steps involved will unavoidably lead to more harm than good. Only when you fully understand your data and the artifacts you will be dealing with, will you be able to set appropriate parameters for automatic artifact rejection. We therefore advise to first [deal with artifacts visually or manually](/tutorial/preproc/visual_artifact_rejection), using either **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** or **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**. If what follows below is unclear at any point, ask your colleagues or post a question on the mailing list.
 
 ## Introduction
 
@@ -22,13 +22,13 @@ Of course it is best to try to avoid those artifacts in the first place. For ins
 ## Procedure
 
 {% include markup/skyblue %}
-The functions **[ft_artifact_eog](/reference/ft_artifact_eog)**, **[ft_artifact_muscle](/reference/ft_artifact_muscle)** and **[ft_artifact_jump](/reference/ft_artifact_jump)** are just wrappers around the **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)** function with some default parameters set. Please look at that function if you want to know in detail how it works.
+The functions **[ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)**, **[ft_artifact_muscle](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_muscle.m)** and **[ft_artifact_jump](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_jump.m)** are just wrappers around the **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)** function with some default parameters set. Please look at that function if you want to know in detail how it works.
 {% include markup/end %}
 
 The following steps are used to detect artifacts in FieldTrip's automatic artifact rejection (see figure below
 
-1.  Defining segments of interest using **[ft_definetrial](/reference/ft_definetrial)**
-2.  Detecting artifacts using **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)**, which consists of
+1.  Defining segments of interest using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**
+2.  Detecting artifacts using **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)**, which consists of
     -   Reading the data (with padding) from disk
     -   Filtering the data
     -   Z-transforming the filtered data and averaging it over channels
@@ -36,7 +36,7 @@ The following steps are used to detect artifacts in FieldTrip's automatic artifa
 
 For memory efficiency reasons, during this process we do not read the whole data in memory. An alternative approach is to first read the continuous data in memory, then do artifact rejection, and subsequently segment the remaining data into the trials of interest.
 
-These steps result in an "artifact definition", a two column array with the onset and offset sample number of every detected artifact. This compares to the trial definition `trl`, which has an additional column for the offset.  The  "artifact definition" (the `.artfctdef` sub-structure) can then, in a separate step, be used to reject (parts of) trials in your trialdefinition (so before reading the data in using **[ft_preprocessing](/reference/ft_preprocessing)** for your subsequent analysis), or rejecting (parts of) data already in memory. Both methods use **[ft_rejectartifact](/reference/ft_rejectartifact)**. All the steps that the automatic artifact rejection routine takes will now be explained in detail.
+These steps result in an "artifact definition", a two column array with the onset and offset sample number of every detected artifact. This compares to the trial definition `trl`, which has an additional column for the offset.  The  "artifact definition" (the `.artfctdef` sub-structure) can then, in a separate step, be used to reject (parts of) trials in your trialdefinition (so before reading the data in using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** for your subsequent analysis), or rejecting (parts of) data already in memory. Both methods use **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)**. All the steps that the automatic artifact rejection routine takes will now be explained in detail.
 
 {% include image src="/assets/img/tutorial/automatic_artifact_rejection/figure1.png" width="600" %}
 
@@ -154,9 +154,9 @@ To remove the detected artifacts from the trial definition (trl) you can add you
     cfg.artfctdef.muscle.artifact = artifact_muscle;
     data_no_artifacts = ft_rejectartifact(cfg,data);
 
-The output of **[ft_rejectartifact](/reference/ft_rejectartifact)** will contain the cfg.trl, which is the cleaned trial definition, and cfg.trlold which corresponds to the original trials from **[ft_definetrial](/reference/ft_definetrial)**).
+The output of **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)** will contain the cfg.trl, which is the cleaned trial definition, and cfg.trlold which corresponds to the original trials from **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**).
 
-If you call ft_artifact_zvalue like this `cfg = ft_artifact_zvalue(cfg)`, you can directly feed that output into **[ft_rejectartifact](/reference/ft_rejectartifact)**. Examples of this will be given below.
+If you call ft_artifact_zvalue like this `cfg = ft_artifact_zvalue(cfg)`, you can directly feed that output into **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)**. Examples of this will be given below.
 
 ## Examples for getting started
 
@@ -217,12 +217,12 @@ _A typical SQUID jump can be observed on channel MLT42, trial 18._
 In this example you can easily increase the threshold for the artifact
 detection to a value of 150. If you subsequently hit the 'stop' button
 you will return to the MATLAB command-line, and the output variable of
-**[ft_artifact_zvalue](/reference/ft_artifact_zvalue)** contains the
+**[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)** contains the
 definition of the artifacts in cfg.artfctdef.zvalue.artifact.
 
 ### Detection of muscle artifacts
 
-The same way as **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)** is used to detect jump artifacts, it can be used to detect muscle artifacts.
+The same way as **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)** is used to detect jump artifacts, it can be used to detect muscle artifacts.
 
     % muscle
     cfg            = [];
@@ -256,7 +256,7 @@ _A typical muscle artifact can be observed on channel MRT12, trial 32._
 
 ### Detection of EOG artifacts
 
-The same way as **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)** is used to detect jump artifacts,it can be used to detect eye blinks artifacts (EOG).
+The same way as **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)** is used to detect jump artifacts,it can be used to detect eye blinks artifacts (EOG).
 Note that only the EOG is scanned in the eye artifacts case, which will take less time than scanning all MEG channels, which was needed for jump and muscle artifacts.
 
      % EOG

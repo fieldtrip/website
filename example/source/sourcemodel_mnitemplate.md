@@ -20,7 +20,7 @@ resolution, and only with dipoles in gray matter.
 {% include markup/yellow %}
 Note that "gray" is the American English spelling, while "grey" is the British English spelling.
 Both are correct but when the computer is comparing strings, the difference matters. With
-FieldTrip**[ft_volumesegment](/reference/ft_volumesegment)** we try to stick to the American
+FieldTrip**[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)** we try to stick to the American
 spelling, whereas SPM uses the British spelling.
 {% include markup/end %}
 

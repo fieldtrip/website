@@ -59,9 +59,9 @@ We recommend placing at least 5 OPM sensors evenly spaced around the head to kee
 
 ## Graphical selection of sensor slots
 
-As demonstrated in the [OPM helmet design](/tutorial/sensor/opm_helmet_design) tutorial, the **[ft_sensorplacement](/reference/ft_sensorplacement)** function can distribute sensors on a 3D-printed helmet design. In addition, it returns a 3D model of all sensor positions. This allows us to visualize the sensors with their full spatial extent, and using **[ft_electrodeselection](/reference/ft_electrodeselection)** we can subsequently make a selection.
+As demonstrated in the [OPM helmet design](/tutorial/sensor/opm_helmet_design) tutorial, the **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** function can distribute sensors on a 3D-printed helmet design. In addition, it returns a 3D model of all sensor positions. This allows us to visualize the sensors with their full spatial extent, and using **[ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m)** we can subsequently make a selection.
 
-We trick **[ft_sensorplacement](/reference/ft_sensorplacement)** into using our predefined OPM sensor locations from the template helmet as electrode positions. On each electrode position, it will place an OPM sensor (and the 3D model).
+We trick **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** into using our predefined OPM sensor locations from the template helmet as electrode positions. On each electrode position, it will place an OPM sensor (and the 3D model).
 
     % Construct an electrode-like structure from the OPM gradiometer definition
     elec = keepfields(grad, {'unit', 'coordsys'});
@@ -91,7 +91,7 @@ With these inputs, we can now generate a 3D geometrical description of all senso
     ft_plot_sens(grad, 'fiducial', false)
     ft_plot_mesh(sensor)
 
-Now that we have the 3D model of the 144 sensors, we can plot them in **[ft_electrodeselection](/reference/ft_electrodeselection)**. If the `cfg.mesh` argument to this function is a struct array with as many elements as the number of sensors in the `elec` or `grad` structure, it will plot the 3D models alongside the schematic depiction of the sensors. You can use the MATLAB rotate button to look at the helmet from different angles, and when 3D rotation is off, you can click on an electrode (at the base of each OPM sensor) to enable or disable each sensor.
+Now that we have the 3D model of the 144 sensors, we can plot them in **[ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m)**. If the `cfg.mesh` argument to this function is a struct array with as many elements as the number of sensors in the `elec` or `grad` structure, it will plot the 3D models alongside the schematic depiction of the sensors. You can use the MATLAB rotate button to look at the helmet from different angles, and when 3D rotation is off, you can click on an electrode (at the base of each OPM sensor) to enable or disable each sensor.
 
     cfg = [];
     cfg.headshape = elec.elecpos;

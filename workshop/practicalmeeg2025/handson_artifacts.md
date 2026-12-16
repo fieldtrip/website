@@ -23,9 +23,9 @@ In the remaining tutorials on this dataset for the [PracticalMEEG workshop](/wor
 
 However, if we had planned other types of analysis, such as connectivity, then dealing with EOG and especially ECG artifacts would have been more important. Furthermore, to increase the sensitivity of finding the effects of interest, a cleanup of the data would have been good. However, for didactical reasons, and since we don't have the time for a complete and thorough analysis of all 16 subjects, we will not deal with artifacts outside of this tutorial. This tutorial demonstrates on the basis of subject 15 how we can detect and deal with artifacts; following this tutorial you may want to go back to [computing ERPs/ERFs](/workshop/practicalmeeg2025/handson_raw2erp) and look how the cleaning affects the results.
 
-Since the data is very large, with more than 400 channels at 1100Hz for a total recording duration of 50 minutes, the strategy that we follow is to first define the segments with **[ft_definetrial](/reference/ft_definetrial)** and then only reading the segments of interest with **[ft_preprocessing](/reference/ft_preprocessing)**.
+Since the data is very large, with more than 400 channels at 1100Hz for a total recording duration of 50 minutes, the strategy that we follow is to first define the segments with **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and then only reading the segments of interest with **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**.
 
-An alternative strategy that often is preferred for smaller datasets that completely fit in memory of your computer is to read in the continuous data using **[ft_preprocessing](/reference/ft_preprocessing)** and only later to cut out the segments of interest using **[ft_definetrial](/reference/ft_definetrial)** and **[ft_redefinetrial](/reference/ft_redefinetrial)**. That approach is explained in a [separate tutorial](/tutorial/preproc/continuous).
+An alternative strategy that often is preferred for smaller datasets that completely fit in memory of your computer is to read in the continuous data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** and only later to cut out the segments of interest using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)**. That approach is explained in a [separate tutorial](/tutorial/preproc/continuous).
 
 There are some differences between first segmenting and then detecting artifacts, or detecting the artifacts in the continuous representation of the data. An important difference is that when you only look at segments of interest (aka trials), you won't see artifacts that happen in between the trials. It might be that you instructed your participant to blink whenever there is no fixation cross on the screen, or that you allowed your participant some time to relax (and possibly some movement) in between blocks in your experiment. When only looking at the segments of interest, you won't see (and probably won't care) the corresponding artifacts.
 
@@ -77,7 +77,7 @@ The subject was performing a visual task, had to maintain fixation, and was (pro
 
 ### Visual identification of eye artifacts
 
-Since the data includes EOG channels, we can use those to identify the blinks and saccades. The **[ft_rejectvisual](/reference/ft_rejectvisual)** function has three methods: **summary**, **trial** and **channel**. When we use the method channel, we can visualize all trials for one channel:
+Since the data includes EOG channels, we can use those to identify the blinks and saccades. The **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** function has three methods: **summary**, **trial** and **channel**. When we use the method channel, we can visualize all trials for one channel:
 
     cfg = [];
     cfg.method = 'channel';
@@ -123,7 +123,7 @@ We might want to decide that we want to exclude trials with blinks from further 
             208081      208590
             ...
 
-This `artifact` matrix is very comparable to the `trl` matrix that **[ft_definetrial](/reference/ft_definetrial)** returns. In this case it contains the begin and endsample of each artifact that was detected using the "channel" method in **[ft_rejectvisual](/reference/ft_rejectvisual)**.
+This `artifact` matrix is very comparable to the `trl` matrix that **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** returns. In this case it contains the begin and endsample of each artifact that was detected using the "channel" method in **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**.
 
 {% include markup/skyblue %}
 Had the data structure contained the `sampleinfo` field with a specification how each trial maps onto the continuous recording on disk, then the artifacts would have been expressed relative to the recording on disk. This allows for the same visual/manual identification of artifacts to be used repeatedly, even if you do the preprocessing again and for example extend the pre- or post-stimulus time a bit.
@@ -176,7 +176,7 @@ Again the output data excludes those trials that were rejected, however we don't
 
 ### Automatic identification of eye artifacts
 
-FieldTrip also includes functions for the automatic identification of certain artifact types. The **[ft_artifact_eog](/reference/ft_artifact_eog)** function can be used to detect eye blinks and movements.
+FieldTrip also includes functions for the automatic identification of certain artifact types. The **[ft_artifact_eog](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_eog.m)** function can be used to detect eye blinks and movements.
 
     cfg = [];
     cfg.artfctdef.eog.channel = 'EOG';
@@ -210,7 +210,7 @@ You can see that without changing the threshold it identified around 90 blinks. 
     cfg.artfctdef.reject = 'complete';
     data_clean = ft_rejectartifact(cfg, data);
 
-The EOG detection above makes use of **[ft_artifact_zvalue](/reference/ft_artifact_zvalue)**, which filters, transforms and combines channels. This is especially useful in cases the artifacts are visible on many channels. We can also use it on the EEG channels, or on the frontal MEG channels. The procedure is explained in more detail [here](/tutorial/automatic_artifact_rejection/#iii-z-transforming-the-filtered-data-and-averaging-it-over-channels)
+The EOG detection above makes use of **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)**, which filters, transforms and combines channels. This is especially useful in cases the artifacts are visible on many channels. We can also use it on the EEG channels, or on the frontal MEG channels. The procedure is explained in more detail [here](/tutorial/automatic_artifact_rejection/#iii-z-transforming-the-filtered-data-and-averaging-it-over-channels)
 
 #### Exercise 1
 
@@ -228,7 +228,7 @@ The artifact score is computed by preprocessing each channel, z-transforming it,
 
 ### Simple thresholding to identify artifacts
 
-Since we have the two EOG channels, we don't need a fancy combination of z-values, but we can also simply threshold the EOG channels using **[ft_artifact_threshold](/reference/ft_artifact_threshold)**.
+Since we have the two EOG channels, we don't need a fancy combination of z-values, but we can also simply threshold the EOG channels using **[ft_artifact_threshold](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_threshold.m)**.
 
     cfg = [];
     cfg.artfctdef.threshold.channel = 'EOG';
@@ -260,7 +260,7 @@ The way that the output represents the segments that were marked is the same as 
 
 ### Inspect and update the marked artifacts
 
-We can use the **[ft_databrowser](/reference/ft_databrowser)** function to inspect the data. It can also be used to mark visually identified artifacts.
+We can use the **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** function to inspect the data. It can also be used to mark visually identified artifacts.
 
     cfg = [];
     cfg.channel = 'EOG';
@@ -273,7 +273,7 @@ You should reduce the vertical scale, and go to trial 40. If you click with your
 
 _Figure; ft_databrowser shows an artifact in the EOG channels_
 
-The output `cfg` structure again contains the segments that you marked as artifacts, and using **[ft_rejectartifact](/reference/ft_rejectartifact)** you could remove those segments from the data.
+The output `cfg` structure again contains the segments that you marked as artifacts, and using **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)** you could remove those segments from the data.
 
 Since there are many trials (about 800 in total), going through all of them can be rather time consuming. We can also pretend that the data is continuous and show more data at the time.
 
@@ -299,7 +299,7 @@ Since there are many trials (about 800 in total), going through all of them can 
 
 Along the horizontal axes you now see 30 seconds of data. Note that the data is in reality not continuous and that you might see some small jumps at the boundaries between trials. You can now horizontally zoom in or out to a convenient time scale. If you zoom out, you will notice that the jumps are so short that it becomes difficult to see them on a low-resolution screen. Again, marking all of those blinks would be a lot of work.
 
-We can also use the automatically identified artifact segments and visualize them in **[ft_databrowser](/reference/ft_databrowser)**.
+We can also use the automatically identified artifact segments and visualize them in **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**.
 
     cfg = [];
     cfg.channel = 'EOG';
@@ -321,7 +321,7 @@ After we are done with adding, removing and/or updating the marked artifacts, we
 
 ### Using the summary mode to remove artifacts
 
-The **[ft_rejectvisual](/reference/ft_rejectvisual)** function that we used before with the **channel** mode also has the **trial** and the **summary** mode. The summary mode can be very efficient in quickly processing large amounts of data. It computes a summary metric (for example the variance) for every channel and every trial and displays that. Furthermore, it displays the maximum variance over all channels, and the maxium variance over all trials. That allows you to quickly identify trials or channels with large variance, which is indicative of there being an artifact. The function is explained in more detail [here](/tutorial/visual_artifact_rejection/#manual-artifact-rejection---display-a-summary).
+The **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** function that we used before with the **channel** mode also has the **trial** and the **summary** mode. The summary mode can be very efficient in quickly processing large amounts of data. It computes a summary metric (for example the variance) for every channel and every trial and displays that. Furthermore, it displays the maximum variance over all channels, and the maxium variance over all trials. That allows you to quickly identify trials or channels with large variance, which is indicative of there being an artifact. The function is explained in more detail [here](/tutorial/visual_artifact_rejection/#manual-artifact-rejection---display-a-summary).
 
 In this case we have very different channel types with very different units (V, T, T/m), which makes the variance not comparable over the channels. We could use the `cfg.eegscale`, `cfg.gradscale` and `cfg.magscale` options to make the channels more numerically comparable, however here we will just look at the different channel types sequentially.
 
@@ -473,9 +473,9 @@ _Figure; Increasing occurence of artifacts over time in the experiment_
 
 It would be possible to cut this smoothed vector of artifact occurence up into trials and to add it to the data structure. That would allow statistically testing later on in the analysis whether the difference in experimental conditions is reflected in a difference in the number of artifacts, a strong indicator of the artifacts causing a confounding effect.
 
-A similar strategy can be used to detect the heartbeats and to determine the heartrate. The **[ft_heartrate](/reference/ft_heartrate)** function can be used for this, by preference on the continuous representation of the ECG channel. The extracted heart rate (which is represented as a continuous channel) can be segmented using **[ft_redefinetrial](/reference/ft_redefinetrial)** and combined with the EEG and MEG using **[ft_appenddata](/reference/ft_appenddata)**. This allows the same type of statistical analysis to be performed on the heartrate and to determine whether an increase in heartrate might be responsible for a spurrious increase in connectivity that would be estimated between brain regions.
+A similar strategy can be used to detect the heartbeats and to determine the heartrate. The **[ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m)** function can be used for this, by preference on the continuous representation of the ECG channel. The extracted heart rate (which is represented as a continuous channel) can be segmented using **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)** and combined with the EEG and MEG using **[ft_appenddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appenddata.m)**. This allows the same type of statistical analysis to be performed on the heartrate and to determine whether an increase in heartrate might be responsible for a spurrious increase in connectivity that would be estimated between brain regions.
 
-Besides **[ft_heartrate](/reference/ft_heartrate)**, you may want to look at **[ft_headmovement](/reference/ft_headmovement)** and **[ft_regressconfound](/reference/ft_regressconfound)** and [this example script](/example/sensor/headmovement_meg). For the purpose of the hands-on during the workshop it is fine to skip this for now.
+Besides **[ft_heartrate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_heartrate.m)**, you may want to look at **[ft_headmovement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_headmovement.m)** and **[ft_regressconfound](https://github.com/fieldtrip/fieldtrip/blob/master/ft_regressconfound.m)** and [this example script](/example/sensor/headmovement_meg). For the purpose of the hands-on during the workshop it is fine to skip this for now.
 
 ### Where are the artifacts relative to the stimulus?
 
@@ -512,14 +512,14 @@ It is clear that most blinks happened towards the end of the trial. Looking at t
 
 Rather than rejecting trials and thereby excluding the data segments affected by artifacts from further analysis, we can also subtract the contribution of the artifacts from the data. This is in principle the same as what we do when we apply a band-stop filter to remove the line noise.
 
-The strategy for this is to use **[ft_componentanalysis](/reference/ft_componentanalysis)** to make an ICA composition. By inspecting the component topographies and time courses we can identify which components reflect the artifacts. Using **[ft_rejectcomponent](/reference/ft_rejectcomponent)** we can back-project the components back to the channels, minus those components that capture the artifactual signal contributions.
+The strategy for this is to use **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)** to make an ICA composition. By inspecting the component topographies and time courses we can identify which components reflect the artifacts. Using **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)** we can back-project the components back to the channels, minus those components that capture the artifactual signal contributions.
 
 Note that ICA assumes a stationary mixing of all the (brain and artifact) sources to the channels. If the subject moves their head it will not affect the EEG, as the electrodes are attached to the scalp, but may affect the MEG topographies. The spatial sensitivity of the EEG, and the planar and gradiometer MEG channels will also be different. Nevertheless, we do expect all three channel types to pick up some signatures of the EOG and ECG artifacts.
 
 #### Exercise 4
 
 {% include markup/skyblue %}
-Use **[ft_componentanalysis](/reference/ft_componentanalysis)**  and **[ft_rejectcomponent](/reference/ft_rejectcomponent)** to remove the eye- and heart-related artifacts from the EEG and the MEG data.
+Use **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**  and **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)** to remove the eye- and heart-related artifacts from the EEG and the MEG data.
 
 You can follow the tutorial on [cleaning artifacts in MEG data using ICA](/tutorial/preproc/ica_artifact_cleaning).
 {% include markup/end %}

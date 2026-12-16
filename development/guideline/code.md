@@ -19,7 +19,7 @@ The function should always start with a help section, that explains the purpose 
 
 ### The best-practice example function
 
-The easiest way to get started with writing a new high-level FieldTrip function is to take a close look at [ft_examplefunction](/reference/ft_examplefunction), which is located in FT's core (root) directory. (Note: this is true as of Feb 11, 2011.) It shows the best practices that one should adhere to concerning input and output structure and data handling. Also, it demonstrates how one should document the function according to FT standard guidelines.
+The easiest way to get started with writing a new high-level FieldTrip function is to take a close look at [ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m), which is located in FT's core (root) directory. (Note: this is true as of Feb 11, 2011.) It shows the best practices that one should adhere to concerning input and output structure and data handling. Also, it demonstrates how one should document the function according to FT standard guidelines.
 
 ## Provide reference documentation in the function help
 
@@ -32,7 +32,7 @@ To explain what the input and output data structures of the function are, please
     [output] = ft_xxxxxx(cfg, input)
     [output] = ft_xxxxxx(cfg, input1, input2)
 
-where output and input, input1, input2 are the standard names of data types, such as raw, timelock, freq, source, volume, spike. Pleae look in **[ft_datatype](/reference/utilities/ft_datatype)** for a complete list and pointers to the detailed documentation on the standard datatypes.
+where output and input, input1, input2 are the standard names of data types, such as raw, timelock, freq, source, volume, spike. Pleae look in **[ft_datatype](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_datatype.m)** for a complete list and pointers to the detailed documentation on the standard datatypes.
 
 ## Provide the appropriate level of feedback to the user
 

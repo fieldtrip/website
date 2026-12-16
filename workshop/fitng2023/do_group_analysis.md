@@ -131,7 +131,7 @@ We can plot the ERPs of a single subject like this:
     cfg.showlabels           = 'yes';
     ft_multiplotER(cfg, standard_all{1}, oddball_all{1});
 
-We can also compute the difference wave using **[ft_math](/reference/ft_math)** and plot those:
+We can also compute the difference wave using **[ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)** and plot those:
 
     cfg = [];
     cfg.parameter = 'avg';
@@ -164,7 +164,7 @@ This is something you could do with a for-loop over all participants.
     % save(fullfile(output_dir, 'grandaverage_oddball.mat'), 'grandavg_oddball');
     % savefig(gcf, fullfile(output_dir, 'topoplot_grandaverage_standard_oddball'));
 
-Again we compute the difference wave using **[ft_math](/reference/ft_math)** and plot those:
+Again we compute the difference wave using **[ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)** and plot those:
 
     cfg = [];
     cfg.parameter = 'avg';
@@ -209,7 +209,7 @@ You can compare the design matrix to that of an GLM analysis of fMRI data, excep
     figure
     imagesc(cfg.design)
 
-Rather than `cfg.method='montecarlo'`, we could also have used another method, such as `'analytic'`. With the analytic computation of p-values, we cannot use `cfg.correctm='cluster'`, but we still could do a correction for multiple comparisons, such as `bonferroni` or `fdr`. See **[ft_statistics_analytic](/reference/ft_statistics_analytic)** and perhaps you want to give it a try later on.
+Rather than `cfg.method='montecarlo'`, we could also have used another method, such as `'analytic'`. With the analytic computation of p-values, we cannot use `cfg.correctm='cluster'`, but we still could do a correction for multiple comparisons, such as `bonferroni` or `fdr`. See **[ft_statistics_analytic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_statistics_analytic.m)** and perhaps you want to give it a try later on.
 
 ### 3.3.2 Plot the results of the cluster-based permutation test
 

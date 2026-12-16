@@ -37,14 +37,14 @@ Here, we will work towards a boundary element method (BEM) volume conduction mod
 
 The anatomical MRI of the [tutorial data set](/tutorial/meg_language) is available [here](https://download.fieldtriptoolbox.org/tutorial/Subject01.zip). Although we did not record EEG in this study, we will nevertheless use it as example MRI to make an BEM volume conduction model for EEG.
 
--   we read the anatomical data with **[ft_read_mri](/reference/fileio/ft_read_mri)**
--   if needed, we use **[ft_volumerealign](/reference/ft_volumerealign)** to align the MRI with the desired coordinate system
--   if needed, we use **[ft_volumereslice](/reference/ft_volumereslice)** to ensure that the voxels are isotropic
--   we segment the anatomical information into different tissue types with **[ft_volumesegment](/reference/ft_volumesegment)**
--   we triangulate the boundaries between the tissues with **[ft_prepare_mesh](/reference/ft_prepare_mesh)**
--   we create the headmodel with **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)**
+-   we read the anatomical data with **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)**
+-   if needed, we use **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** to align the MRI with the desired coordinate system
+-   if needed, we use **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)** to ensure that the voxels are isotropic
+-   we segment the anatomical information into different tissue types with **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)**
+-   we triangulate the boundaries between the tissues with **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)**
+-   we create the headmodel with **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**
 
-Throughout the process we use **[ft_sourceplot](/reference/ft_sourceplot)**, **[ft_plot_mesh](/reference/plotting/ft_plot_mesh)** and **[ft_plot_headmodel](/reference/plotting/ft_plot_headmodel)** to check that each of the steps was executed correctly.
+Throughout the process we use **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**, **[ft_plot_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_mesh.m)** and **[ft_plot_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_headmodel.m)** to check that each of the steps was executed correctly.
 
 {% include image src="/assets/img/tutorial/headmodel_eeg_bem/figure1.png" width="400" %}
 
@@ -60,7 +60,7 @@ Check that the homogenous transformation matrix in `mri_realigned` is the same a
 
 ### Reslicing
 
-The segmentation of the anatomical MRI into brain, skull and scalp works best if the voxels are isotropic, i.e., if the size of the voxel is identical in each direction. If you do not have isotropic voxels, or you are not sure, you can use the **[ft_volumereslice](/reference/ft_volumereslice)** function to interpolate the anatomical MRI onto isotropic voxels. You can read more about reslicing in this [frequently asked question](/faq/source/anat_reslice).
+The segmentation of the anatomical MRI into brain, skull and scalp works best if the voxels are isotropic, i.e., if the size of the voxel is identical in each direction. If you do not have isotropic voxels, or you are not sure, you can use the **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)** function to interpolate the anatomical MRI onto isotropic voxels. You can read more about reslicing in this [frequently asked question](/faq/source/anat_reslice).
 
 An advantage of reslicing is that it also aligns the voxels with the axes of the coordinate system, thereby avoiding it being plotted [upside down](/faq/source/anat_upsidedown) later in the pipeline.
 
@@ -82,7 +82,7 @@ _Figure; The MRI after assigning the desired coordinate system and reslicing_
 
 ### Segmentation
 
-In this step, the voxels of the anatomical MRI are segmented or classified using **[ft_volumesegment](/reference/ft_volumesegment)** into the three different tissue types: scalp, skull and brain. You can read more about how the tissue-types are represented in the output of this function in this [FAQ](/faq/source/datatype_segmentation).
+In this step, the voxels of the anatomical MRI are segmented or classified using **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)** into the three different tissue types: scalp, skull and brain. You can read more about how the tissue-types are represented in the output of this function in this [FAQ](/faq/source/datatype_segmentation).
 
 {% include markup/skyblue %}
 The segmentation is quite time consuming (~15 minutes). For the purpose of this tutorial you can skip this and load the result and move on to the next step. You can download the result from our [download server](https://download.fieldtriptoolbox.org/tutorial/headmodel_eeg_bem/).
@@ -113,7 +113,7 @@ The `segmentedmri` data structure is similar to the `mri` data structure, but co
 The segmentation does not change the coordinate system, nor the size of the voxels or volume. You can see this in the first three fields (`dim`, `transform` and `coordsys`) which are the same as the corresponding fields in the MRI. The field `transform` aligns the 3D array in `brain`, `skull` and `scalp` to the coordinate system defined in the `coordsys` field, just like it did for the `anatomy` field in the anatomical MRI. It is good practice to check at this point in a figure, whether the segmented compartments look as expected.
 
 {% include markup/yellow %}
-Occasionally, the quality of the anatomical image is not sufficient to provide a good segmentation out-of-the-box. This for example happens if there are large spatial inhomogeneities in the MRI that are caused by the anatomical MRI being acquired while the subject was wearing an EEG cap. The **[ft_volumebiascorrect](/reference/ft_volumebiascorrect)** function allows correcting for these inhomogeneities. The **[ft_defacevolume](/reference/ft_defacevolume)** function can be used to erase parts of the MRI where there should be no signal, for example artifacts outside the head.
+Occasionally, the quality of the anatomical image is not sufficient to provide a good segmentation out-of-the-box. This for example happens if there are large spatial inhomogeneities in the MRI that are caused by the anatomical MRI being acquired while the subject was wearing an EEG cap. The **[ft_volumebiascorrect](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumebiascorrect.m)** function allows correcting for these inhomogeneities. The **[ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)** function can be used to erase parts of the MRI where there should be no signal, for example artifacts outside the head.
 
 For more information, you can consult this [frequently asked question](/faq/source/headmodel_meshingproblem).
 {% include markup/end %}
@@ -171,7 +171,7 @@ When visualizing the volume, we should check that the skull and scalp compartmen
 
 ### Construct meshes for the boundaries
 
-In this step, triangulated surface meshes are created at the borders between the different tissue types using **[ft_prepare_mesh](/reference/ft_prepare_mesh)**. The output consists of surfaces represented by points or vertices that are connected in triangles. The tissues from which the surfaces are created have to be specified and also the number of vertices for each tissue. Since the potential changes the most rapidly on the outside of the brain (or inside of the skull), we want that surface to be the most detailed. The potential does not change rapidly over the scalp, so that can remain relatively coarse. It is common to use the ratio 3/2/1 for the scalp/skull/brain.
+In this step, triangulated surface meshes are created at the borders between the different tissue types using **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)**. The output consists of surfaces represented by points or vertices that are connected in triangles. The tissues from which the surfaces are created have to be specified and also the number of vertices for each tissue. Since the potential changes the most rapidly on the outside of the brain (or inside of the skull), we want that surface to be the most detailed. The potential does not change rapidly over the scalp, so that can remain relatively coarse. It is common to use the ratio 3/2/1 for the scalp/skull/brain.
 
     cfg = [];
     cfg.tissue      = {'brain', 'skull', 'scalp'};
@@ -190,7 +190,7 @@ The mesh structure is an array with three surfaces. Each surface contains the (x
 
 ### Visualization
 
-The meshes can be plotted individually using **[ft_plot_mesh](/reference/plotting/ft_plot_mesh)**.
+The meshes can be plotted individually using **[ft_plot_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_mesh.m)**.
 
     figure
     ft_plot_mesh(mesh(1), 'facecolor', 'none'); % brain
@@ -247,7 +247,7 @@ _Figure; The geometry of the BEM surface meshes: all surfaces plotted together_
 
 ### Head model
 
-Now that the scalp, skull and brain have been segmented and surface descriptions have been constructed for each, we will use **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)** to create the actual volume conduction model.
+Now that the scalp, skull and brain have been segmented and surface descriptions have been constructed for each, we will use **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)** to create the actual volume conduction model.
 
 Here we will specify the 'dipoli' method, but there are [other methods](/faq/source/datatype_headmodel) to build a BEM model. Some of these methods are not supported on all platforms (Windows/macOS/Linux), some of them are more accurate, and some of them do not come pre-packaged and are more of a hassle to install. If 'dipoli' does not work for you, you can try 'openmeeg' or 'bemcp'. To skip this step and continue with the tutorial, you can also download the result from our [download server](https://download.fieldtriptoolbox.org/tutorial/headmodel_eeg_bem/).
 
@@ -277,7 +277,7 @@ The headmodel data structure contains the following fields:
 The `bnd` field is the same as the mesh that we created in the previous step. The head model also contains a conductivity value for each compartment and a matrix used for the volume conduction model. Note that, as the unit of measurement for the head model is 'mm' and the coordsys is 'ctf', the EEG sensors should be also defined in 'mm' and the CTF coordinate system.
 
 {% include markup/red %}
-The order in which the different boundaries and tissue types are represented in the output of **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)** may depend on the BEM method you are using.
+The order in which the different boundaries and tissue types are represented in the output of **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)** may depend on the BEM method you are using.
 {% include markup/end %}
 
 ### Align the electrodes to the head model
@@ -351,7 +351,7 @@ _Figure; Template electrodes are not yet aligned with the scalp surface._
 
 It is quite clear that the electrodes are not aligned with the scalp surface, they are rotated by 90 degrees, shifted (aka translated), and also appear to have the incorrect overall scale.
 
-We can use **[ft_electroderealign](/reference/ft_electroderealign)** for interactive alignment
+We can use **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)** for interactive alignment
 
     cfg            = [];
     cfg.method     = 'interactive';
@@ -386,11 +386,11 @@ _Figure; Use the GUI to align the electrodes_
 
 _Figure; Realigned electrodes plotted together with the scalp surface_
 
-This electrode structure can be used later when the leadfield is computed with **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)** and **[ft_sourceanalysis](/reference/ft_sourceanalysis)**, or with **[ft_dipolefitting](/reference/ft_dipolefitting)**. During the computation of the leadfield, the electrodes will be projected exactly onto the scalp surface, so don't worry if the fit is not yet 100% perfect.
+This electrode structure can be used later when the leadfield is computed with **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)** and **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)**, or with **[ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)**. During the computation of the leadfield, the electrodes will be projected exactly onto the scalp surface, so don't worry if the fit is not yet 100% perfect.
 
 #### Automatic placement based on the anatomical landmarks
 
-When working with EEG recorded from electrodes placed according to the 10-20 system, we can also use **[ft_electrodeplacement](/reference/ft_electrodeplacement)** to determine the electrodes. For that we first need to determine the anatomical landmarks, which are sometimes - incorrectly - referred to as fiducials.
+When working with EEG recorded from electrodes placed according to the 10-20 system, we can also use **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** to determine the electrodes. For that we first need to determine the anatomical landmarks, which are sometimes - incorrectly - referred to as fiducials.
 
 We can use either the scalp surface to click on them:
 
@@ -461,11 +461,11 @@ _Figure; Comparing the aligned template positions (red) and the automatically pl
 {% include markup/skyblue %}
 Create a head model with method 'concentricspheres' that you fit on scalp, skull and brain surfaces, i.e. using the already made mesh.
 
-Plot the head model using **[ft_plot_headmodel](/reference/plotting/ft_plot_headmodel)**. You can use `facealpha` for the transparency, this helps to see the spheres together.
+Plot the head model using **[ft_plot_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_headmodel.m)**. You can use `facealpha` for the transparency, this helps to see the spheres together.
 
 What is the difference between the spherical and the BEM model?
 
-Note that the scalp is unrealistically thick compared to the skull; this is because we fitted it to the whole head surface, all the way up to the neck. The lower part of the head - as well as the lower part of the brain and skull - are not very spherical. Therefore it is recommended to remove them from the meshes prior to fitting the spheres. You can use **[ft_defacemesh](/reference/ft_defacemesh)** to remove part of the meshes, usually the face, but here you would use it to remove the bottom half of the scalp, skull and brain surfaces.
+Note that the scalp is unrealistically thick compared to the skull; this is because we fitted it to the whole head surface, all the way up to the neck. The lower part of the head - as well as the lower part of the brain and skull - are not very spherical. Therefore it is recommended to remove them from the meshes prior to fitting the spheres. You can use **[ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m)** to remove part of the meshes, usually the face, but here you would use it to remove the bottom half of the scalp, skull and brain surfaces.
 
 {% include markup/end %}
 

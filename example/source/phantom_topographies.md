@@ -8,7 +8,7 @@ redirect_from:
 
 In this example we compute the spatial topographies of a variety of MEG phantoms: first for three magnetic dipole coils that are placed as head position indicators (HPIs) on the location of the nasion and left and right preauricular points (LPA and RPA). Subsequently, we compute and plot the topographies for different types of MEG phantoms.
 
-All computations below are done for 144 radial OPM channels placed in a FieldLine beta 2 helmet, but they could equally well be done for any other arrangement of the MEG sensors, either for SQUID or for OPM sensors. You can also provide your own sensor definition, see this [FAQ](/faq/source/sensors_definition/#the-definition-of-meg-sensors) and the documentation in the **[ft_datatype_sens](/reference/ft_datatype_sens)** function.
+All computations below are done for 144 radial OPM channels placed in a FieldLine beta 2 helmet, but they could equally well be done for any other arrangement of the MEG sensors, either for SQUID or for OPM sensors. You can also provide your own sensor definition, see this [FAQ](/faq/source/sensors_definition/#the-definition-of-meg-sensors) and the documentation in the **[ft_datatype_sens](https://github.com/fieldtrip/fieldtrip/blob/master/ft_datatype_sens.m)** function.
 
 When changing the MEG sensor array to another template or to your own, please consider that the sensor arrays can be expressed relative to different [head coordinate systems](/faq/source/coordsys). The FieldLine beta 2 helmet used below follows the Neuromag convention and has the x-axis towards the right, the y-axis to the front, and the z-axis in the superior direction.
 
@@ -36,11 +36,11 @@ Since all phantoms that we will consider here for now are coils that emulate a m
 ## Construct the phantom coils
 
 {% include markup/green %}
-The snippets of code for the different HPI or phantom coil arrangements below are all handled in the same way. We first construct a `phantom` structure with the positions and orientations of the phantom coils. Those are formatted similar to the FieldTrip `grad` structure, so that we can use the **[ft_plot_sens](/reference/plotting/ft_plot_sens)** function for visualization.
+The snippets of code for the different HPI or phantom coil arrangements below are all handled in the same way. We first construct a `phantom` structure with the positions and orientations of the phantom coils. Those are formatted similar to the FieldTrip `grad` structure, so that we can use the **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_sens.m)** function for visualization.
 
 After constructing one of the `phantom` structures, we plot the phantom coils together with the OPM helmet and then we compute and visualise the spatial topographies of all the phantom coils.
 
-To move or rotate either the OPM helmet or the phantom coil array, you can use **[ft_transform_geometry](/reference/ft_transform_geometry)** or other functions for realignment.
+To move or rotate either the OPM helmet or the phantom coil array, you can use **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/ft_transform_geometry.m)** or other functions for realignment.
 {% include markup/end %}
 
 ### HPI coils on the anatomical landmarks
@@ -225,11 +225,11 @@ Adachi and colleagues describe a spherical phantom in their 2023 paper ["A Spher
         ];
     phantom.label = { '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16'}';
 
-Each of the 16 coils has a diameter of 120 mm. To plot these correctly with **[ft_plot_sens](/reference/plotting/ft_plot_sens)**, you have to specify a a coilsize of 120 mm.
+Each of the 16 coils has a diameter of 120 mm. To plot these correctly with **[ft_plot_sens](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_sens.m)**, you have to specify a a coilsize of 120 mm.
 
 {% include image src="/assets/img/example/phantom_topographies/adachi.png" width=400 %}
 
-All other phantoms considered here have very small HPI-like coils that we model as a magnetic dipole. For most EEG and MEG volume conduction models the **[ft_compute_leadfield](/reference/forward/ft_compute_leadfield)** will assume that the source is an equivalent current dipole (ECD). When we specify the volume conductor type as as "infinite" and pass a MEG sensor array rather than an EEG electrode array, it will compute the leadfield for a magnetic dipole.
+All other phantoms considered here have very small HPI-like coils that we model as a magnetic dipole. For most EEG and MEG volume conduction models the **[ft_compute_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_compute_leadfield.m)** will assume that the source is an equivalent current dipole (ECD). When we specify the volume conductor type as as "infinite" and pass a MEG sensor array rather than an EEG electrode array, it will compute the leadfield for a magnetic dipole.
 
 To compute the leadfield matrix (i.e. the topography for a coil in the x, y, and z-direction) for a coil of a specific size, we have to specify the size in the headmodel. So to compute the topography for coils wrapped around the 120 mm diameter sphere, you have to specify the following headmodel:
 

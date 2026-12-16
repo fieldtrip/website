@@ -23,7 +23,7 @@ If you have not yet done so, [install FieldTrip](/getting_started/installation) 
     ft_defaults
 
 {% include markup/red %}
-The code below uses the **[ft_version](/reference/utilities/ft_version)** function to determine where you installed fieldtrip, so that it works regardless of whether you installed it either in the directory `fieldtrip`, or in `fieldtrip-xxxxxxxx` (where `xxxxxxxx` is the year, month and day) or in `fieldtrip-20260812` or so.
+The code below uses the **[ft_version](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_version.m)** function to determine where you installed fieldtrip, so that it works regardless of whether you installed it either in the directory `fieldtrip`, or in `fieldtrip-xxxxxxxx` (where `xxxxxxxx` is the year, month and day) or in `fieldtrip-20260812` or so.
 {% include markup/end %}
 
 ### The dataset used in this tutorial
@@ -38,12 +38,12 @@ The anatomical MRI and cortical sheet are included in the `fieldtrip/template` d
 
 The hands-on session covers the following steps
 
-- reading and visualizing an anatomical MRI with **[ft_read_mri](/reference/fileio/ft_read_mri)** and **[ft_sourceplot](/reference/ft_sourceplot)**
-- segmenting the anatomical MRI with **[ft_volumesegment](/reference/ft_volumesegment)**
-- making a mesh of the head surface with **[ft_prepare_mesh](/reference/ft_prepare_mesh)**
-- visualize the head surface mesh together with the cortical sheet and anatomical labeling, using **[ft_read_headshape](/reference/fileio/ft_read_headshape)** and **[ft_read_atlas](/reference/fileio/ft_read_atlas)**
-- making an individual OPM helmet and placing OPM sensors according to the 10-20 system with **[ft_electrodeplacement](/reference/ft_electrodeplacement)** and **[ft_sensorplacement](/reference/ft_sensorplacement)**
-- selecting a subset of OPM sensors with **[ft_electrodeselection](/reference/ft_electrodeselection)** and compute sensitivity maps with **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)**
+- reading and visualizing an anatomical MRI with **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)** and **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**
+- segmenting the anatomical MRI with **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)**
+- making a mesh of the head surface with **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)**
+- visualize the head surface mesh together with the cortical sheet and anatomical labeling, using **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)** and **[ft_read_atlas](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_atlas.m)**
+- making an individual OPM helmet and placing OPM sensors according to the 10-20 system with **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** and **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)**
+- selecting a subset of OPM sensors with **[ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m)** and compute sensitivity maps with **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)**
 
 ## Processing the anatomical MRI
 
@@ -55,9 +55,9 @@ We read the colin27 template MRI, which is a high-quality average MRI of a singl
     mri = ft_read_mri(fullfile(ftpath, 'template/anatomy/single_subj_T1_1mm.nii'));
     mri.coordsys = 'mni';
 
-The resulting `mri` structure contains the anatomical volume together with the geometrical transformation between voxel and head coordinates, and the specification of the coordinate system and the units. The coordinate system of this template is `spm`, which is equivalent to the MNI coordinate system, and the units are in mm. You can inspect the data with **[ft_determine_coordsys](/reference/utilities/ft_determine_coordsys)**.
+The resulting `mri` structure contains the anatomical volume together with the geometrical transformation between voxel and head coordinates, and the specification of the coordinate system and the units. The coordinate system of this template is `spm`, which is equivalent to the MNI coordinate system, and the units are in mm. You can inspect the data with **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)**.
 
-We can visualize the anatomy in the standard three orthogonal slices with **[ft_sourceplot](/reference/ft_sourceplot)**.
+We can visualize the anatomy in the standard three orthogonal slices with **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**.
 
     figure
     cfg = [];
@@ -68,7 +68,7 @@ We can visualize the anatomy in the standard three orthogonal slices with **[ft_
 
 ### Segmenting the anatomical MRI
 
-For the head surface we need to segment the anatomy, i.e. to determine for every voxel whether it belongs to the head or not. We use **[ft_volumesegment](/reference/ft_volumesegment)** and ask for the scalp (and all tissues underneath).
+For the head surface we need to segment the anatomy, i.e. to determine for every voxel whether it belongs to the head or not. We use **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)** and ask for the scalp (and all tissues underneath).
 
     cfg = [];
     cfg.output = 'scalp';
@@ -77,7 +77,7 @@ For the head surface we need to segment the anatomy, i.e. to determine for every
     % we can keep the original anatomy
     mri_segmented.anatomy = mri.anatomy;
 
-The result is a structure with a binary `scalp` field. We can visualize it with **[ft_sourceplot](/reference/ft_sourceplot)**, plotting the scalp segmentation as the "functional" parameter on top of the anatomy.
+The result is a structure with a binary `scalp` field. We can visualize it with **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**, plotting the scalp segmentation as the "functional" parameter on top of the anatomy.
 
     figure
     cfg = [];
@@ -107,7 +107,7 @@ The original colin27 template MRI has a sort of bar at the top of the head which
 
 ### Making a mesh of the head surface
 
-We now construct a surface mesh that describes the outer surface of the scalp. This mesh serves both as the head shape for the sensor placement and as the basis for the helmet. We use **[ft_prepare_mesh](/reference/ft_prepare_mesh)** with the `projectmesh` method, which gives a mesh with a specified number of vertices that is as smooth as possible.
+We now construct a surface mesh that describes the outer surface of the scalp. This mesh serves both as the head shape for the sensor placement and as the basis for the helmet. We use **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)** with the `projectmesh` method, which gives a mesh with a specified number of vertices that is as smooth as possible.
 
     cfg = [];
     cfg.method = 'projectmesh';
@@ -126,7 +126,7 @@ We plot the head surface mesh.
 
 ### Visualize the head with the cortex and atlas labels
 
-To relate the sensor positions to the underlying brain anatomy, we also need the cortical surface. For this we could use FreeSurfer, but as that takes a lot of time to run, here we continue with a decimated version of the cortical surface with 20484 vertices, which we read with **[ft_read_headshape](/reference/ft_read_headshape)**.
+To relate the sensor positions to the underlying brain anatomy, we also need the cortical surface. For this we could use FreeSurfer, but as that takes a lot of time to run, here we continue with a decimated version of the cortical surface with 20484 vertices, which we read with **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/ft_read_headshape.m)**.
 
     [ftver, ftpath] = ft_version;
     cortex = ft_read_headshape(fullfile(ftpath, 'template/sourcemodel/cortex_20484.surf.gii'));
@@ -212,7 +212,7 @@ The helmet mesh extends all the way to the nose and the bottom is closed. In the
 
 ### Anatomical landmarks
 
-To position the sensors at the locations of the extended 10-20 system, **[ft_electrodeplacement](/reference/ft_electrodeplacement)** needs the position of the anatomical landmarks. For the colin27 template the following approximate positions apply (in mm, MNI coordinates). For an individual MRI you would determine these interactively, e.g. by clicking on the MRI in **[ft_sourceplot](/reference/ft_sourceplot)**.
+To position the sensors at the locations of the extended 10-20 system, **[ft_electrodeplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeplacement.m)** needs the position of the anatomical landmarks. For the colin27 template the following approximate positions apply (in mm, MNI coordinates). For an individual MRI you would determine these interactively, e.g. by clicking on the MRI in **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**.
 
     headshape.coordsys = 'mni';
 
@@ -257,7 +257,7 @@ We plot the 19 electrode positions on the head surface.
 
 ### Placing the OPM sensors on the helmet
 
-We use **[ft_sensorplacement](/reference/ft_sensorplacement)** to rotate and translate the 3D model of the sensor to each of the 19 selected positions. The function shifts the object with `cfg.outwardshift` in the direction perpendicular to the surface, and subsequently translates it to the final position. The bottom of the sensor holder is placed halfway in the 5 mm thick helmet wall, which is 1 mm above the scalp, hence the `cfg.outwardshift` of `1 + 5/2` mm.
+We use **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)** to rotate and translate the 3D model of the sensor to each of the 19 selected positions. The function shifts the object with `cfg.outwardshift` in the direction perpendicular to the surface, and subsequently translates it to the final position. The bottom of the sensor holder is placed halfway in the 5 mm thick helmet wall, which is 1 mm above the scalp, hence the `cfg.outwardshift` of `1 + 5/2` mm.
 
     cfg = [];
     cfg.elec = elec;
@@ -310,7 +310,7 @@ For the analysis we need a `grad_xyz` structure that specifies for each channel 
     ];
     opm_single.tra = eye(3);
 
-We again use **[ft_sensorplacement](/reference/ft_sensorplacement)**, but now with this sensor template rather than with the STL model. The `cfg.outwardshift` needs to be `1 + 5/2 + 1 + 5` mm: the air gap is 1 mm, the bottom of the sensor holder is halfway in the 5 mm thick helmet wall, the bottom of the sensor is located 1 mm above the bottom of the holder, and the OPM sensor measures the field at a spot 5 mm from its bottom.
+We again use **[ft_sensorplacement](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sensorplacement.m)**, but now with this sensor template rather than with the STL model. The `cfg.outwardshift` needs to be `1 + 5/2 + 1 + 5` mm: the air gap is 1 mm, the bottom of the sensor holder is halfway in the 5 mm thick helmet wall, the bottom of the sensor is located 1 mm above the bottom of the holder, and the OPM sensor measures the field at a spot 5 mm from its bottom.
 
     cfg = [];
     cfg.elec = elec;
@@ -357,7 +357,7 @@ For the topographic maps and the sensitivity it is often easier to look at only 
 
 ## Selecting a subset of OPM sensors
 
-In this tutorial we are assuming that we have an OPM system with only a limited number of OPM sensors that we want to place optimally for a specific research question, for example over a specific brain region. The selection of channels is done with **[ft_electrodeselection](/reference/ft_electrodeselection)**, which works both on the channel labels and on the channel indices.
+In this tutorial we are assuming that we have an OPM system with only a limited number of OPM sensors that we want to place optimally for a specific research question, for example over a specific brain region. The selection of channels is done with **[ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m)**, which works both on the channel labels and on the channel indices.
 
 First we select the radially oriented channels. In the `grad_xyz` structure each OPM sensor contributes an `x`, a `y` and a `z` channel at the same position, and the channels that we will use for the sensitivity analysis are the radially oriented ones, i.e. those with the `_z` suffix.
 
@@ -385,7 +385,7 @@ If you have a FieldLine Beta2 smart helmet, the positions of all 144 slots in th
     cfg.channel = 1:4:144; % select every 4th slot, this gives 144/4=32 sensors 
     fieldlinebeta2_sel = ft_electrodeselection(cfg, fieldlinebeta2);
 
-For the interactive selection of sensor positions, e.g. by clicking on a 3D rendering of the helmet with all sensors, you can also use **[ft_electrodeselection](/reference/ft_electrodeselection)** with the 3D model of the sensors as input. See the example on [selecting a subset of OPM sensor positions](/example/other/opm_selection) for details.
+For the interactive selection of sensor positions, e.g. by clicking on a 3D rendering of the helmet with all sensors, you can also use **[ft_electrodeselection](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electrodeselection.m)** with the 3D model of the sensors as input. See the example on [selecting a subset of OPM sensor positions](/example/other/opm_selection) for details.
 
 ## Plotting the sensitivity map
 

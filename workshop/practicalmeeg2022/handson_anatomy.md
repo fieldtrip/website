@@ -31,7 +31,7 @@ The ingredients for a forward model (i.e. geometrical information about the sens
 
 In our experience, the realm of coordinate systems is a murky one. Typically, software packages try to hide as much as possible the murky details, often by adopting rigid conventions about the coordinate systems in which the data is to be represented. This usually results in relatively robust behavior, yet, when things go wrong, they typically go **very wrong**. FieldTrip aims at being lenient with respect to the exact specification of the coordinate system, and should work fine, as long as the objects are properly coregistered. This requires some basic understanding about coordinate systems and coordinate system transforms, in order to be able to diagnose any potential problems encountered.
 
-The coordinate system in which the MEG sensors are expressed is defined based on three anatomical landmarks that can be identified on a subject's head (i.e. the nasion, and the left and right preauricular points (lpa and rpa)). In FieldTrip, we typically coregister the anatomical image to the sensor array, which will be done with **[ft_volumerealign](/reference/ft_volumerealign)**. For the current dataset, the locations of the nasion, lpa and rpa (expressed in voxel coordinates of the corresponding MRI image) are already available, so the coregistration is straightforward. Alternatively, the researcher needs to interactively determine the location of the anatomical landmarks in the MRI image, which is possible using `cfg.method='interactive'`. Here, we will use the 'fiducial' method.
+The coordinate system in which the MEG sensors are expressed is defined based on three anatomical landmarks that can be identified on a subject's head (i.e. the nasion, and the left and right preauricular points (lpa and rpa)). In FieldTrip, we typically coregister the anatomical image to the sensor array, which will be done with **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)**. For the current dataset, the locations of the nasion, lpa and rpa (expressed in voxel coordinates of the corresponding MRI image) are already available, so the coregistration is straightforward. Alternatively, the researcher needs to interactively determine the location of the anatomical landmarks in the MRI image, which is possible using `cfg.method='interactive'`. Here, we will use the 'fiducial' method.
 
 First, we extract the positions of the landmarks from the subject's MRI metadata .json file and we read the anatomical MRI.
 
@@ -41,7 +41,7 @@ First, we extract the positions of the landmarks from the subject's MRI metadata
     mri_orig    = ft_read_mri(subj.mrifile);
 
 {% include markup/yellow %}
-On some Windows computers, the file cannot be read and you get an error when calling **[ft_read_mri](/reference/fileio/ft_read_mri)**. If this happens, you need to manually unzip the file and read the unzipped file:
+On some Windows computers, the file cannot be read and you get an error when calling **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)**. If this happens, you need to manually unzip the file and read the unzipped file:
 
     gunzip(subj.mrifile);
     mri_orig = ft_read_mri(subj.mrifile(1:end-3)); % assuming the filename of the unzipped file is the same as the original one, with the .gz extension removed
@@ -89,12 +89,12 @@ Inspect the location of the NAS, LPA and RPA of the coregistered MRI. Pay specia
 {% include markup/end %}
 
 {% include markup/skyblue %}
-Following the initial alignment of the MRI with the MEG coordinate system on the basis of the anatomical landmarks, we can further improve the coregistration by using an interactive-closest-points (ICP) procedure. In that procedure, we fit the scalp surface than can be obtained from the MRI to a detailed measurement of the scalp surface using a Polhemus electromagnetic tracker. The measured head surface points can be read with **[ft_read_headshape](/reference/fileio/ft_read_headshape)** and are available as `sub-01/ses-meg/meg/sub-01_ses-meg_headshape.pos` or can be read directly from the fif file.
+Following the initial alignment of the MRI with the MEG coordinate system on the basis of the anatomical landmarks, we can further improve the coregistration by using an interactive-closest-points (ICP) procedure. In that procedure, we fit the scalp surface than can be obtained from the MRI to a detailed measurement of the scalp surface using a Polhemus electromagnetic tracker. The measured head surface points can be read with **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)** and are available as `sub-01/ses-meg/meg/sub-01_ses-meg_headshape.pos` or can be read directly from the fif file.
 {% include markup/end %}
 
 ## Creation of the single shell head model
 
-Now, to create a single-shell model of the inner surface of the skull, we need a segmentation of the MRI, which can be achieved with the function **[ft_volumesegment](/reference/ft_volumesegment)**. This function uses SPM for segmentation, and by default returns a probabilistic [segmentation](/faq/source/datatype_segmentation) of the grey, white and csd compartments. Here, we only need a description of the surface of the brain, which is obtained by combining the grey/white/csf and thresholding the image.
+Now, to create a single-shell model of the inner surface of the skull, we need a segmentation of the MRI, which can be achieved with the function **[ft_volumesegment](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumesegment.m)**. This function uses SPM for segmentation, and by default returns a probabilistic [segmentation](/faq/source/datatype_segmentation) of the grey, white and csd compartments. Here, we only need a description of the surface of the brain, which is obtained by combining the grey/white/csf and thresholding the image.
 
     thr = 0.5;
 

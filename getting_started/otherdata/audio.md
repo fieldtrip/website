@@ -32,7 +32,7 @@ The following information will be printed on screen:
       sampleinfo: [1 211355]
              cfg: [1x1 struct]
 
-Also useful can be to use **[ft_databrowser](/reference/ft_databrowser)** to have a quick look at the time series.
+Also useful can be to use **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** to have a quick look at the time series.
 
     cfg = [];
     cfg.dataset = '4ch.wav';

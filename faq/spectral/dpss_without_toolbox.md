@@ -4,7 +4,7 @@ tags: [freq, matlab, octave]
 category: faq
 ---
 
-FieldTrip's multitaper spectral estimation (**[ft_freqanalysis](/reference/ft_freqanalysis)** with `cfg.method = 'mtmfft'` or `'mtmconvol'` and the default `cfg.taper = 'dpss'`) uses Slepian tapers computed by the [dpss](https://nl.mathworks.com/help/signal/ref/dpss.html) function from the MATLAB Signal Processing Toolbox. Without that toolbox, or under GNU Octave, the analysis stops with a message such as
+FieldTrip's multitaper spectral estimation (**[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** with `cfg.method = 'mtmfft'` or `'mtmconvol'` and the default `cfg.taper = 'dpss'`) uses Slepian tapers computed by the [dpss](https://nl.mathworks.com/help/signal/ref/dpss.html) function from the MATLAB Signal Processing Toolbox. Without that toolbox, or under GNU Octave, the analysis stops with a message such as
 
     Undefined function 'dpss' for input arguments of type 'double'.
 

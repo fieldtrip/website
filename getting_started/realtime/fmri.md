@@ -32,14 +32,14 @@ The input fields at the bottom of the dialog window are for setting up an extra 
 
 ## Pipeline for quality assurance and online head movement monitoring
 
-The directory "fieldtrip/realtime/online_mri" contains some functions that are useful for realtime processing of fMRI data. In the MRI lab of the FC Donders centre, we use the function **[ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)** to monitor head movement and signal quality. In order to start this, e.g., on the lab machine "lab-mri004" close to the Avanto scanner, simply click on the icon labeled "fMRI quality control". This will first fire up a FieldTrip buffer server on port 1972, and subsequently a MATLAB session that automatically runs **[ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)**. Once the buffer server has started (visible in a new terminal window), you can start the **gui_streamer** on the scanner host and connect to the address (in the Donders centre, a link in the start menu of the scanner host starts the tool with the right hostname:port combination).
+The directory "fieldtrip/realtime/online_mri" contains some functions that are useful for realtime processing of fMRI data. In the MRI lab of the FC Donders centre, we use the function **[ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)** to monitor head movement and signal quality. In order to start this, e.g., on the lab machine "lab-mri004" close to the Avanto scanner, simply click on the icon labeled "fMRI quality control". This will first fire up a FieldTrip buffer server on port 1972, and subsequently a MATLAB session that automatically runs **[ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)**. Once the buffer server has started (visible in a new terminal window), you can start the **gui_streamer** on the scanner host and connect to the address (in the Donders centre, a link in the start menu of the scanner host starts the tool with the right hostname:port combination).
 
-Everytime you start a new sequence on the scanner, the **[ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)** script will detect this, and will use the first scan of each sequence as the template for aligning all subsequent images to. You can choose to skip any number of ("dummy") samples at the beginning by running
+Everytime you start a new sequence on the scanner, the **[ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)** script will detect this, and will use the first scan of each sequence as the template for aligning all subsequent images to. You can choose to skip any number of ("dummy") samples at the beginning by running
 
     cfg.numDummy = 5;
     ft_omri_quality(cfg);
 
-Please see the documentation of **[ft_omri_quality](/reference/realtime/online_mri/ft_omri_quality)** for more options.
+Please see the documentation of **[ft_omri_quality](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_mri/ft_omri_quality.m)** for more options.
 
 ## Pipeline for realtime experiments
 
@@ -119,7 +119,7 @@ There are many more variables that the "PixelDataGrabber" will react to, but des
 
 "Siemensap", a plain C library in "fieldtrip/realtime/src/acquisition/siemens" provides some functions and datatypes to parse the ASCII format Siemens protocol data into a list or tree of key/value items. Currently supported value types are strings, long integers, and double precision numbers. Field types are determined automatically to a large extend (e.g., a dot in a number implies a double precision value), but some special rules are added. For example, a field name that starts with "d" will always be parsed as a double precision value, even if the value given in ASCII form looks like an integer. Please see `siemensap.h` for Doxygen-style documentation of the API.
 
-The same C library is also used within the **sap2matlab** MEX file for decoding the ASCII protocol into a MATLAB data structure. However, this gets automatically called in **[ft_read_header](/reference/fileio/ft_read_header)**, so users won't need to worry if they stick to the usual FieldTrip functions.
+The same C library is also used within the **sap2matlab** MEX file for decoding the ASCII protocol into a MATLAB data structure. However, this gets automatically called in **[ft_read_header](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_header.m)**, so users won't need to worry if they stick to the usual FieldTrip functions.
 
 ### Compilation
 
@@ -127,6 +127,6 @@ We provide a simple "Makefile" for the MinGW compiler on Windows or GCC on other
 
 ## Testing with pre-recorded fMRI data
 
-You can use the MATLAB function **[ft_realtime_fmriproxy](/reference/realtime/example/ft_realtime_fmriproxy)**, which emulates an fMRI acquisition system by writing volumes in a cycle of about 2 seconds. The data is simulated on the fly.
+You can use the MATLAB function **[ft_realtime_fmriproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_fmriproxy.m)**, which emulates an fMRI acquisition system by writing volumes in a cycle of about 2 seconds. The data is simulated on the fly.
 
-Alternatively, you can use **[ft_realtime_dicomproxy](/reference/realtime/example/ft_realtime_dicomproxy)**, which emulates an fMRI acquisition system by reading a series of DICOM files from disk.
+Alternatively, you can use **[ft_realtime_dicomproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_dicomproxy.m)**, which emulates an fMRI acquisition system by reading a series of DICOM files from disk.

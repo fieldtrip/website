@@ -32,13 +32,13 @@ You can subsequently write the data back to disk with
 
     ft_write_data('concatenated.vhdr', dat, 'header', hdr, 'event', evt);
 
-Note that in the additional options to **[ft_write_data](/reference/fileio/ft_write_data)** you should specify the file format.
+Note that in the additional options to **[ft_write_data](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_write_data.m)** you should specify the file format.
 
 {% include /markup/blue %}
 We recommend the BrainVision `.vhdr` format, which results in a triple of files (vhdr/vmrk/eeg). This is also one of the formats recommended by [BIDS](https://www.bids-standard.org).
 {% include /markup/end %}
 
-The **[ft_write_data](/reference/fileio/ft_write_data)** function can export data to the following file formats.
+The **[ft_write_data](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_write_data.m)** function can export data to the following file formats.
 
 - edf
 - gdf

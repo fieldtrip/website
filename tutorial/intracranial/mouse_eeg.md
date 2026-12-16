@@ -81,9 +81,9 @@ We start with a visual inspection of the data.
 {% include image src="/assets/img/tutorial/mouse_eeg/figure2.png" width="500" %}
 _Figure: Exploring the data on disk with ft_databrowser._
 
-Using **[ft_definetrial](/reference/ft_definetrial)** and **[ft_preprocessing](/reference/ft_preprocessing)** we define, read and preprocess the data segments of interest. Trials are specified by their begin and end sample in the data file and each trial has an offset that defines where the relative t=0 point (usually the point of the optogenetic stimulus-trigger) is for that trial.
+Using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** we define, read and preprocess the data segments of interest. Trials are specified by their begin and end sample in the data file and each trial has an offset that defines where the relative t=0 point (usually the point of the optogenetic stimulus-trigger) is for that trial.
 
-The dataset used here does not include digital trigger information. To record the timing of stimulation, an analog input channel 'HL1' was used to record TTL triggers. We use a customized function and the `cfg.trialfun='mousetrialfun'` option to define the segments. The trial function results in the output of **[ft_definetrial](/reference/ft_definetrial)** in a `cfg.trl` Nx3 array that contains the begin- and endsample, and the trigger offset of each trial relative to the beginning of the raw data on disk.
+The dataset used here does not include digital trigger information. To record the timing of stimulation, an analog input channel 'HL1' was used to record TTL triggers. We use a customized function and the `cfg.trialfun='mousetrialfun'` option to define the segments. The trial function results in the output of **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** in a `cfg.trl` Nx3 array that contains the begin- and endsample, and the trigger offset of each trial relative to the beginning of the raw data on disk.
 
     function trl = mousetrialfun(cfg)
 
@@ -182,7 +182,7 @@ The dataset used here does not include digital trigger information. To record th
       end
     end
 
-Using this trial function, we can call **[ft_definetrial](/reference/ft_definetrial)** to find the trials or segments of interest.
+Using this trial function, we can call **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** to find the trials or segments of interest.
 
     cfg = [];
     cfg.dataset  = 'S1s_10Hz.cnt';
@@ -213,7 +213,7 @@ The segments of interest are specified by their begin- and endsample and by the 
 
 ### Reading and filtering
 
-After the segments of interest have been specified as `cfg.trl`, we read them from disk into memory using **[ft_preprocessing](/reference/ft_preprocessing)**. Note that the same function could also have been used to read the data continuously (as a single long segment). At this step we also specify other preprocessing options such as the filter settings.
+After the segments of interest have been specified as `cfg.trl`, we read them from disk into memory using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**. Note that the same function could also have been used to read the data continuously (as a single long segment). At this step we also specify other preprocessing options such as the filter settings.
 
     cfg.channel   = 'all';
     cfg.baseline  = [-0.30, -0.05];
@@ -224,7 +224,7 @@ After the segments of interest have been specified as `cfg.trl`, we read them fr
     cfg.lpfreq    = 100;
     data          = ft_preprocessing(cfg);
 
-The output of **[ft_preprocessing](/reference/ft_preprocessing)** is a structure which has the following fields:
+The output of **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** is a structure which has the following fields:
 
     data =
                hdr: [1x1 struct]
@@ -249,7 +249,7 @@ _Figure: Plot of a single trial._
 
 ### Checking for artifacts
 
-Using **[ft_databrowser](/reference/ft_databrowser)** we can do a visual inspection of the data in each trial and check for artefacts.
+Using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** we can do a visual inspection of the data in each trial and check for artefacts.
 
     cfg = [];
     cfg.viewmode = 'butterfly';
@@ -270,7 +270,7 @@ Some channels show a much lower noise level than others (e.g., AF8). This might 
 {% include image src="/assets/img/tutorial/mouse_eeg/figure6.png" width="500" %}
 _Figure: Single trial with ft_databrowser in vertical mode._
 
-If you have selected visual artifacts, the output `cfg` of **[ft_databrowser](/reference/ft_databrowser)** will contain those artifacts. You could call **[ft_rejectartifact](/reference/ft_rejectartifact)** to remove the artifacts.
+If you have selected visual artifacts, the output `cfg` of **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** will contain those artifacts. You could call **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)** to remove the artifacts.
 
 ### Rereferencing
 
@@ -299,7 +299,7 @@ We have now lost the LFP in the 'VPM' channel, since that should not be rerefere
     cfg = [];
     data_reref = ft_appenddata(cfg, data_reref, data_vmp);
 
-You can compare the original and rereferenced data using **[ft_databrowser](/reference/ft_databrowser)**.
+You can compare the original and rereferenced data using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**.
 
     cfg = [];
     cfg.viewmode = 'vertical';
@@ -319,7 +319,7 @@ The bregma and lambda points are located along the anterio-posterior axis of the
 
 For the layout of the EEG array, we start with a photo of the electrode arrangement taken from Lee et al. (2011) Journal of Visualized Experiments ([video](http://www.jove.com/video/2562/high-density-eeg-recordings-freely-moving-mice-using-polyimide-based), [pdf](http://www.jove.com/pdf/2562/jove-protocol-2562-high-density-eeg-recordings-freely-moving-mice-using-polyimide-based)).
 
-You can specify `cfg.image` in **[ft_prepare_layout](/reference/ft_prepare_layout)** and subsequently click on the location of each electrode. Note that you should click on the electrode positions in the right order and that you should skip the two most frontal electrodes, as those are the ground and reference and don't have a corresponding channel.
+You can specify `cfg.image` in **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** and subsequently click on the location of each electrode. Note that you should click on the electrode positions in the right order and that you should skip the two most frontal electrodes, as those are the ground and reference and don't have a corresponding channel.
 
 After specifying each electrode location, you'll be asked to specify points that - when connected - form the outlines of the head. In human EEG the we would use a circle around the head as the outline, here we draw the eyes, the ears, and the nose with some whiskers. Furthermore we add lines representing other important landmarks that help to orient: in this case bregma and lambda. Besides the bold lines that specify the outline, we specify a mask for the topographic interpolation (dashed line).
 
@@ -333,7 +333,7 @@ _Figure: The background image in ft_prepare_layout._
 
 For the purpose of this tutorial, making precise and detailed outlines of the eyes, nose, whiskers and ears are not necessary, but you should try to understand how you can add them and how they are represented in the `layout` structure.
 
-After creating the layout, you should check that all channel labels match with the corresponding position. The channel order in `layout.label` should correspond to the sequence in which you clicked the electrodes. You will see that placeholders have been added for the comments (COMNT) and the scale (SCALE). You can repeatedly call **[ft_plot_layout](/reference/plotting/ft_plot_layout)** for a visual inspection of the layout. Furthermore, you can add the original image as the background.
+After creating the layout, you should check that all channel labels match with the corresponding position. The channel order in `layout.label` should correspond to the sequence in which you clicked the electrodes. You will see that placeholders have been added for the comments (COMNT) and the scale (SCALE). You can repeatedly call **[ft_plot_layout](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_layout.m)** for a visual inspection of the layout. Furthermore, you can add the original image as the background.
 
     img = imread('mouse_skull_with_HDEEG.png');
     img = flip(img, 1); % in combination with "axis xy"
@@ -387,7 +387,7 @@ We plot it with the coordinate axes and a grid to confirm the calibration.
 {% include image src="/assets/img/tutorial/mouse_eeg/figure11.png" width="500" %}
 _Figure: Plot of the layout, calibrated in mm._
 
-If you are satisfied with the result, you should save it to a MATLAB file. However, in the case of this specific tutorial you probably don't want to overwrite the mat file that you have downloaded, but rather read that from disk and inspect it with **[ft_plot_layout](/reference/plotting/ft_plot_layout)**.
+If you are satisfied with the result, you should save it to a MATLAB file. However, in the case of this specific tutorial you probably don't want to overwrite the mat file that you have downloaded, but rather read that from disk and inspect it with **[ft_plot_layout](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_layout.m)**.
 
     if false
       save layout_pixels.mat layout_pixels
@@ -467,7 +467,7 @@ _Figure: Plot of the ERP for all channels._
 
 Looking at the figure legend, you can see that channel VPM shows a particularly large response to the stimulation. This makes sense, as it corresponds to the depth electrode that is inserted along with the optode, i.e. it records from the stimulated site.
 
-Rather than plotting all ERPs on top of each other, we can also plot them according to the channel layout that we constructed above. For that we use the function **[ft_multiplotER](/reference/ft_multiplotER)**.
+Rather than plotting all ERPs on top of each other, we can also plot them according to the channel layout that we constructed above. For that we use the function **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)**.
 
     cfg             = [];
     cfg.layout      = 'layout42.mat';  % from file
@@ -500,7 +500,7 @@ This section describes how to calculate time-frequency representations using Han
     cfg.toi               = -1:0.01:3.0;                     % from -1 to 3 seconds in steps of 0.01
     freq                  = ft_freqanalysis(cfg, data_reref);
 
-The output of **[ft_freqanalysis](/reference/ft_freqanalysis)** is a structure which has the following fields:
+The output of **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** is a structure which has the following fields:
 
     freq =
         powspctrm: [39x25x401 double]
@@ -512,7 +512,7 @@ The output of **[ft_freqanalysis](/reference/ft_freqanalysis)** is a structure w
 
 The field `freq.powspctrm` contains the power for each of the 39 channels, for each of the 401 timepoints, and for each of the 25 frequencies (from 4 to 100 in 4Hz steps).
 
-The results of the time-frequency analysis can be plotted with **[ft_multiplotTFR](/reference/ft_multiplotTFR)** and **[ft_singleplotTFR](/reference/ft_singleplotTFR)**. To visualize the power changes due to stimulation and to compare the power over frequencies, we perform a normalization with respect to the baseline. By specifying `cfg.baselinetype = 'relchange'` we compute the relative change, which is the power minus the average power in the baseline, divided the average power in the baseline.
+The results of the time-frequency analysis can be plotted with **[ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)** and **[ft_singleplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotTFR.m)**. To visualize the power changes due to stimulation and to compare the power over frequencies, we perform a normalization with respect to the baseline. By specifying `cfg.baselinetype = 'relchange'` we compute the relative change, which is the power minus the average power in the baseline, divided the average power in the baseline.
 
     % visualization of all EEG channels
     cfg                   = [] ;
@@ -537,7 +537,7 @@ _Figure: Interaction results in a ft_singleplotTFR figure._
 {% include image src="/assets/img/tutorial/mouse_eeg/figure19.png" width="500" %}
 _Figure: Interaction results in a ft_topoplotTFR figure._
 
-You can also explicitly plot the TFR for a specific channel. Here we use it for the VMP channel as that channel is not contained in the 2D layout of the EEG array and hence not plotted with **[ft_multiplotTFR](/reference/ft_multiplotTFR)** when we specify `cfg.layout = 'layout42.mat'`.
+You can also explicitly plot the TFR for a specific channel. Here we use it for the VMP channel as that channel is not contained in the 2D layout of the EEG array and hence not plotted with **[ft_multiplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotTFR.m)** when we specify `cfg.layout = 'layout42.mat'`.
 
     % single channel visualization
     cfg                   = [] ;
@@ -602,7 +602,7 @@ Furthermore, we notice that the unit has been estimated as 'cm' and that the sca
 
 #### ... using the graphical user-interface
 
-We can use the **[ft_volumerealign](/reference/ft_volumerealign)** function to coregister the anatomical MRI to the desired coordinate system. There are multiple [coordinate systems](/faq/source/coordsys) in which the anatomy of the brain and head can be described, but here we want to use the Paxinos-Franklin coordinate system which uses Bregma and Lambda as anatomical landmarks (or fiducials).
+We can use the **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** function to coregister the anatomical MRI to the desired coordinate system. There are multiple [coordinate systems](/faq/source/coordsys) in which the anatomy of the brain and head can be described, but here we want to use the Paxinos-Franklin coordinate system which uses Bregma and Lambda as anatomical landmarks (or fiducials).
 
     cfg = [];
     cfg.coordsys  = 'paxinos';
@@ -633,7 +633,7 @@ _Figure: check the Paxinos coordinate system._
 
 #### ... by specifying landmarks
 
-We can also explicitly determine the location of three landmarks (expressed in the original coordinate system) using **[ft_sourceplot](/reference/ft_sourceplot)** and write them down.
+We can also explicitly determine the location of three landmarks (expressed in the original coordinate system) using **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** and write them down.
 
     cfg = [];
     ft_sourceplot(cfg, mri)
@@ -645,7 +645,7 @@ By clicking in the figure, we establish that the landmarks (in mm) are:
     lambda      = [0 -5.0 2.0];
     midsagittal = [0.2 -0.7 -2.0];
 
-The **[ft_headcoordinates](/reference/utilities/ft_headcoordinates)** function provides the homogenous transformation matrix to rotate and translate the MRI into the Paxinos coordinate system.
+The **[ft_headcoordinates](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_headcoordinates.m)** function provides the homogenous transformation matrix to rotate and translate the MRI into the Paxinos coordinate system.
 
     head2paxinos = ft_headcoordinates(bregma, lambda, midsagittal, 'paxinos')
 
@@ -664,7 +664,7 @@ We can apply this [homogenous transformation matrix](/faq/source/homogenous) to 
     mri_realigned.transform = vox2paxinos; % update the homogenous transformation matrix
     mri_realigned.coordsys = 'paxinos';
 
-It is useful to also explicitly specify the coordinate system in the anatomical MRI. It is used by **[ft_sourceplot](/reference/ft_sourceplot)** and various other functions to check whether various geometrical objects are expressed in the same coordinate system.
+It is useful to also explicitly specify the coordinate system in the anatomical MRI. It is used by **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** and various other functions to check whether various geometrical objects are expressed in the same coordinate system.
 
 ### Reslicing the anatomical MRI
 
@@ -720,7 +720,7 @@ The Analyze (hdr+img) files that contain the atlas do not include the labels of 
         'Olfactoryt_bulb', 'Brain_stem', 'Rest_of_Midbrain', ...
         'BasalForebrain_septum', 'Fimbria'};
 
-With the correct labels, we can use **[ft_sourceplot](/reference/ft_sourceplot)** to plot the anatomical MRI and show the corresponding atlas label by clicking on a location in the brain.
+With the correct labels, we can use **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** to plot the anatomical MRI and show the corresponding atlas label by clicking on a location in the brain.
 
     cfg = [];
     cfg.atlas = atlas_realigned;
@@ -785,7 +785,7 @@ _Figure: segmented brain in yellow, dilated to approximate the skull in green_
 
 ### Make mesh of the brain-skull and skull-skin boundary
 
-In the previous section we performed a segmentation to extract the brain and skull. Since we use an in-vitro MRI without skull, a virtual skull was made from the brain surface by image dilation. To construct the surfaces of the boundaries, we use the **[ft_prepare_mesh](/reference/ft_prepare_mesh)** to get the triangulated meshes for skull and brain.
+In the previous section we performed a segmentation to extract the brain and skull. Since we use an in-vitro MRI without skull, a virtual skull was made from the brain surface by image dilation. To construct the surfaces of the boundaries, we use the **[ft_prepare_mesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_mesh.m)** to get the triangulated meshes for skull and brain.
 
     cfg             = [];
     cfg.tissue      = {'skull', 'brain'};  % value 1 is skull, value 2 is brain
@@ -802,7 +802,7 @@ _Figure: triangulated mesh for the brain and skull surface_
 
 ### Make BEM volume conduction model
 
-After making up volume objects, we perform the **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)** for assigning the electrical property of volumes. From the literature in human study, the brain conductivity ranges from 0.12-0.48/Ω.m [ref 1-3], and the human skull from 0.006-0.015/Ω.m [ref 4,5] or even higher as 0.032-0.080/Ω.m [ref 5]. According to another studies for the conductivity ratio between skull and brain, they reported numerical value with large variation the ranges from 25 to 80 times [ref 6]. It is hard to specify the brain-to-skull conductivity ratio from these values with such large variations. In this step, we just assign conductivities applying to 80 times ratio between skull and brain.
+After making up volume objects, we perform the **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)** for assigning the electrical property of volumes. From the literature in human study, the brain conductivity ranges from 0.12-0.48/Ω.m [ref 1-3], and the human skull from 0.006-0.015/Ω.m [ref 4,5] or even higher as 0.032-0.080/Ω.m [ref 5]. According to another studies for the conductivity ratio between skull and brain, they reported numerical value with large variation the ranges from 25 to 80 times [ref 6]. It is hard to specify the brain-to-skull conductivity ratio from these values with such large variations. In this step, we just assign conductivities applying to 80 times ratio between skull and brain.
 
 1.  Nicholson, Paul W. "Specific impedance of cerebral white matter." Experimental neurology 13.4 (1965): 386-401.
 2.  Gonçalves, Sónia I., et al. "In vivo measurement of the brain and skull resistivities using an EIT-based method and realistic models for the head." Biomedical Engineering, IEEE Transactions on 50.6 (2003): 754-767.
@@ -887,7 +887,7 @@ To confirm the alignment between the headmodel and electrode positions, we make 
 {% include image src="/assets/img/tutorial/mouse_eeg/figure31.png" width="500" %}
 _Figure: triangulated mesh of the skull with the electrodes, clearly not aligned_
 
-You see that this is not what you would expect, as the electrode positions are totally not aligned with the skull surface. This is because they are not expressed in the correct coordinates. We can fix this by using the known location of the anatomical landmarks. We again use the **[ft_headcoordinates](/reference/utilities/ft_headcoordinates)** function with the input variables `bregma`, `lambda`, and `midsagittal`.
+You see that this is not what you would expect, as the electrode positions are totally not aligned with the skull surface. This is because they are not expressed in the correct coordinates. We can fix this by using the known location of the anatomical landmarks. We again use the **[ft_headcoordinates](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_headcoordinates.m)** function with the input variables `bregma`, `lambda`, and `midsagittal`.
 
 - The bregma point should be at at [0, 0, 0].
 - The lambda point should be at [0, y, 0] aligned with the anterio-parietal axis.
@@ -960,7 +960,7 @@ For this specific animal no further scaling is needed.
 
 ### Make sourcemodel and leadfields
 
-With **[ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)** we construct a regular grid of dipoles that spans the complete brain.
+With **[ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)** we construct a regular grid of dipoles that spans the complete brain.
 
     cfg            = [];
     cfg.elec       = elec_projected;
@@ -971,7 +971,7 @@ With **[ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)** we construc
     cfg.unit       = 'mm';
     sourcemodel    = ft_prepare_sourcemodel(cfg);
 
-With **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)** we can compute the leadfield matrices that specify the spatial topography on all EEG electrodes for each of the dipoles in the source model.
+With **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)** we can compute the leadfield matrices that specify the spatial topography on all EEG electrodes for each of the dipoles in the source model.
 
     cfg                 = [];
     cfg.sourcemodel     = sourcemodel;
@@ -1010,7 +1010,7 @@ Before computing the cross-spectral density matrix, we make a subselection of th
     cfg.toilim   = [-0.0500 0.4495]; % aim for exactly 1000 samples
     dataPost     = ft_redefinetrial(cfg, data_reref);
 
-The cross-spectrum is computed from the Fourier transformed data and returned as output by **[ft_freqanalysis](/reference/ft_freqanalysis)** when we specify `cfg.output = 'powandcsd'`. The frequency of interest is 10 Hz and we use multitapering with a smoothing window of +/-4 Hz:
+The cross-spectrum is computed from the Fourier transformed data and returned as output by **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** when we specify `cfg.output = 'powandcsd'`. The frequency of interest is 10 Hz and we use multitapering with a smoothing window of +/-4 Hz:
 
     % compute the cross-spectral density
     cfg           = [];
@@ -1027,7 +1027,7 @@ The cross-spectrum is computed from the Fourier transformed data and returned as
     cfg.foilim    = [10 10];
     freqPost      = ft_freqanalysis(cfg, dataPost);
 
-To check the selected data and computations so far, we can compute and plot the difference between the power spectrum in the Post and Pre time windows as dB change using **[ft_math](/reference/ft_math)**. Note that for frequency data without time axis (as here) you should _not_ use **[ft_topoplotTFR](/reference/ft_topoplotTFR)** for plotting, but **[ft_topoplotER](/reference/ft_topoplotER)** (and idem for multiplot and singleplot).
+To check the selected data and computations so far, we can compute and plot the difference between the power spectrum in the Post and Pre time windows as dB change using **[ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)**. Note that for frequency data without time axis (as here) you should _not_ use **[ft_topoplotTFR](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotTFR.m)** for plotting, but **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)** (and idem for multiplot and singleplot).
 
     cfg           = [];
     cfg.parameter = 'powspctrm';
@@ -1064,7 +1064,7 @@ Using the covariance matrices and the leadfield matrices, a spatial filtering is
     sourcePre.unit  = leadfield.unit;
     sourcePost.unit = leadfield.unit;
 
-To calculate neural activity index is the same like below equation. The function **[ft_sourceinterpolate](/reference/ft_sourceinterpolate)** interpolates the source reconstructed activity or a statistical distribution onto the voxels or vertices of an anatomical description of the brain (MRI with atlas).
+To calculate neural activity index is the same like below equation. The function **[ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m)** interpolates the source reconstructed activity or a statistical distribution onto the voxels or vertices of an anatomical description of the brain (MRI with atlas).
 
     cfg = [];
     cfg.parameter = 'pow';

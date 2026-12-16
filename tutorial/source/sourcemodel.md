@@ -41,12 +41,12 @@ One annoying thing to be aware of, and to think about in advance, is that differ
 
 More information about coordinate systems can be found at the [frequently asked question about coordinate systems](/faq/source/coordsys). For now it suffices to know that you're safe if you know how to convert back and forth between the different relevant coordinate systems. The least error-prone and most convenient way to do this, is to create a well-defined reference anatomical image, which will be created with the following steps:
 
-- Read the anatomical images into MATLAB with **[ft_read_mri](/reference/fileio/ft_read_mri)**.
-- Ensure that the coordinate system of the mri is defined according to the M/EEG device's coordinate system, which can be checked with **[ft_determine_coordsys](/reference/utilities/ft_determine_coordsys)** and imposed with **[ft_volumerealign](/reference/ft_volumerealign)**.
-- Optionally reslice the volume with **[ft_volumereslice](/reference/ft_volumereslice)** in order to have a uniform thickness for each slice, and to have the axes of the coordinate system lined up with the 'voxel axes'.
+- Read the anatomical images into MATLAB with **[ft_read_mri](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_mri.m)**.
+- Ensure that the coordinate system of the mri is defined according to the M/EEG device's coordinate system, which can be checked with **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)** and imposed with **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)**.
+- Optionally reslice the volume with **[ft_volumereslice](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumereslice.m)** in order to have a uniform thickness for each slice, and to have the axes of the coordinate system lined up with the 'voxel axes'.
 - Save the coregistration matrix that defines the transformation from voxels to the M/EEG coordinate system, and the M/EEG-aligned volume (the latter to be used for headmodel creation).
 - Coregister the same volumetric image to an acpc-based coordinate system, which allows the anatomical image to serve as in input image to FreeSurfer's automatic surface extraction pipeline.
-- Save the acpc-aligned anatomy in FreeSurfer compatible format, using **[ft_volumewrite](/reference/ft_volumewrite)**. This anatomical image will serve as starting point for the creation of the cortical sheet based source model.
+- Save the acpc-aligned anatomy in FreeSurfer compatible format, using **[ft_volumewrite](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumewrite.m)**. This anatomical image will serve as starting point for the creation of the cortical sheet based source model.
 
 Thus, the input of the preprocessing is the original anatomical MRI, which can either be in DICOM or NIfTI format. The output is two anatomical images, as well as a set of transformation matrices.
 
@@ -68,7 +68,7 @@ To find out about the coordinate system of your mri, you can use the following f
 
     mri = ft_determine_coordsys(mri, 'interactive', 'yes');
 
-If it worked well, you will see the coordinate system specified in the MRI structure in the `mri.coordsys` field. If 'coordsys' is not 'ctf' (in this example), or according to the mnemonic that is used to designate the coordinate system in which the M/EEG sensors/electrodes are expressed, you will need to align your MRI, e.g., using anatomical landmarks (typically nasion, and left/right pre-auricular points) with the **[ft_volumerealign](/reference/ft_volumerealign)** function. The mnemonic 'ctf' for the coordsys is used to indicate the coordinate system used here. The **[ft_volumerealign](/reference/ft_volumerealign)** function does not change the anatomical data, instead it creates or changes the homogenous transformation matrix that aligns the voxels in the anatomical MRI to the intended coordinate system. Note that the following step can be skipped for the example MRI that used here.
+If it worked well, you will see the coordinate system specified in the MRI structure in the `mri.coordsys` field. If 'coordsys' is not 'ctf' (in this example), or according to the mnemonic that is used to designate the coordinate system in which the M/EEG sensors/electrodes are expressed, you will need to align your MRI, e.g., using anatomical landmarks (typically nasion, and left/right pre-auricular points) with the **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** function. The mnemonic 'ctf' for the coordsys is used to indicate the coordinate system used here. The **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** function does not change the anatomical data, instead it creates or changes the homogenous transformation matrix that aligns the voxels in the anatomical MRI to the intended coordinate system. Note that the following step can be skipped for the example MRI that used here.
 
     cfg          = [];
     cfg.method   = 'interactive';
@@ -77,7 +77,7 @@ If it worked well, you will see the coordinate system specified in the MRI struc
 
 #### 3. Incorporate headshape information (optional)
 
-If you have additionally used the Polhemus to record the headshape and the location of the head localizer coils, you can use these to refine the alignment between the MEG and MRI. For this you can use **[ft_read_headshape](/reference/fileio/ft_read_headshape)** and **[ft_volumerealign](/reference/ft_volumerealign)** with method 'headshape' to either automatically or interactively rotate, scale and translate the MRI until it matches the recorded headshape best. In this example it does not add additional information beyond the MRI, since the headshape was not recorded but obtained from the anatomical MRI (post-coregistration) using the CTF MRIViewer software. The output will contain an updated transformation matrix.
+If you have additionally used the Polhemus to record the headshape and the location of the head localizer coils, you can use these to refine the alignment between the MEG and MRI. For this you can use **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)** and **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** with method 'headshape' to either automatically or interactively rotate, scale and translate the MRI until it matches the recorded headshape best. In this example it does not add additional information beyond the MRI, since the headshape was not recorded but obtained from the anatomical MRI (post-coregistration) using the CTF MRIViewer software. The output will contain an updated transformation matrix.
 
     headshape = ft_read_headshape('Subject01.shape');
 
@@ -269,7 +269,7 @@ We recommend the second strategy, but for completeness we also describe the firs
 
 ### Interpolation, followed by spatial normalization
 
-This is the simplest method, but not the most efficient. You start with a single subject source estimation on a 3D grid that is constructed individually for each subject (see above). After computing the source estimate (i.e. the "functional data"), you interpolate the functional data onto the anatomical data using **[ft_sourceinterpolate](/reference/ft_sourceinterpolate)**. Subsequently you spatially transform the anatomical and the functional data for each subject to a template image using **[ft_volumenormalise](/reference/ft_volumenormalise)**. Having done that for every subject, and having used the same template image for each of the subjects, all grid points are expressed in normalized MNI coordinates and can be statistically compared between conditions over all subjects.
+This is the simplest method, but not the most efficient. You start with a single subject source estimation on a 3D grid that is constructed individually for each subject (see above). After computing the source estimate (i.e. the "functional data"), you interpolate the functional data onto the anatomical data using **[ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m)**. Subsequently you spatially transform the anatomical and the functional data for each subject to a template image using **[ft_volumenormalise](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumenormalise.m)**. Having done that for every subject, and having used the same template image for each of the subjects, all grid points are expressed in normalized MNI coordinates and can be statistically compared between conditions over all subjects.
 
 ### Subject-specific grids that are equivalent across subjects in normalized space
 

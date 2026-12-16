@@ -78,7 +78,7 @@ The following code reads and visualizes the topographical magnetic field distrib
 According to the Neuromag documentation, frequencies of the HPI signals are 154, 158, 162, 166 and 170 Hz for the sampling rate of 600 Hz (low-pass filter at 200 Hz), or 293, 307, 314, 321
 and 328 Hz for higher sampling rates.
 
-Note that in this example dataset, the digitized position of HPI coil 5, energized with a frequency of 328 Hz, does not show a topography with an appreciable pattern. In order to optimize the fitting of the HPI coils during the experiment, it is recommended to exclude this coil from the real time analysis when [monitoring the subject's head](/faq/experiment/headlocalizer). For example, by specifying the frequencies of interest when calling **[ft_realtime_headlocalizer](/reference/realtime/online_meg/ft_realtime_headlocalizer)**:
+Note that in this example dataset, the digitized position of HPI coil 5, energized with a frequency of 328 Hz, does not show a topography with an appreciable pattern. In order to optimize the fitting of the HPI coils during the experiment, it is recommended to exclude this coil from the real time analysis when [monitoring the subject's head](/faq/experiment/headlocalizer). For example, by specifying the frequencies of interest when calling **[ft_realtime_headlocalizer](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/online_meg/ft_realtime_headlocalizer.m)**:
 
     cfg.coilfreq = [293, 307, 314, 321]; % note 328 Hz is missing
 

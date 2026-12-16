@@ -65,10 +65,10 @@ The data used in this tutorial is available from our [download server](https://d
 
 This tutorial covers the following steps:
 
-- Using **[ft_preprocessing](/reference/ft_preprocessing)** to load and preprocess phantom data recorded with a SQUID or OPM system
-- Using **[ft_freqanalysis](/reference/ft_freqanalysis)** to compute and visualize the power spectrum to verify that all coils are active
-- Estimating the topographies using **[ft_componentanalysis](/reference/ft_componentanalysis)**
-- Using **[ft_dipolefitting](/reference/ft_dipolefitting)** to determine the positions of the phantom coils from the MEG data
+- Using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** to load and preprocess phantom data recorded with a SQUID or OPM system
+- Using **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** to compute and visualize the power spectrum to verify that all coils are active
+- Estimating the topographies using **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**
+- Using **[ft_dipolefitting](https://github.com/fieldtrip/fieldtrip/blob/master/ft_dipolefitting.m)** to determine the positions of the phantom coils from the MEG data
 
 Following the estimation of the magnetic dipole positions for all coils, we validate the estimated coil positions with the known ground truth and we evaluate the localization accuracy. Furthermore, we use the known coil positions for sensor gain calibration and for OPM sensor localization.
 
@@ -104,7 +104,7 @@ The recording is typically 1-2 minutes long, during which all coils are active s
 
 ### Visualize the raw data
 
-Before computing the power spectrum, it is good practice to visually inspect the raw data using **[ft_databrowser](/reference/ft_databrowser)**. This allows you to identify any obvious artifacts, check that the coil signals are present, and get a feel for the data quality.
+Before computing the power spectrum, it is good practice to visually inspect the raw data using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**. This allows you to identify any obvious artifacts, check that the coil signals are present, and get a feel for the data quality.
 
     cfg = [];
     cfg.channel = 'MRC*';
@@ -123,7 +123,7 @@ Before computing the power spectrum, it is good practice to visually inspect the
 The `cfg.preproc` options apply a real-time filter while browsing: the high-pass filter at 1 Hz removes slow drifts, the low-pass filter at 50 Hz removes high-frequency noise, and `demean = 'yes'` removes the DC offset from each channel. This filtering is only applied in the display and does not modify the underlying data.
 
 {% include markup/skyblue %}
-In the **[ft_databrowser](/reference/ft_databrowser)** window, you can select a time segment by clicking and dragging the mouse. Right-mouse-button click on the selected segment to open a context menu, from which you can choose "Display FFT" to view the power spectrum of that segment. This is a quick way to check whether the coil signals are present at the expected frequencies, without having to write any code.
+In the **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** window, you can select a time segment by clicking and dragging the mouse. Right-mouse-button click on the selected segment to open a context menu, from which you can choose "Display FFT" to view the power spectrum of that segment. This is a quick way to check whether the coil signals are present at the expected frequencies, without having to write any code.
 {% include markup/end %}
 
 ### Visualize the power spectrum
@@ -308,7 +308,7 @@ The known coil positions from the CAD model serve as ground truth. The localizat
 
 #### Align the HPI positions from the CAD model with the fitted dipoles
 
-The **[ft_electroderealign](/reference/ft_electroderealign)** function can map a template description of electrode positions to a subset of electrodes. Using a Polhemus to localize all electrode positions of a high-density (64 or more) EEG cap can be a lot of work; this functionality allows you to localize a subset of electrodes, for example only a few key electrode locations around the head (like FPz, Cz, Oz, T7 and T8) or the 21 electrodes from the 10-20 system, and match those to the corresponding template positions. Based on the spatial transformation of the template subset to the measured locations, all template electrode positions can be spatially transformed to the actually measured coordinate system.
+The **[ft_electroderealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_electroderealign.m)** function can map a template description of electrode positions to a subset of electrodes. Using a Polhemus to localize all electrode positions of a high-density (64 or more) EEG cap can be a lot of work; this functionality allows you to localize a subset of electrodes, for example only a few key electrode locations around the head (like FPz, Cz, Oz, T7 and T8) or the 21 electrodes from the 10-20 system, and match those to the corresponding template positions. Based on the spatial transformation of the template subset to the measured locations, all template electrode positions can be spatially transformed to the actually measured coordinate system.
 
 Here we can use the same functionality to determine the spatial transformation from the (arbitrary) coordinate system in which the CAD design was expressed, to the MEG helmet coordinate system in which the dipole positions were fitted. We get the coil positions from the CAD model sphere with 60 mm radius (or 120 mm diameter) that was triangulated using 32 vertices. The 3-D printed coils themselves are 3.2 mm thick, which means that the position of the coils is 1.6 mm outward from the vertex positions. Hence we shift the vertex positions outward by dividing the positions by 60 and multiplying by 60+1.6.
 
@@ -521,7 +521,7 @@ In the upper right corner there is one coil for which this channel has a large v
 
 ### Correcting the channel gain
 
-Now that we know that the channel gain is not as ideal as we would like it to be, we can correct for this. Ideally this is done by the manufacturer, who can modify the channel gain settings in the hardware or acquisition software. But if that is not possible, we can also do it ourselves using a so-called montage. See the **[ft_prepare_montage](/reference/ft_prepare_montage)** and **[ft_apply_montage](/reference/utilities/ft_apply_montage)** functions, or search here on the website for the use of a montage. FieldTrip uses the montage for multiple purposes, but basically it is used to do a matrix multiplication of the `montage.tra` matrix with the data matrix, keeping track of the channel names and ordering (which may be different).
+Now that we know that the channel gain is not as ideal as we would like it to be, we can correct for this. Ideally this is done by the manufacturer, who can modify the channel gain settings in the hardware or acquisition software. But if that is not possible, we can also do it ourselves using a so-called montage. See the **[ft_prepare_montage](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_montage.m)** and **[ft_apply_montage](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_apply_montage.m)** functions, or search here on the website for the use of a montage. FieldTrip uses the montage for multiple purposes, but basically it is used to do a matrix multiplication of the `montage.tra` matrix with the data matrix, keeping track of the channel names and ordering (which may be different).
 
 We construct a montage that has one-divided-by-the-gain on the diagonal. This will result in channel 207 being multiplied with 1/1.14.
 
@@ -530,7 +530,7 @@ We construct a montage that has one-divided-by-the-gain on the diagonal. This wi
     correctgain.labelold = grad.label;
     correctgain.labelnew = grad.label;
 
-We could now use **[ft_apply_montage](/reference/utilities/ft_apply_montage)** to use this montage on our existing data structure. Alternatively, we can use the montage all the way at the start of the preprocessing pipeline in the **[ft_preprocessing](/reference/ft_preprocessing)** function.
+We could now use **[ft_apply_montage](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_apply_montage.m)** to use this montage on our existing data structure. Alternatively, we can use the montage all the way at the start of the preprocessing pipeline in the **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** function.
 
     %% read the raw data and apply the montage to correct the gain
     cfg = [];
@@ -541,7 +541,7 @@ We could now use **[ft_apply_montage](/reference/utilities/ft_apply_montage)** t
     cfg.montage = correctgain;
     data_all = ft_preprocessing(cfg);
 
-Alternatively, we could also use the **[ft_denoise_synthetic](/reference/ft_denoise_synthetic)** or the **[ft_denoise_ssp](/reference/ft_denoise_ssp)** functions, since the CTF synthetic higher-order gradient implementation is also implemented as a montage, as is the signal-space projection method. Both methods require the montage to be part of the grad structure
+Alternatively, we could also use the **[ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m)** or the **[ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)** functions, since the CTF synthetic higher-order gradient implementation is also implemented as a montage, as is the signal-space projection method. Both methods require the montage to be part of the grad structure
 
     data_all.grad.balance.correctgain = correctgain;
 
@@ -557,7 +557,7 @@ Alternatively, we could also use the **[ft_denoise_synthetic](/reference/ft_deno
     cfg.updatesens = 'no';
     data_corrected = ft_denoise_ssp(cfg, data_all);
 
-In principle any linear projection of the data can be considered mathematically similarly, so **[ft_componentanalysis](/reference/ft_componentanalysis)** and **[ft_rejectcomponent](/reference/ft_rejectcomponent)** internally also construct and work with montages.
+In principle any linear projection of the data can be considered mathematically similarly, so **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)** and **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)** internally also construct and work with montages.
 
 {% include markup/yellow %}
 After applying the montage to the data (but not to the sensor structure), we could start all over again and redo the PCA decomposition, do the dipole fitting, validate the dipole positions with the CAD model, and recompute the (updated calibration values). If you do that, you will see that after a 2nd run the calibration values are a lot closer to the ideal 1x. You could iterate it multiple times to get the most optimal dipole positions and calibration values.

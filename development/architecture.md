@@ -6,18 +6,18 @@ redirect_from:
 ---
 
 {% include markup/skyblue %}
-The **[ft_examplefunction](/reference/ft_examplefunction)** provides a documented walkthrough of a typical high-level FieldTrip function that demonstrates a lot of the features presented below.
+The **[ft_examplefunction](https://github.com/fieldtrip/fieldtrip/blob/master/ft_examplefunction.m)** provides a documented walkthrough of a typical high-level FieldTrip function that demonstrates a lot of the features presented below.
 {% include markup/end %}
 
 ## Consistent configuration and backward compatibility
 
-High-level FieldTrip functions take the `cfg` structure as first input argument which specifies how the function and/or algorithms will behave. Over the course of time time and when new methods and options are introduced, the available configuration options change. We use the **[ft_checkconfig](/reference/utilities/ft_checkconfig)** function at the start of all high-level FieldTrip functions to detect whether the user-specified cfg options are correct, give warnings if deprecated options are being used, and try to update old cfg options when these are for example used in an older analysis script.
+High-level FieldTrip functions take the `cfg` structure as first input argument which specifies how the function and/or algorithms will behave. Over the course of time time and when new methods and options are introduced, the available configuration options change. We use the **[ft_checkconfig](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_checkconfig.m)** function at the start of all high-level FieldTrip functions to detect whether the user-specified cfg options are correct, give warnings if deprecated options are being used, and try to update old cfg options when these are for example used in an older analysis script.
 
 ## Consistent data and backward compatibility
 
-High-level FieldTrip functions take [data structures](/development/datastructure) as input and/or return similar data structures. Due to new scientific and programming insights, these data structures change over time. In the **[ft_datatype](/reference/utilities/ft_datatype)** function we list all data types and link to the respective `ft_datatype_xxx` functions that define the specification of each structure, including the historical changes.
+High-level FieldTrip functions take [data structures](/development/datastructure) as input and/or return similar data structures. Due to new scientific and programming insights, these data structures change over time. In the **[ft_datatype](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_datatype.m)** function we list all data types and link to the respective `ft_datatype_xxx` functions that define the specification of each structure, including the historical changes.
 
-We use the **[ft_checkdata](/reference/utilities/ft_checkdata)** function at the start of all high-level FieldTrip functions to check internal consistency and - where needed and possible - to update the data structure to the latest standards. When researchers store or archive FieldTrip data structures in `.mat` files on disk and reuse them (much) later, the **[ft_checkdata](/reference/utilities/ft_checkdata)** call will update them.
+We use the **[ft_checkdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_checkdata.m)** function at the start of all high-level FieldTrip functions to check internal consistency and - where needed and possible - to update the data structure to the latest standards. When researchers store or archive FieldTrip data structures in `.mat` files on disk and reuse them (much) later, the **[ft_checkdata](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_checkdata.m)** call will update them.
 
 ## High-level, low-level and private functions
 
@@ -49,7 +49,7 @@ We aim for the low-level modules in FieldTrip that they have a consistent API an
 
 ## Pre- and postamble
 
-The high-level functions (which take a cfg argument) mainly do data bookkeeping and subsequently pass the data over to the algorithms in the low-level functions. There are a number of features in the bookeeping that are always the same, hence these are shared over all high-level functions using the **[ft_preamble](/reference/utilities/ft_preamble)** and **[ft_postamble](/reference/utilities/ft_postamble)** functions, which are called at the start and end, respectively.
+The high-level functions (which take a cfg argument) mainly do data bookkeeping and subsequently pass the data over to the algorithms in the low-level functions. There are a number of features in the bookeeping that are always the same, hence these are shared over all high-level functions using the **[ft_preamble](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_preamble.m)** and **[ft_postamble](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_postamble.m)** functions, which are called at the start and end, respectively.
 
 The pre- and postamble functions are implemented such that they execute a (private) script in the callers workspace, which means that these pre- and postamble scripts share the same workspace as the calling functions.
 

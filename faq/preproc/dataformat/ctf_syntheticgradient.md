@@ -13,9 +13,9 @@ _Higher-order gradiometer formation is a noise-cancellation technique exclusive 
 
 _In order to calculate the forward solution, the same procedure must be performed on any field data calculated from a simulated dipole. The procedure consists of calculating the field at each coil in the sensor as well as each coil in a set of reference channels. The field values at the reference channels are then multiplied by the appropriate weight and subtracted from the MEG sensor channels._
 
-The data set on disk contains in the header the parameters that are used to convert the data between the original (raw) representation and the higher-order gradiometer representation ("balancing"). This conversion can be done in real-time during acquisition, but can also be done (and undone) afterwards using CTF DataEditor, or using **[ft_denoise_synthetic](/reference/ft_denoise_synthetic)**.
+The data set on disk contains in the header the parameters that are used to convert the data between the original (raw) representation and the higher-order gradiometer representation ("balancing"). This conversion can be done in real-time during acquisition, but can also be done (and undone) afterwards using CTF DataEditor, or using **[ft_denoise_synthetic](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_synthetic.m)**.
 
-To get an intuition about what "balancing" means in terms of computation, let's run the following code. First, download the example CTF data set [Subject01.zip](https://download.fieldtriptoolbox.org/tutorial/Subject01.zip) and use **[ft_read_sens](/reference/fileio/ft_read_sens)** to access the sensor position information of the MEG data, in this case CTF151:
+To get an intuition about what "balancing" means in terms of computation, let's run the following code. First, download the example CTF data set [Subject01.zip](https://download.fieldtriptoolbox.org/tutorial/Subject01.zip) and use **[ft_read_sens](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_sens.m)** to access the sensor position information of the MEG data, in this case CTF151:
 
     grad = ft_read_sens('Subject01.ds', 'senstype', 'meg')
 

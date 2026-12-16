@@ -67,7 +67,7 @@ An example that uses subject-specific m-files can be found [here](https://github
 A similar example is [this one](https://github.com/Donders-Institute/infant-cluster-effectsize), which also starts from a consistent [BIDS dataset](https://doi.org/10.34973/gvr3-6g88) (hence fewer exceptions needed) and which stores subject-specific details like the selected trials and the bad segments and channels in [mat-files](https://doi.org/10.34973/g4we-5v66) rather than m-files.
 {% include markup/end %}
 
-When the data is nicely curated and represented in [BIDS](/example/other/bids), including an enriched `events.tsv` file, the organization of the data is very predictable and the `participants.tsv` can be used to loop over subjects using [ft_read_tsv](/reference/fileio/ft_read_tsv) and the subject-specific `events.tsv` can be used with [ft_trialfun_bids](/reference/trialfun/ft_trialfun_bids). In this case you may choose not to use subject-specific m-files, but to store the lists of bad channels and segments to mat-files.
+When the data is nicely curated and represented in [BIDS](/example/other/bids), including an enriched `events.tsv` file, the organization of the data is very predictable and the `participants.tsv` can be used to loop over subjects using [ft_read_tsv](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_tsv.m) and the subject-specific `events.tsv` can be used with [ft_trialfun_bids](https://github.com/fieldtrip/fieldtrip/blob/master/trialfun/ft_trialfun_bids.m). In this case you may choose not to use subject-specific m-files, but to store the lists of bad channels and segments to mat-files.
 
 ## Splitting the code over scripts
 
@@ -188,7 +188,7 @@ myProject/
     └── Subject04
 ```
 
-Along the way, you will most likely expand the subject-specific information. For instance, in the first step you may have used **[ft_databrowser](/reference/ft_databrowser)** to identify some unusual artifacts in a subject, which you could store in your subject-specific .m file:
+Along the way, you will most likely expand the subject-specific information. For instance, in the first step you may have used **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** to identify some unusual artifacts in a subject, which you could store in your subject-specific .m file:
 
     subjectinfo.artfctdef.visual.artifact = [
        160611  162906

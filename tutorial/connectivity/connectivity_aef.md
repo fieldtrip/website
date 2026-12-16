@@ -25,8 +25,8 @@ In the following section we will read and epoch the data. Subsequently we will a
 
 The following steps had been performed:
 
-- Defining triggers around which the data will be segmented using **[ft_definetrial](/reference/ft_definetrial)**. The data is segmented to include 2 seconds prior to S1 onset (i.e. baseline) and 1.57 second post S1 onset (i.e. event-related interval including S1 and S2).
-- Calling **[ft_preprocessing](/reference/ft_preprocessing)** without applying any preprocessing steps yet.
+- Defining triggers around which the data will be segmented using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**. The data is segmented to include 2 seconds prior to S1 onset (i.e. baseline) and 1.57 second post S1 onset (i.e. event-related interval including S1 and S2).
+- Calling **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** without applying any preprocessing steps yet.
 
 To run the following section of code you need the original dataset and trial function: [c,rfhp0.1Hz](https://download.fieldtriptoolbox.org/tutorial/connectivity_aef/c,rfhp0.1Hz), [config](https://download.fieldtriptoolbox.org/tutorial/connectivity_aef/config), and [ft_trialfun_sensorygating.m](https://download.fieldtriptoolbox.org/tutorial/connectivity_aef/ft_trialfun_sensorygating.m)
 
@@ -48,7 +48,7 @@ Load the data using the following command:
 
     load dataclean
 
-First we will visual inspection of the data in order to reject trials contaminated by movements and/or other artifacts such as SQUID jumps. We will use **[ft_rejectvisual](/reference/ft_rejectvisual)** where we want a summary of the activity over trials and sensors, i.e. _cfg.method_ = 'summary';. It is recommended to explore the topography and time course of data that will be classified as artificial. The configuration option _cfg.layout_ = '4D148.lay'; allows us to do so.
+First we will visual inspection of the data in order to reject trials contaminated by movements and/or other artifacts such as SQUID jumps. We will use **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** where we want a summary of the activity over trials and sensors, i.e. _cfg.method_ = 'summary';. It is recommended to explore the topography and time course of data that will be classified as artificial. The configuration option _cfg.layout_ = '4D148.lay'; allows us to do so.
 
     cfg = [];
     cfg.fontsize = 12;
@@ -59,8 +59,8 @@ First we will visual inspection of the data in order to reject trials contaminat
 
 Next, we perform the independent component analysis according to the following step
 
-- Resampling the data to a lower sample rate in order to speed up ICA computation **[ft_resampledata](/reference/ft_resampledata)**.
-- Perform the independent components analysis on the resampled data **[ft_componentanalysis](/reference/ft_componentanalysis)**
+- Resampling the data to a lower sample rate in order to speed up ICA computation **[ft_resampledata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_resampledata.m)**.
+- Perform the independent components analysis on the resampled data **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**
 - Repeat the independent components analysis on the original data by applying the linear demixing and topography labels form the previous step
 
 Note, that we will compute the ICA twice in order to retain the original sampling rate. The option **cfg.resamplefs** depends on your knowledge about the spectral characteristics of the artifacts you would like to discover. Vertical and horizontal eye movements are typically dominated by high energy in the low frequency < 10 Hz. Therefore everything above the Nyquist frequency of the targeted signal, in this case 20 Hz, is an appropriate sampling rate. Cardiac artifacts vary over the entire frequency spectrum, although there is some dominance in the slower frequencies too. The decision about the new sampling frequency thus strongly depends on your needs. If you are interested in the detection of caridac and oculo-motor activity, a sampling rate of >100 Hz will be appropriate for most of the cases.
@@ -79,7 +79,7 @@ Note, that we will compute the ICA twice in order to retain the original samplin
     cfg.topolabel = comp.topolabel;
     comp = ft_componentanalysis(cfg, data);
 
-Now we could explore the decomposed data by using **[ft_databrowser](/reference/ft_databrowser)**
+Now we could explore the decomposed data by using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**
 
     cfg = [];
     cfg.channel = {comp.label{1:5}}; % components to be plotted
@@ -87,7 +87,7 @@ Now we could explore the decomposed data by using **[ft_databrowser](/reference/
     cfg.compscale = 'local';
     ft_databrowser(cfg, comp);
 
-Take your time to browse and evaluate the topographies and the corresponding time courses. We will reject several of these with **[ft_rejectcomponent](/reference/ft_rejectcomponent)**
+Take your time to browse and evaluate the topographies and the corresponding time courses. We will reject several of these with **[ft_rejectcomponent](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectcomponent.m)**
 
     cfg = [];
     cfg.component = [3 6 7 16];
@@ -97,7 +97,7 @@ The ICA corrected data can be downloaded [here](https://download.fieldtriptoolbo
 
 ### Computing and plotting of the auditory evoked fields
 
-Now we can average over trials using **[ft_timelockanalysis](/reference/ft_timelockanalysis)** and plot the evoked activity using the plotting functions **[ft_multiplotER](/reference/ft_multiplotER)**,**[ft_singleplotER](/reference/ft_singleplotER)** and **[ft_topoplotER](/reference/ft_topoplotER)**.
+Now we can average over trials using **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)** and plot the evoked activity using the plotting functions **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)**,**[ft_singleplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_singleplotER.m)** and **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**.
 
     cfg=[]
     tlk=ft_timelockanalysis(cfg,dataica);
@@ -167,7 +167,7 @@ Sometimes one might be interested in power modulations significantly different f
 
 ### Within subject statistics on time-frequency representations
 
-We will apply the following steps. First the data is segmented into pre and post stimulus intervals of equal length using **[ft_redefinetrial](/reference/ft_redefinetrial)**. Thereafter time-frequency representation of power is computed on these intervals separately by keeping the individual trials in the output structure.
+We will apply the following steps. First the data is segmented into pre and post stimulus intervals of equal length using **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)**. Thereafter time-frequency representation of power is computed on these intervals separately by keeping the individual trials in the output structure.
 
 test
 
@@ -270,7 +270,7 @@ Before you continue it is recommended to make your self familiar with the releva
 
 Furthermore the details around how to compute the ingredients needed herein (e.g., headmodel, leadfield) are not further explained here. All of the necessary steps in head modeling are explained here, and source modeling [here](/example/source/sourcemodel_aligned2mni_atlas).
 
-We will start with loading a precomputed headmodel [here](https://download.fieldtriptoolbox.org/tutorial/connectivity_aef/hdm.mat). We will first construct a regular dipole grid using **[ft_prepare_sourcemodel](/reference/ft_prepare_sourcemodel)**. Subsequently we want to determine the grid locations corresponding to particular brain areas (parcels). For this step we will read an anatomical atlas using **[ft_read_atlas](/reference/fileio/ft_read_atlas)** and generate a binary mask with entries of ones indicating grid points corresponding to brain parcels using **[ft_volumelookup](/reference/ft_volumelookup)**. Finally, on the basis of the individual anatomy we will construct a source model that is inverse-warped to this atlas-based source model in mni space.
+We will start with loading a precomputed headmodel [here](https://download.fieldtriptoolbox.org/tutorial/connectivity_aef/hdm.mat). We will first construct a regular dipole grid using **[ft_prepare_sourcemodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_sourcemodel.m)**. Subsequently we want to determine the grid locations corresponding to particular brain areas (parcels). For this step we will read an anatomical atlas using **[ft_read_atlas](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_atlas.m)** and generate a binary mask with entries of ones indicating grid points corresponding to brain parcels using **[ft_volumelookup](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumelookup.m)**. Finally, on the basis of the individual anatomy we will construct a source model that is inverse-warped to this atlas-based source model in mni space.
 
 ##### Create template grid based on the standard head model
 
@@ -350,7 +350,7 @@ For this step the individual volume is required, which can be downloaded [here](
 
 ### Compute the leadfield
 
-We first create the leadfield using **[ft_prepare_leadfield](/reference/ft_prepare_leadfield)** using the individual head model from the previous step, the sensor array and the sourcemodel.
+We first create the leadfield using **[ft_prepare_leadfield](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_leadfield.m)** using the individual head model from the previous step, the sensor array and the sourcemodel.
 
     cfg                 = [];
     cfg.channel         = dataica.label; % ensure that rejected sensors are not present
@@ -360,7 +360,7 @@ We first create the leadfield using **[ft_prepare_leadfield](/reference/ft_prepa
     cfg.grid = sourcemodel;
     [grid] = ft_prepare_leadfield(cfg);
 
-We want to reconstruct the locations of the M100 component. In the present case this component is maximal around 50 to 180ms post stimulus onset. Therefore we segment the data around this interval using **[ft_redefinetrial](/reference/ft_redefinetrial)**. Furthermore we would contrast the source solution against a prestimulus baseline of equal length.
+We want to reconstruct the locations of the M100 component. In the present case this component is maximal around 50 to 180ms post stimulus onset. Therefore we segment the data around this interval using **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)**. Furthermore we would contrast the source solution against a prestimulus baseline of equal length.
 
     cfg = [];
     cfg.toilim = [-.18 -.05];
@@ -370,7 +370,7 @@ We want to reconstruct the locations of the M100 component. In the present case 
 
 ### Compute data covariance
 
-The spatial filters are computed on the basis of the covariance matrix obtained from the data. In the following step we compute this matrix for an interval accounting for the pre and post stimulus intervals of interest. For this we make a call to **[ft_timelockanalysis](/reference/ft_timelockanalysis)** with `cfg.covariance = 'yes'` and `cfg.covariancewindow = [xx yy]`. These configuration options will ensure the covariance matrix to be present in the output structure.
+The spatial filters are computed on the basis of the covariance matrix obtained from the data. In the following step we compute this matrix for an interval accounting for the pre and post stimulus intervals of interest. For this we make a call to **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)** with `cfg.covariance = 'yes'` and `cfg.covariancewindow = [xx yy]`. These configuration options will ensure the covariance matrix to be present in the output structure.
 
     cfg = [];
     cfg.covariance='yes';
@@ -382,7 +382,7 @@ The spatial filters are computed on the basis of the covariance matrix obtained 
     avgpre = ft_timelockanalysis(cfg,datapre);
     avgpst = ft_timelockanalysis(cfg,datapost);
 
-Now we make a first call to **[ft_sourceanalysis](/reference/ft_sourceanalysis)** in order to compute the spatial filters on the basis of the entire data and keep them in the output for a later use.
+Now we make a first call to **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)** in order to compute the spatial filters on the basis of the entire data and keep them in the output for a later use.
 
     cfg=[];
     cfg.method='lcmv';
@@ -411,7 +411,7 @@ Now we can subtract the two conditions, normalize by the power in the pre stimul
     cfg.operation = '((x1-x2)./x2)*100';
     S1bl=ft_math(cfg,sourcepstS1,sourcepreS1);
 
-The result is then interpolated on the template mri after the individual dipole locations are set back to be equal with the template_grid locations. This is done with **[ft_sourceinterpolate](/reference/ft_sourceinterpolate)**.
+The result is then interpolated on the template mri after the individual dipole locations are set back to be equal with the template_grid locations. This is done with **[ft_sourceinterpolate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceinterpolate.m)**.
 
     if isunix
       templatefile = '~fieldtrip/template/anatomy/single_subj_T1.nii';
@@ -426,7 +426,7 @@ The result is then interpolated on the template mri after the individual dipole 
     cfg.interpmethod = 'nearest';
     source_int  = ft_sourceinterpolate(cfg, S1bl, template_mri);
 
-Finally, we can plot the result using **[ft_sourceplot](/reference/ft_sourceplot)**.
+Finally, we can plot the result using **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**.
 
     cfg               = [];
     cfg.method        = 'ortho';
@@ -439,7 +439,7 @@ Finally, we can plot the result using **[ft_sourceplot](/reference/ft_sourceplot
 
 ### Plot the result in parceled brain space
 
-It is now possible to integrate the result over the brain parcels using the brain atlas and **[ft_sourceparcellate](/reference/ft_sourceparcellate)**. First, we load the template mri corresponding to the brain atlas located in the spm8/templates directory and interpolate the result on this template once more. Subsequently we call **[ft_sourceparcellate](/reference/ft_sourceparcellate)** with this sourceinterpolated structure and the brain atlas.
+It is now possible to integrate the result over the brain parcels using the brain atlas and **[ft_sourceparcellate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceparcellate.m)**. First, we load the template mri corresponding to the brain atlas located in the spm8/templates directory and interpolate the result on this template once more. Subsequently we call **[ft_sourceparcellate](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceparcellate.m)** with this sourceinterpolated structure and the brain atlas.
 
     templatefile = '~fieldtrip/external/spm8/templates/T1.nii';
     template_mri = ft_read_mri(templatefile);
@@ -620,7 +620,7 @@ We repeat the steps from above and plot the result in parceled brain space.
 
 {% include image src="/assets/img/tutorial/connectivity_aef/figure12.png" %}
 
-The two different thresholds (80% of maximum vs. permutation statistics) seem to convey slightly different results. While a predominant activation in the left heschl gyrus was observed as a maximal difference between pre and post stimulus interval, the statistical evaluation suggest right temporal activation together with distributed activity in prefrontal areas. At first this appears somewhat puzzling yet evaluating the spatial extend of the activity in the left heschl gyrus suggest a very focal circumscribed source likely involving very few voxels. On the other hand during the call to **[ft_sourcestatistics](/reference/ft_sourcestatistics)** we used a particular configuration for the clusterstatistics- 'maxsum'. Using this option only voxel clusters with largest summed activity are considered during the sampling of the distribution. The right temporal area is characterized by rather broad spatial homogeneity that leads to greater statistical sensitivity. Instead of 'maxsum' it is also possible to use 'max' values during the montercarlo sampling of the distribution. When we do so it becomes apparent that on the basis of the activity in the left heschl gyrus we can reject H0 too.
+The two different thresholds (80% of maximum vs. permutation statistics) seem to convey slightly different results. While a predominant activation in the left heschl gyrus was observed as a maximal difference between pre and post stimulus interval, the statistical evaluation suggest right temporal activation together with distributed activity in prefrontal areas. At first this appears somewhat puzzling yet evaluating the spatial extend of the activity in the left heschl gyrus suggest a very focal circumscribed source likely involving very few voxels. On the other hand during the call to **[ft_sourcestatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourcestatistics.m)** we used a particular configuration for the clusterstatistics- 'maxsum'. Using this option only voxel clusters with largest summed activity are considered during the sampling of the distribution. The right temporal area is characterized by rather broad spatial homogeneity that leads to greater statistical sensitivity. Instead of 'maxsum' it is also possible to use 'max' values during the montercarlo sampling of the distribution. When we do so it becomes apparent that on the basis of the activity in the left heschl gyrus we can reject H0 too.
 
 {% include image src="/assets/img/tutorial/connectivity_aef/figure13.png" width="800" %}
 
@@ -632,7 +632,7 @@ So far we have identified three potential "nodes" involved in the processing of 
 
 ### Reconstruct the time course of activity at a particular brain location
 
-Based on visual inspection of the data provided by the interactive navigation after the call to **[ft_sourceplot](/reference/ft_sourceplot)** we can determine the coordinates of the locations subject to further examination.
+Based on visual inspection of the data provided by the interactive navigation after the call to **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** we can determine the coordinates of the locations subject to further examination.
 
 Alternative approach is enabled due to the utilized parcellation strategy. We can derive the coordinates of all locations corresponding to a particular parcel, e.g., left heschl gyrus. In the following we will reduce the data to three locations: left and right heschl gyri and left Cingulum_Mid in the frontal cortex.
 
@@ -663,7 +663,7 @@ These steps can be repeated for all desired parcels. In the present case the ram
     x=find(ismember(atlas.tissuelabel,'Cingulum_Mid_L'));
     indxCML = find(stat_atlas.tissue==x);
 
-Next, we normalise the individual MRI to derive parameters allowing to convert the mni- coordinates of the desired parcels into individual coordinates. For this we use **[ft_warp_apply](/reference/utilities/ft_warp_apply)**.
+Next, we normalise the individual MRI to derive parameters allowing to convert the mni- coordinates of the desired parcels into individual coordinates. For this we use **[ft_warp_apply](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_warp_apply.m)**.
 
     template_grid=ft_convert_units(template_grid,'mm'); % ensure no unit mismatch
     norm=ft_volumenormalise([],mri);
@@ -763,7 +763,7 @@ Now we compute the source wave forms, plot and evaluate the result.
 
 One of various and equally valid methods of assessing connectivity is the concept of coherence. By using this metric we want to evaluate the presence of a temporal relationship between the nodes as a function of frequency. This can be done for the entire time interval of interest or by applying sliding window approach and represent the result as function of time and frequency. The latter is applied below.
 
-First, we use **[ft_freqanalysis](/reference/ft_freqanalysis)** much in the same way as demonstrated above. The only difference is that the phase information is kept in the output by the configuration option `cfg.output = 'powandcsd'`.
+First, we use **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** much in the same way as demonstrated above. The only difference is that the phase information is kept in the output by the configuration option `cfg.output = 'powandcsd'`.
 
     cfg         = [];
     cfg.method       = 'mtmconvol';
@@ -792,7 +792,7 @@ Now we can plot and evaluate the result of the power estimates essentially confi
 
 The slow frequency increases in energy are likely related to the evoked components in the data. In addition an increase in amplitude around 10-14Hz is also observed. In the next step we would like to evaluate to what extend this patterns represent a temporal relationship between the nodes.
 
-First we compute coherence using **[ft_connectivityanalysis](/reference/ft_connectivityanalysis)**.
+First we compute coherence using **[ft_connectivityanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_connectivityanalysis.m)**.
 
     cfg = [];
     cfg.method = 'coh';

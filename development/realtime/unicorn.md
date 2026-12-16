@@ -13,7 +13,7 @@ The Unicorn is available in a "Black" version, including head-mounted enclosure,
 This MATLAB implementation mainly serves the purpose to test and demonstrate whether the Bluetooth protocol can directly be used on other (non-Windows) computers and to decipher the data stream. This implementation is inefficient and unstable, hence we recommend not to use this for serious research.
 {% include markup/end %}
 
-The **[ft_realtime_unicornproxy](/reference/realtime/example/ft_realtime_unicornproxy)** function implements a native interface between the Bluetooth-connected Unicorn system and the [FieldTrip buffer](/development/realtime/buffer).
+The **[ft_realtime_unicornproxy](https://github.com/fieldtrip/fieldtrip/blob/master/realtime/example/ft_realtime_unicornproxy.m)** function implements a native interface between the Bluetooth-connected Unicorn system and the [FieldTrip buffer](/development/realtime/buffer).
 
 ## Alternative interfaces
 

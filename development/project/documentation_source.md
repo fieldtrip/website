@@ -26,7 +26,7 @@ The [Inverse source parameter estimates from EEG/MEG data](/development/module/i
 3.  distributed source modeling
     - minimum norm estimation with and without noise regularisation (MNE)
 
-The reference of the **[ft_sourceanalysis](/reference/ft_sourceanalysis)** function refers to the following method
+The reference of the **[ft_sourceanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceanalysis.m)** function refers to the following method
 
     cfg.method = 'lcmv'    linear constrained minimum variance beamformer
                  'sam'     synthetic aperture magnetometry
@@ -103,7 +103,7 @@ _This is under construction, but it is not really clear how this exactly relates
 
 FAQ: [What kind of volume conduction models are implemented?](/faq/source/datatype_headmodel)
 
-Reference: **[ft_prepare_headmodel](/reference/ft_prepare_headmodel)**
+Reference: **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**
 
 - The methods listed in the reference of ft_prepare_headmodel should be matched to the articles in [References to implemented methods](/references_methods).
 - The references to implemented methods can be probably extended.
@@ -161,7 +161,7 @@ Method
 
 - name in script of ft_prepare_headmodel: **slab_monopole**
 - article in References to implemented methods: **none**
-- lower-level function name: **[ft_headmodel_slab](/reference/forward/ft_headmodel_slab)**
+- lower-level function name: **[ft_headmodel_slab](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_slab.m)**
 - explanation in help of the lower-level function: yes
 - reference in help of the lower-level function: **none**
 
@@ -185,7 +185,7 @@ Method
 - name in help of ft_prepare_headmodel: **multispheres** FIXME rather not use multisphere because it is ambiguous
 - name in script of ft_prepare_headmodel: **localspheres**
 - article in References to implemented methods: yes (Huang et al., 1999) but is called: **multispheres**
-- lower-level function name: **[ft_headmodel_localspheres](/reference/forward/ft_headmodel_localspheres)**
+- lower-level function name: **[ft_headmodel_localspheres](https://github.com/fieldtrip/fieldtrip/blob/master/forward/ft_headmodel_localspheres.m)**
 - explanation in help of the lower-level function: yes
 - reference in help of the lower-level function: yes
 

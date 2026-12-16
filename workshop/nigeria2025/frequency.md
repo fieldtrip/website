@@ -15,10 +15,10 @@ We will start by looking at the baseline session from participant 22. As it is a
 
 In general the procedure consists of the following steps.
 
-- read the continuous data using **[ft_preprocessing](/reference/ft_preprocessing)**
-- segment the continuous data into short snippets using **[ft_redefinetrial](/reference/ft_redefinetrial)**
-- remove artifacts using **[ft_rejectartifact](/reference/ft_rejectartifact)**
-- compute the averaged power spectrum using **[ft_freqanalysis](/reference/ft_freqanalysis)**
+- read the continuous data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- segment the continuous data into short snippets using **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)**
+- remove artifacts using **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)**
+- compute the averaged power spectrum using **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)**
 
 ## Reading the continuous EEG data from disk
 
@@ -53,10 +53,10 @@ There are 90000 samples, which at 250 Hz sampling rate means that this data is 9
 
 ## Effect of the window length
 
-Taking the baseline sedation EEG data of participant 22, we will use **[ft_redefinetrial](/reference/ft_redefinetrial)** to cut shorter trials out of the continuous data. Specifically, we will cut the data into non-overlapping segments of various lengths (1 sec, 2 secs and 4 secs) and we will compute the **_power spectrum_** of all data segments and average them.
+Taking the baseline sedation EEG data of participant 22, we will use **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)** to cut shorter trials out of the continuous data. Specifically, we will cut the data into non-overlapping segments of various lengths (1 sec, 2 secs and 4 secs) and we will compute the **_power spectrum_** of all data segments and average them.
 
 {% include markup/yellow %}
-You can also use **[ft_redefinetrial](/reference/ft_redefinetrial)** to cut the data into timewindows with some overlap (e.g.. 50%). This corresponds to [Welsh's method](https://en.wikipedia.org/wiki/Welch%27s_method) for spectral estimation.
+You can also use **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)** to cut the data into timewindows with some overlap (e.g.. 50%). This corresponds to [Welsh's method](https://en.wikipedia.org/wiki/Welch%27s_method) for spectral estimation.
 {% include markup/end %}
 
     cfg = [];
@@ -70,7 +70,7 @@ You can also use **[ft_redefinetrial](/reference/ft_redefinetrial)** to cut the 
     cfg.length  = 4;
     base_rpt4    = ft_redefinetrial(cfg, base);
 
-Now we use **[ft_freqanalysis](/reference/ft_freqanalysis)** to compute the power spectra using a boxcar window.
+Now we use **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** to compute the power spectra using a boxcar window.
 
     cfg = [];
     cfg.output  = 'pow';
@@ -105,11 +105,11 @@ Can you explain why the amplitude of the power spectra decrease with an increase
 
 ## Effect of different tapers
 
-Finally, we will look at the effect of different tapers on the power estimates. To enhance the effects of the tapers, we will use the data chopped in windows of 4 seconds. So let us run again **[ft_freqanalysis](/reference/ft_freqanalysis)** but this time using different tapers: boxcar, Hanning and discrete prolate spheroidal sequences (DPSS, i.e., multitapers).
+Finally, we will look at the effect of different tapers on the power estimates. To enhance the effects of the tapers, we will use the data chopped in windows of 4 seconds. So let us run again **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** but this time using different tapers: boxcar, Hanning and discrete prolate spheroidal sequences (DPSS, i.e., multitapers).
 
 But before doing anything, let us recapitulate what multitapers are good for? Multitapers are typically used to achieve better control over the frequency smoothing. More tapers for a given time window will result in greater smoothing. High frequency smoothing is particularly advantageous when dealing with electrophysiological brain signals above 30 Hz. Oscillatory gamma activity (30-100 Hz) is quite broad band and thus analysis of such signals benefit from multitapering. For signals lower than 30 Hz it is recommend to use only a single taper, e.g., a Hanning taper as shown above. Beware that in the example below multitapers are used to analyze low frequencies, because there are no gamma band effects in this particular dataset.
 
-Spectral analysis with on multitapers is done with the function **[ft_freqanalysis](/reference/ft_freqanalysis)**. The function uses the time in which the data has been segmented during preprocessing. Prior to the Fourier transformations, the data are "tapered". A single taper can be applied (e.g. Hanning) or several orthogonal tapers might be used for each time window (e.g. DPSS). The power is calculated for each tapered data segment and then averaged over tapers. In the example below we already have the data segmented in windows of different sizes (1, 2, 4 seconds) and we can compute the power spectra using the following parameters:
+Spectral analysis with on multitapers is done with the function **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)**. The function uses the time in which the data has been segmented during preprocessing. Prior to the Fourier transformations, the data are "tapered". A single taper can be applied (e.g. Hanning) or several orthogonal tapers might be used for each time window (e.g. DPSS). The power is calculated for each tapered data segment and then averaged over tapers. In the example below we already have the data segmented in windows of different sizes (1, 2, 4 seconds) and we can compute the power spectra using the following parameters:
 
 The `cfg.foi` option determines the frequencies of interest, here from 1 Hz to 30 Hz in steps of 2 Hz. The step size could be decreased at the expense of computation time and redundancy.
 

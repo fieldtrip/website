@@ -29,7 +29,7 @@ It first starts off with the 2D layout of these channels. This 2D layout is basi
 
 {% include image src="/assets/img/example/neighbours/figure1.png" width="400" %}
 
-With **[ft_prepare_neighbours](/reference/ft_prepare_neighbours)** is possible to use a triangulation to find the neighbours. The initial triangulation is rather sparse, therefore the default is to also compress it along the horizontal and vertical and combine the three triangulations for determining the neighbours. This results in edges that cross each other.
+With **[ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m)** is possible to use a triangulation to find the neighbours. The initial triangulation is rather sparse, therefore the default is to also compress it along the horizontal and vertical and combine the three triangulations for determining the neighbours. This results in edges that cross each other.
 
     cfg = [];
     cfg.layout = layout;
@@ -145,7 +145,7 @@ If you rotate the 3D figure, you can see that O1 and O2 are considered neighbour
 
 Regardless of whether you start with an empty slate, or whether you use the layout or 3D channel positions to create an (initial) layout, you can use a combination of manual specification and plotting to make and to refine a layout. In general you want the layout to be symmetric, and you want it to have a relatively uniform number of neighbours per channel.
 
-You can use the **[printstruct](/reference/utilities/printstruct)** function to display the structure on screen and copy-and-paste it into your script, where you can make additional refinements.
+You can use the **[printstruct](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/printstruct.m)** function to display the structure on screen and copy-and-paste it into your script, where you can make additional refinements.
 
     printstruct('neighbours', neighbours8)
 
@@ -194,11 +194,11 @@ You can use the **[printstruct](/reference/utilities/printstruct)** function to 
 
 You can edit this structure to add and remove neighbours. Note that if you remove a neighbour from one channel, you probably also want to remove it the opposite way around. In general we would consider neighbours symmetric, i.e., if channel "A" is a neighbour of channel "B", channel "B" will also be the neighbour of "A".
 
-While editing this structure, you would repeatedly evaluate it in MATLAB to update the `neighbours` structure in memory and repeatedly use **[ft_neighbourplot](/reference/ft_neighbourplot)** to show the neighbours.
+While editing this structure, you would repeatedly evaluate it in MATLAB to update the `neighbours` structure in memory and repeatedly use **[ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m)** to show the neighbours.
 
 ## Neighbours using the graphical user interface
 
-With the `cfg.enableedit` option in **[ft_neighbourplot](/reference/ft_neighbourplot)** you can also click on one electrode and then another to graphically add or remove a neighbouring connection.
+With the `cfg.enableedit` option in **[ft_neighbourplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_neighbourplot.m)** you can also click on one electrode and then another to graphically add or remove a neighbouring connection.
 
     cfg = [];
     cfg.enableedit = 'yes';

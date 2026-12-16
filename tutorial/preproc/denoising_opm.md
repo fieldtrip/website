@@ -37,15 +37,15 @@ OPM sensors are extremely sensitive to magnetic fields, which makes them suscept
 
 All denoising techniques that we are going to explore in this tutorial are so-called spatial filtering techniques, which regress out a spatio(-temporal) model of the ambient magnetic field from the data. This model of the ambient magnetic field is obtained from signals of the same sensors as the ones that we want to denoise. As such this strategy has been used in SQUID-MEG analysis as well, specifically in data from Elekta/Neuromag systems. Practically, each sensor's MEG signal will be replaced by a weighted combination of all channels' data. The different flavours of denoising algorithms differ in the way that the spatial weights are computed.
 
-**Signal space projection (SSP)** is an established technique that uses a principal component analysis (PCA) based spatial decomposition of (typically) emptyroom data to remove components that have large variance. Using emptyroom data avoids actual brain signals to contaminate the noise model estimation process, but requires the sensors to be in a position - both within the MSR and in relation to one another - that is as similar as possible as during the actual recording(s) of interest. For SQUID-MEG this means that different SSP filters are needed for upright and supine measurements. For OPMs this be difficult to achieve in practice, even with a fixed helmet mount, when individual sensors are slightly moved inward in order to touch the scalp surface, or to move outward in order for the participant to move into and out of the helmet. Thus, alternatively, one may consider to use (parts of) the actual recording-of-interest for the estimation of the spatial projectors. Although these data will invariably contain relevant brain-related activity, if the ambient noise is a few orders of magnitude stronger than the brain signals, the signal space projectors may still sufficiently well capture the noise. In FieldTrip this algorithm is implemented in **[ft_denoise_ssp](/reference/ft_denoise_ssp)**.
+**Signal space projection (SSP)** is an established technique that uses a principal component analysis (PCA) based spatial decomposition of (typically) emptyroom data to remove components that have large variance. Using emptyroom data avoids actual brain signals to contaminate the noise model estimation process, but requires the sensors to be in a position - both within the MSR and in relation to one another - that is as similar as possible as during the actual recording(s) of interest. For SQUID-MEG this means that different SSP filters are needed for upright and supine measurements. For OPMs this be difficult to achieve in practice, even with a fixed helmet mount, when individual sensors are slightly moved inward in order to touch the scalp surface, or to move outward in order for the participant to move into and out of the helmet. Thus, alternatively, one may consider to use (parts of) the actual recording-of-interest for the estimation of the spatial projectors. Although these data will invariably contain relevant brain-related activity, if the ambient noise is a few orders of magnitude stronger than the brain signals, the signal space projectors may still sufficiently well capture the noise. In FieldTrip this algorithm is implemented in **[ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)**.
 
-**Harmonic field correction (HFC)** creates a model of the low spatial frequency components of the magnetic field distribution. This approach requires geometric information, the relative sensor positions, and is based on the underlying assumption that the low spatial frequency components originate from (ambient) sources that are located far away from the sensors. In FieldTrip this algorithm is implemented in **[ft_denoise_hfc](/reference/ft_denoise_hfc)**.
+**Harmonic field correction (HFC)** creates a model of the low spatial frequency components of the magnetic field distribution. This approach requires geometric information, the relative sensor positions, and is based on the underlying assumption that the low spatial frequency components originate from (ambient) sources that are located far away from the sensors. In FieldTrip this algorithm is implemented in **[ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)**.
 
-**Signal Space Separation (SSS)** is an established technique for cleaning Megin/Elekta/Neuromag data and also known as MaxFilter, but can theoretically be applied to other sensor configurations as well. The approach creates a spatial model, separating signal contributions originating from inside and outside the sensor-helmet, followed by an optional temporal regression step for further cleaning. It requires geometric information of the sensors. In FieldTrip this algorithm is implemented in **[ft_denoise_sss](/reference/ft_denoise_sss)**.
+**Signal Space Separation (SSS)** is an established technique for cleaning Megin/Elekta/Neuromag data and also known as MaxFilter, but can theoretically be applied to other sensor configurations as well. The approach creates a spatial model, separating signal contributions originating from inside and outside the sensor-helmet, followed by an optional temporal regression step for further cleaning. It requires geometric information of the sensors. In FieldTrip this algorithm is implemented in **[ft_denoise_sss](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_sss.m)**.
 
-**Adaptive multipole modeling (AMM)** is a variant of SSS, using slightly different heuristics, such as the basis functions for the model. It requires geometric information of the sensors. In FieldTrip this algorithm is implemented in **[ft_denoise_amm](/reference/ft_denoise_amm)**.
+**Adaptive multipole modeling (AMM)** is a variant of SSS, using slightly different heuristics, such as the basis functions for the model. It requires geometric information of the sensors. In FieldTrip this algorithm is implemented in **[ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)**.
 
-**Dual signal subspace projection (DSSP)** uses - just like SSS and AMM - a combination of a spatial model and temporal regression for cleaning. It requires geometric information of the sensors and a volume conduction model and brain source model for biophysical forward modeling. In FieldTrip this algorithm is implemented in **[ft_denoise_dssp](/reference/ft_denoise_dssp)**.
+**Dual signal subspace projection (DSSP)** uses - just like SSS and AMM - a combination of a spatial model and temporal regression for cleaning. It requires geometric information of the sensors and a volume conduction model and brain source model for biophysical forward modeling. In FieldTrip this algorithm is implemented in **[ft_denoise_dssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_dssp.m)**.
 
 Here, we will explore the effect of some of those strategies.
 
@@ -59,11 +59,11 @@ The data for this tutorial can be downloaded [here](https://download.fieldtripto
 
 The tutorial follows these steps:
 
-- Load and analyze emptyroom data to characterize the noise environment, using **[ft_preprocessing](/reference/ft_preprocessing)**, **[ft_freqanalysis](/reference/ft_freqanalysis)**, **[ft_componentanalysis](/reference/ft_componentanalysis)**, and **[ft_icabrowser](/reference/contrib/misc/ft_icabrowser)**.
-- Preprocess and explore the task data, using **[ft_preprocessing](/reference/ft_preprocessing)**, **[ft_timelockanalysis](/reference/ft_timelockanalysis)**, **[ft_multiplotER](/reference/ft_multiplotER)**.
-- Apply SSP denoising using emptyroom data and task data for comparison, using **[ft_denoise_ssp](/reference/ft_denoise_ssp)**, visualizing the results with **[ft_topoplotER](/reference/ft_topoplotER)**
-- Apply HFC denoising for environmental noise removal, using **[ft_denoise_hfc](/reference/ft_denoise_hfc)**
-- Apply AMM denoising for movement artifact correction, using **[ft_denoise_amm](/reference/ft_denoise_amm)**
+- Load and analyze emptyroom data to characterize the noise environment, using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)**, **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**, and **[ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)**.
+- Preprocess and explore the task data, using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**, **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)**.
+- Apply SSP denoising using emptyroom data and task data for comparison, using **[ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)**, visualizing the results with **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**
+- Apply HFC denoising for environmental noise removal, using **[ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)**
+- Apply AMM denoising for movement artifact correction, using **[ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)**
 
 ## Analyzing the emptyroom recording
 
@@ -79,7 +79,7 @@ cfg.dataset = dataset;
 data_er     = ft_preprocessing(cfg);
 ```
 
-The emptyroom data is loaded using **[ft_preprocessing](/reference/ft_preprocessing)** with default settings. This gives us a first look at the raw data structure.
+The emptyroom data is loaded using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** with default settings. This gives us a first look at the raw data structure.
 
 Next, we perform frequency analysis to examine the spectral characteristics of the noise:
 
@@ -100,7 +100,7 @@ subplot(121); plot(freq_er.freq, freq_er.powspctrm); xlim([0 80]);
 subplot(122); plot(freq_er.freq, freq_er.powspctrm); xlim([0 500]);
 ```
 
-Here we use **[ft_freqanalysis](/reference/ft_freqanalysis)** with multitaper frequency estimation and Hanning taper to compute the power spectrum. The **[ft_math](/reference/ft_math)** function applies a log10 transformation to make the spectral peaks more visible. The two subplots show the spectrum in different frequency ranges: 0-80 Hz (left) for the lower frequency range, mostly relevant for our neural signal analysis,  and the full  0-500 Hz (right).
+Here we use **[ft_freqanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** with multitaper frequency estimation and Hanning taper to compute the power spectrum. The **[ft_math](https://github.com/fieldtrip/fieldtrip/blob/master/ft_math.m)** function applies a log10 transformation to make the spectral peaks more visible. The two subplots show the spectrum in different frequency ranges: 0-80 Hz (left) for the lower frequency range, mostly relevant for our neural signal analysis,  and the full  0-500 Hz (right).
 
 {% include image src="/assets/img/tutorial/denoising_opm/emptyroom_spectrum1.png" width="500" %}
 
@@ -133,7 +133,7 @@ subplot(122); plot(freq_er.freq, freq_er.powspctrm); xlim([0 500]);
 
 {% include image src="/assets/img/tutorial/denoising_opm/emptyroom_spectrum2.png" width="500" %}
 
-The **[ft_redefinetrial](/reference/ft_redefinetrial)** function cuts the continuous data into 2-second segments, which helps reduce the memory requirements and improves the spectral estimation.
+The **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)** function cuts the continuous data into 2-second segments, which helps reduce the memory requirements and improves the spectral estimation.
 
 We can visualize the spatial distribution of noise across sensors using a butterfly plot:
 
@@ -145,7 +145,7 @@ cfg.viewmode  = 'butterfly';
 ft_multiplotER(cfg, freq_er);
 ```
 
-The **[ft_multiplotER](/reference/ft_multiplotER)** function with 'butterfly' viewmode shows all sensor traces overlaid, with the 'spatial' linecolor option coloring each sensor differently. This helps identify sensors with unusual noise patterns.
+The **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)** function with 'butterfly' viewmode shows all sensor traces overlaid, with the 'spatial' linecolor option coloring each sensor differently. This helps identify sensors with unusual noise patterns.
 
 {% include image src="/assets/img/tutorial/denoising_opm/emptyroom_spectrum3.png" width="500" %}
 
@@ -170,7 +170,7 @@ cfg.layout = 'fieldlinebeta2bz_helmet.mat';
 [rej, art] = ft_icabrowser(cfg, comp_er);
 ```
 
-The **[ft_componentanalysis](/reference/ft_componentanalysis)** function performs PCA on the emptyroom data. The **[ft_icabrowser](/reference/contrib/misc/ft_icabrowser)** function provides an interactive interface to visualize the components and identify noise-related topographies. This function is not in the 'core' FieldTrip folder, but has been contributed by external contributors.
+The **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)** function performs PCA on the emptyroom data. The **[ft_icabrowser](https://github.com/fieldtrip/fieldtrip/blob/master/contrib/misc/ft_icabrowser.m)** function provides an interactive interface to visualize the components and identify noise-related topographies. This function is not in the 'core' FieldTrip folder, but has been contributed by external contributors.
 
 {% include image src="/assets/img/tutorial/denoising_opm/emptyroom_pca1.png" width="500" %}
 
@@ -213,7 +213,7 @@ cfg.layout = 'fieldlinebeta2bz_helmet.mat';
 
 {% include image src="/assets/img/tutorial/denoising_opm/emptyroom_pca2.png" width="500" %}
 
-Here we applied a bandpass filter (1-80 Hz) and a bandstop filter (58-62 Hz) to remove line noise using **[ft_preprocessing](/reference/ft_preprocessing)**. 
+Here we applied a bandpass filter (1-80 Hz) and a bandstop filter (58-62 Hz) to remove line noise using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**. 
 
 #### Exercise
 
@@ -248,7 +248,7 @@ cfg.channel = data_er.label;
 data = ft_preprocessing(cfg);
 ```
 
-We use **[ft_definetrial](/reference/ft_definetrial)** to segment the continuous data into trials based on 'stim_onset' events, with 0.1 seconds pre-stimulus and 0.5 seconds post-stimulus. The preprocessing includes the same bandpass and bandstop filters as before, plus baseline correction.
+We use **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** to segment the continuous data into trials based on 'stim_onset' events, with 0.1 seconds pre-stimulus and 0.5 seconds post-stimulus. The preprocessing includes the same bandpass and bandstop filters as before, plus baseline correction.
 
 Next, we compute the event-related fields (ERFs) by averaging across trials:
 
@@ -264,7 +264,7 @@ cfg.viewmode = 'butterfly';
 ft_multiplotER(cfg, tlck);
 ```
 
-The **[ft_timelockanalysis](/reference/ft_timelockanalysis)** function computes the average ERF across trials, and we visualize it with **[ft_multiplotER](/reference/ft_multiplotER)** in butterfly mode.
+The **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)** function computes the average ERF across trials, and we visualize it with **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)** in butterfly mode.
 
 {% include image src="/assets/img/tutorial/denoising_opm/erf_nodenoise.png" width="500" %}
 
@@ -278,7 +278,7 @@ Clearly, this looks very much like the topography of one of the principal compon
 
 Here, we may observe - albeit faintly - a dipolar visual evoked field pattern with right hemispheric dominance.
 
-Another way of evaluating the quality of the ERF, is to express the single trial data at each time point as a T-statistic against 0. One way to do this would be to use **[ft_timelockstatistics](/reference/ft_timelockstatistics)** using single trial data in the input. 
+Another way of evaluating the quality of the ERF, is to express the single trial data at each time point as a T-statistic against 0. One way to do this would be to use **[ft_timelockstatistics](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockstatistics.m)** using single trial data in the input. 
 
 ```matlab
 cfg            = [];
@@ -323,7 +323,7 @@ data_ssp1 = ft_denoise_ssp(cfg, data, data);    % use the data itself for the ss
 data_ssp2 = ft_denoise_ssp(cfg, data, data_er); % use the emptyroom data for the ssp estimation
 ```
 
-The **[ft_denoise_ssp](/reference/ft_denoise_ssp)** function applies SSP denoising. In the first call, we use the task data itself as both the data to be cleaned and the reference for estimating the noise components. In the second call, we use the emptyroom data as the reference for noise estimation. 
+The **[ft_denoise_ssp](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_ssp.m)** function applies SSP denoising. In the first call, we use the task data itself as both the data to be cleaned and the reference for estimating the noise components. In the second call, we use the emptyroom data as the reference for noise estimation. 
 
 Now we can compare the result of the two different ways of cleaning by computing the ERF and displaying the results together
 
@@ -399,7 +399,7 @@ cfg.order = 2;
 data_hfc = ft_denoise_hfc(cfg, data);
 ```
 
-The **[ft_denoise_hfc](/reference/ft_denoise_hfc)** function applies HFC denoising with a specified order (here, order 2). The order determines the complexity of the harmonic model used to represent the environmental noise.
+The **[ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)** function applies HFC denoising with a specified order (here, order 2). The order determines the complexity of the harmonic model used to represent the environmental noise.
 
 {% include markup/yellow %}
 HFC is particularly effective for removing spatially smooth environmental noise that affects all sensors. The order parameter controls the number of spherical harmonic functions used to model the noise. Higher orders can capture more complex noise patterns but may also remove neural signal.
@@ -416,7 +416,7 @@ cfg.amm.thr = 1-1e-8;
 data_amm = ft_denoise_amm(cfg, data);
 ```
 
-The **[ft_denoise_amm](/reference/ft_denoise_amm)** function applies AMM with a threshold parameter that determines the correlation cutoff used to define noise components in the temporal filtering step. The lower this value, the more (potentially neural) signal will be removed. 
+The **[ft_denoise_amm](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_amm.m)** function applies AMM with a threshold parameter that determines the correlation cutoff used to define noise components in the temporal filtering step. The lower this value, the more (potentially neural) signal will be removed. 
 
 #### Exercise
 

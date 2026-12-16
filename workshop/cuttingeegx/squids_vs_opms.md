@@ -35,27 +35,27 @@ The dataset can be downloaded from our [download server](https://download.fieldt
 
 In this tutorial for the SQUIDs we will take the following steps:
 
-- Define trials and read the data using **[ft_definetrial](/reference/ft_definetrial)** and **[ft_preprocessing](/reference/ft_preprocessing)**
-- Removing artifacts using **[ft_rejectvisual](/reference/ft_rejectvisual)**
-- Compute the averaged ERFs using **[ft_timelockanalysis](/reference/ft_timelockanalysis)**
-- Visualize the results for all the channels with **[ft_multiplotER](/reference/ft_multiplotER)**
-- Plot the 2D sensor topography for a specified latency with **[ft_topoplotER](/reference/ft_topoplotER)**
-- Coregister MRI with SQUIDs using HPI coils and the Polhemus headshape with **[ft_volumerealign](/reference/ft_volumerealign)**
-- Plot the 3D sensor topography for a specified latency with **[ft_plot_topo3d](/reference/plotting/ft_plot_topo3d)**
+- Define trials and read the data using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- Removing artifacts using **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**
+- Compute the averaged ERFs using **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**
+- Visualize the results for all the channels with **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)**
+- Plot the 2D sensor topography for a specified latency with **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**
+- Coregister MRI with SQUIDs using HPI coils and the Polhemus headshape with **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)**
+- Plot the 3D sensor topography for a specified latency with **[ft_plot_topo3d](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_topo3d.m)**
 
 For the OPMs we will take the following steps:
 
-- Define trials and read the data using **[ft_definetrial](/reference/ft_definetrial)** and **[ft_preprocessing](/reference/ft_preprocessing)**
-- Removing artifacts using **[ft_denoise_hfc](/reference/ft_denoise_hfc)** and **[ft_rejectvisual](/reference/ft_rejectvisual)**
-- Compute the averaged ERFs using **[ft_timelockanalysis](/reference/ft_timelockanalysis)**
+- Define trials and read the data using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** and **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- Removing artifacts using **[ft_denoise_hfc](https://github.com/fieldtrip/fieldtrip/blob/master/ft_denoise_hfc.m)** and **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**
+- Compute the averaged ERFs using **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**
 - Renaming duplicate channels
-- Append the data over the six runs using **[ft_appendtimelock](/reference/ft_appendtimelock)**
+- Append the data over the six runs using **[ft_appendtimelock](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendtimelock.m)**
 - Add NaNs to the missing channels
-- Visualize the results for all the channels with **[ft_multiplotER](/reference/ft_multiplotER)**
-- Plot the 2D sensor topography for a specified latency with **[ft_topoplotER](/reference/ft_topoplotER)**
-- Coregister MRI with OPMs using an optical 3D scanner. For this several functions are used: **[ft_volumerealign](/reference/ft_volumerealign)**, **[ft_read_headshape](/reference/fileio/ft_read_headshape)**, **[ft_meshrealign](/reference/ft_meshrealign)**, **[ft_defacemesh](/reference/ft_defacemesh)**, and **[ft_transform_geometry](/reference/utilities/ft_transform_geometry)**.
-- Append sensors from the six runs using **[ft_appendsens](/reference/ft_appendsens)**
-- Plot the 3D sensor topography for a specified latency with **[ft_plot_topo3d](/reference/plotting/ft_plot_topo3d)**
+- Visualize the results for all the channels with **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)**
+- Plot the 2D sensor topography for a specified latency with **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**
+- Coregister MRI with OPMs using an optical 3D scanner. For this several functions are used: **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)**, **[ft_read_headshape](https://github.com/fieldtrip/fieldtrip/blob/master/fileio/ft_read_headshape.m)**, **[ft_meshrealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_meshrealign.m)**, **[ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m)**, and **[ft_transform_geometry](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_transform_geometry.m)**.
+- Append sensors from the six runs using **[ft_appendsens](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appendsens.m)**
+- Plot the 3D sensor topography for a specified latency with **[ft_plot_topo3d](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_topo3d.m)**
 
 {% include image src="/assets/img/workshop/cuttingeegx/flow_chart.png" width="800" height="1000" %}
 
@@ -85,7 +85,7 @@ data_squid         = ft_preprocessing(cfg);
 save data_squid data_squid
 ```
 
-The summary method in **[ft_rejectvisual](/reference/ft_rejectvisual)** allows to manually remove trials and/or channels that have high variance.
+The summary method in **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** allows to manually remove trials and/or channels that have high variance.
 
 ```
 %% Removing artifacts manually
@@ -132,7 +132,7 @@ ft_multiplotER(cfg, avg_squid); % use interactively
 Interactive mode: Explore the event-related potential by dragging boxes around (groups of) sensors and time points in the ‘multiplot’ and the resulting ‘singleplots’ and ‘topoplots’. Can you find the time window that the dipolar activity at the right primary somatosensory area appears?
 {% include markup/end %}
 
-We can also plot this dipolar pattern with **[ft_topoplotER](/reference/ft_topoplotER)**.
+We can also plot this dipolar pattern with **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)**.
 
 ```
 %% Plotting the topography
@@ -287,7 +287,7 @@ append_opm     = rmfield(append_opm, 'trial');
 save append_opm append_opm
 ```
 
-There are some missing sensors. To avoid interpolation or extrapolation artifacts in the topography, we can add NaNs for the missing sensors and then tell to **[ft_topoplotER](/reference/ft_topoplotER)** to exclude those using the ```'cfg.interpolatenan = no'``` option.
+There are some missing sensors. To avoid interpolation or extrapolation artifacts in the topography, we can add NaNs for the missing sensors and then tell to **[ft_topoplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_topoplotER.m)** to exclude those using the ```'cfg.interpolatenan = no'``` option.
 
 ```
 %% Add NaNs to the missing channels
@@ -376,7 +376,7 @@ save shape shape
 
 To understand coregistration, you first need to know what [coordinate systems](/faq/source/coordsys) are. Coregistration is about aligning data that is initially expressed in different coordinate systems into a single coordinate system.
 
-Start by plotting the MRI, SQUID sensors, and Polhemus headshape to see in which coordinate systems these are expressed. You can use **[ft_determine_coordsys](/reference/utilities/ft_determine_coordsys)** for that.
+Start by plotting the MRI, SQUID sensors, and Polhemus headshape to see in which coordinate systems these are expressed. You can use **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)** for that.
 
 {% include markup/end %}
 
@@ -419,7 +419,7 @@ ft_volumerealign(cfg, mri_realigned2);
 save mri_realigned2 mri_realigned2
 ```
 
-Let's plot the sensor topography in 3D using **[ft_plot_topo3d](/reference/plotting/ft_plot_topo3d)**. This will help us visualize where the sensors are positioned relative to the head. To make this clearer, we'll also display the scalp and brain surfaces.
+Let's plot the sensor topography in 3D using **[ft_plot_topo3d](https://github.com/fieldtrip/fieldtrip/blob/master/plotting/ft_plot_topo3d.m)**. This will help us visualize where the sensors are positioned relative to the head. To make this clearer, we'll also display the scalp and brain surfaces.
 
 First, we'll prepare the surface mesh of the scalp and brain:
 
@@ -521,7 +521,7 @@ light
 save scan_aligned scan_aligned
 ```
 
-We remove irrelevant parts such as the body and cables. We use the **[ft_defacemesh](/reference/ft_defacemesh)** function with a bounding box to keep only the desired head area.
+We remove irrelevant parts such as the body and cables. We use the **[ft_defacemesh](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacemesh.m)** function with a bounding box to keep only the desired head area.
 
 ```
 %% Remove Body and Cables

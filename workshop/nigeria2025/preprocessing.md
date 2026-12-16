@@ -5,7 +5,7 @@ tags: [eeg, brainvision, preprocessing, eeg-language, nigeria2025]
 
 ## Introduction
 
-Preprocessing of MEG or EEG data refers to reading the data into memory, segmenting the data around interesting events such as triggers, temporal filtering, and optionally rereferencing in the case of EEG. The **[ft_preprocessing](/reference/ft_preprocessing)** function takes care of all these steps, i.e., it reads the data and applies the preprocessing options. Furthermore, preprocessing involves the detection and removal of artifacts, for which FieldTrip offers a number of visual and semiautomatic methods.
+Preprocessing of MEG or EEG data refers to reading the data into memory, segmenting the data around interesting events such as triggers, temporal filtering, and optionally rereferencing in the case of EEG. The **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** function takes care of all these steps, i.e., it reads the data and applies the preprocessing options. Furthermore, preprocessing involves the detection and removal of artifacts, for which FieldTrip offers a number of visual and semiautomatic methods.
 
 There is not a single preprocessing pipeline that will be optimal for all EEG datasets, as the preprocessing steps that you will take and the order of those steps depends on the experimental design and your preferences for exploring the data and identifying and dealing with the artifacts.
 
@@ -21,33 +21,33 @@ The [eeg-language](/tutorial/eeg_language) dataset was acquired by Irina Siminov
 
 We will first explore the data to understand how it is structured. The following steps are taken to read the data, and the header details and events.
 
-- read the continuous data using **[ft_preprocessing](/reference/ft_preprocessing)**
-- visualize the continuous data using **[ft_databrowser](/reference/ft_databrowser)**
+- read the continuous data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- visualize the continuous data using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**
 - read the continuous data using low-level functions and plot all stimulus events
-- determine the trials based on the triggers using **[ft_definetrial](/reference/ft_definetrial)**
-- read the segmented data using **[ft_preprocessing](/reference/ft_preprocessing)**
-- average the trials to get the event-related potential using **[ft_timelockanalysis](/reference/ft_timelockanalysis)**
+- determine the trials based on the triggers using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**
+- read the segmented data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- average the trials to get the event-related potential using **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**
 
 Subsequently, we will demonstrate a more elaborate preprocessing pipeline, both using the approach of continuous and of trial-based processing. We will start with the based approach, segmenting the data prior to filtering and artifact detection.
 
-- determine the trials based on the triggers using **[ft_definetrial](/reference/ft_definetrial)**
-- read the segmented data using **[ft_preprocessing](/reference/ft_preprocessing)** and apply some filters
-- identify and remove artifacts using **[ft_rejectvisual](/reference/ft_rejectvisual)**
-- average the trials to get the event-related potential using **[ft_timelockanalysis](/reference/ft_timelockanalysis)**
+- determine the trials based on the triggers using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**
+- read the segmented data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** and apply some filters
+- identify and remove artifacts using **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**
+- average the trials to get the event-related potential using **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)**
 
 Subsequently, we will show the continuous approach where we do the filtering and artifact removal on the continuous data prior to segmenting and averaging.
 
-- read the continuous data using **[ft_preprocessing](/reference/ft_preprocessing)** and apply some filters
-- identify artifacts using **[ft_databrowser](/reference/ft_databrowser)**
-- remove artifacts from the continuous data using **[ft_rejectartifact](/reference/ft_rejectartifact)**
-- determine the trials based on the triggers using **[ft_definetrial](/reference/ft_definetrial)**
-- segment the trials from the semi-continuous data using **[ft_redefinetrial](/reference/ft_redefinetrial)**
+- read the continuous data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** and apply some filters
+- identify artifacts using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**
+- remove artifacts from the continuous data using **[ft_rejectartifact](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectartifact.m)**
+- determine the trials based on the triggers using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**
+- segment the trials from the semi-continuous data using **[ft_redefinetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_redefinetrial.m)**
 
 Finally, we will look at re-referencing of the EEG data and of the electrodes around the eyes to construct the EOG channels.
 
-- compute the linked-mastoid referenced EEG data using **[ft_preprocessing](/reference/ft_preprocessing)**
-- compute the horizontal and vertical bipolar EOG derivations using **[ft_preprocessing](/reference/ft_preprocessing)**
-- combine the rereferenced EEG and the EOG into a single data representation using **[ft_appenddata](/reference/ft_appenddata)**
+- compute the linked-mastoid referenced EEG data using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- compute the horizontal and vertical bipolar EOG derivations using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**
+- combine the rereferenced EEG and the EOG into a single data representation using **[ft_appenddata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_appenddata.m)**
 
 ## Exploring the EEG data structure
 
@@ -65,7 +65,7 @@ This results in a MATLAB structure that has the EEG data and some descriptive fi
 
     disp(data)
 
-The output of **[ft_preprocessing](/reference/ft_preprocessing)** always represents the data in "trials", even if it is continuous. The data now consists of one very long trial.
+The output of **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** always represents the data in "trials", even if it is continuous. The data now consists of one very long trial.
 
     disp(data.trial)
 
@@ -123,7 +123,7 @@ To plot 15 seconds of data elsewhere in the data matrix, for example after one m
 
 The databrowser can also be used to look at your raw or preprocessed data and annotate time windows in which specific events happen. Originally designed to identify sleep spindles, it's current main purpose is to do quality checks and visual artifact detection.
 
-The databrowser supports three viewmodes: butterfly, vertical or component. In 'butterfly' viewmode, all signal traces will be plotted on top of each other, in 'vertical' viewmode, the traces will be below each other. The 'component' viewmode is to be used for data that is decomposed into independent components, see **[ft_componentanalysis](/reference/ft_componentanalysis)**. Components will be plotted as in the vertical viewmode, but including the coponent topography to the left of the time trace. As an alternative to these three viewmodes, if you provide a cfg.layout, then the function will try to plot your data according to the sensor positions specified in the layout.
+The databrowser supports three viewmodes: butterfly, vertical or component. In 'butterfly' viewmode, all signal traces will be plotted on top of each other, in 'vertical' viewmode, the traces will be below each other. The 'component' viewmode is to be used for data that is decomposed into independent components, see **[ft_componentanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_componentanalysis.m)**. Components will be plotted as in the vertical viewmode, but including the coponent topography to the left of the time trace. As an alternative to these three viewmodes, if you provide a cfg.layout, then the function will try to plot your data according to the sensor positions specified in the layout.
 
 When the databrowser opens, you will see buttons to navigate along the bottom of the screen and buttons for artifact annotation to the right. Note that also artifacts that were marked with the automatic artifact detection methods will be displayed here, see the [automatic artifact rejection tutorial](/tutorial/preproc/automatic_artifact_rejection). You can click on one of the artifact types, drag over a timewindow to select the start and the end of the artifact and then double click into the selected area to mark this artifact. To remove such an artifact, simply repeat the same procedure.
 
@@ -177,7 +177,7 @@ To look at event-related potentials we need to cut the data into segments around
 - according to a specific trigger or marker that is present in the data
 - according to your own criteria when you write your own trial function, e.g., for conditional trigger sequences, or by detecting the onset of movement in an EMG channel
 
-Both depend on **[ft_definetrial](/reference/ft_definetrial)**. The output of **[ft_definetrial](/reference/ft_definetrial)** is a configuration structure containing the field `cfg.trl`. This is a matrix representing the relevant parts of the raw datafile which are to be selected for further processing. Each row in the `trl` matrix represents a single epoch-of-interest, and the `trl` matrix has 3 or more columns. The first column defines (in samples) the beginpoint of each epoch with respect to how the data are stored in the raw datafile. The second column defines (in samples) the endpoint of each epoch, and the third column specifies the offset (in samples) of the first sample within each epoch with respect to timepoint 0 within that epoch. The subsequent columns can be used to keep information about each trial.
+Both depend on **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)**. The output of **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** is a configuration structure containing the field `cfg.trl`. This is a matrix representing the relevant parts of the raw datafile which are to be selected for further processing. Each row in the `trl` matrix represents a single epoch-of-interest, and the `trl` matrix has 3 or more columns. The first column defines (in samples) the beginpoint of each epoch with respect to how the data are stored in the raw datafile. The second column defines (in samples) the endpoint of each epoch, and the third column specifies the offset (in samples) of the first sample within each epoch with respect to timepoint 0 within that epoch. The subsequent columns can be used to keep information about each trial.
 
 If you do not specify your own trial function, the 4th column will by default contain the trigger or marker value. When you use your own trial function, you can add any number of extra columns to the `trl` matrix. These will be added to the data in the `.trialinfo` field. This is very handy if you want to add information of e.g., response-buttons, response-times, etc., to each trial. As you will see, we will use this functionality to preprocess both the different stimuli together, and then separating them later for averaging.
 
@@ -220,7 +220,7 @@ Now that we know about the structure and values of the events, we can go back to
 
 Following ft_definetrial, the output configuration structure has the additional field `cfg.trl` which represents the beginsample, the endsample and the offset (the amount of samples that the trial is shifted relative to the trigger). See the help of ft_definetrial for more details.
 
-Using the updated configuration structure, we can call **[ft_preprocessing](/reference/ft_preprocessing)** to read only the segments of interest.
+Using the updated configuration structure, we can call **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** to read only the segments of interest.
 
     data_S123 = ft_preprocessing(cfg);
 
@@ -252,7 +252,7 @@ Now that we have the trials of this one condition we can compute the event-relat
     cfg = [];
     erp_S123 = ft_timelockanalysis(cfg, data_S123);
 
-The **[ft_timelockanalysis](/reference/ft_timelockanalysis)** function results in a MATLAB structure that is similar to the one from **[ft_preprocessing](/reference/ft_preprocessing)**, but now there is only one matrix that contains the EEG data averaged over trials. We can again use the standard MATLAB plotting function.
+The **[ft_timelockanalysis](https://github.com/fieldtrip/fieldtrip/blob/master/ft_timelockanalysis.m)** function results in a MATLAB structure that is similar to the one from **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**, but now there is only one matrix that contains the EEG data averaged over trials. We can again use the standard MATLAB plotting function.
 
     figure
     plot(erp_S123.time, erp_S123.avg);
@@ -351,11 +351,11 @@ The baseline correction of the trials on basis of the time window prior to the t
     cfg.baselinewindow = [-0.5 0]; % 500 ms prior to the trigger
     data_S123_segmented = ft_preprocessing(cfg, data_S123_segmented);
 
-We can call **[ft_preprocessing](/reference/ft_preprocessing)** as many times in succession as we like, and the order of many of the preprocessing options can be swapped around without affecting the final result.
+We can call **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)** as many times in succession as we like, and the order of many of the preprocessing options can be swapped around without affecting the final result.
 
 ### Removing artifacts in continuous data
 
-We cannot directly use **[ft_rejectvisual](/reference/ft_rejectvisual)** to detect artifacts in the continuous data, since **[ft_rejectvisual](/reference/ft_rejectvisual)** works trial-by-trial. But we can use **[ft_databrowser](/reference/ft_databrowser)** to mark sections of the data with artifacts.
+We cannot directly use **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** to detect artifacts in the continuous data, since **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** works trial-by-trial. But we can use **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** to mark sections of the data with artifacts.
 
     cfg = [];
     cfg.blocksize = 15;
@@ -397,7 +397,7 @@ The cleaned data now consists of a few segments, since the parts with the artifa
     cfg.artfctdef.visual.artifact = artifact;
     data_S123_clean_trials = ft_rejectartifact(cfg, data_S123_clean_nantrials);
 
-The resulting trials can be visualized with **[ft_databrowser](/reference/ft_databrowser)**, and averaged to get the ERP.
+The resulting trials can be visualized with **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**, and averaged to get the ERP.
 
     cfg = [];
     ft_databrowser(cfg, data_S123_clean_trials);
@@ -410,7 +410,7 @@ The resulting trials can be visualized with **[ft_databrowser](/reference/ft_dat
 
 ### Using the summary mode on continuous data
 
-A work-around for using **[ft_rejectvisual](/reference/ft_rejectvisual)** on continuous data is to read the continuous data, to segment it into non-overlapping one-second trials using ft_redefinetrial, and to use those to detect artifacts. After the affected one-second segments have been removed, you can "glue" the data back together in longer semi-continuous segments with ft_redefinetrial, or you can use ft_definetrial and ft_redefinetrial to cut out the trials of interest.
+A work-around for using **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** on continuous data is to read the continuous data, to segment it into non-overlapping one-second trials using ft_redefinetrial, and to use those to detect artifacts. After the affected one-second segments have been removed, you can "glue" the data back together in longer semi-continuous segments with ft_redefinetrial, or you can use ft_definetrial and ft_redefinetrial to cut out the trials of interest.
 
 We start again with the continuous data.
 
@@ -427,7 +427,7 @@ We cut it into one-second segments.
     cfg.overlap = 0;
     data_S123_1sec = ft_redefinetrial(cfg, data_S123_continuous);
 
-With the summary mode of **[ft_rejectvisual](/reference/ft_rejectvisual)** we can very quickly identify the parts of the data that are noisy since the participant had a break.
+With the summary mode of **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** we can very quickly identify the parts of the data that are noisy since the participant had a break.
 
     cfg = [];
     cfg.method = 'summary';
@@ -486,7 +486,7 @@ The resulting channel 51 in this representation of the data is now referenced to
     plot(data_eogh.time{1}, data_eogh.trial{1}(2,:),'g');
     legend({'51' '60'});
 
-For convenience we rename channel 60 into EOGH and use the **[ft_selectdata](/reference/ft_selectdata)** function to select the horizontal EOG channel and discard the channel 51 that is now zero.
+For convenience we rename channel 60 into EOGH and use the **[ft_selectdata](https://github.com/fieldtrip/fieldtrip/blob/master/ft_selectdata.m)** function to select the horizontal EOG channel and discard the channel 51 that is now zero.
 
     data_eogh.label{2} = 'EOGH';
 
@@ -514,7 +514,7 @@ Now that we have the EEG data rereferenced to linked mastoids, and the horizonta
     cfg = [];
     data_all = ft_appenddata(cfg, data_eeg, data_eogh, data_eogv);
 
-If we now use **[ft_databrowser](/reference/ft_databrowser)** or **[ft_rejectvisual](/reference/ft_rejectvisual)**, it is easier to zoom in on the eye channels and to remove the trials or data segments where the participant blinked or looked away from the center of the screen.
+If we now use **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)** or **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)**, it is easier to zoom in on the eye channels and to remove the trials or data segments where the participant blinked or looked away from the center of the screen.
 
 {% include markup/yellow %}
 Now that you know how to compute the linked-mastoids EEG data, and the bipolar EOGH and EOGV, you could go back in your preprocessing script and use the EOG channels to speed up the detection of trials in which the participant blinked or looked away from the stimulus on screen.
