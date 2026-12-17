@@ -1,0 +1,37 @@
+articleids:
+- idtype: pmid
+  value: '43161330'
+- idtype: pmcid
+  value: PMC13852260
+- idtype: doi
+  value: 10.1038/s44271-026-00519-3
+- idtype: pii
+  value: 10.1038/s44271-026-00519-3
+authors:
+- authtype: Author
+  name: Fleischmann R
+- authtype: Author
+  name: Meijer D
+- authtype: Author
+  name: Bayram B
+- authtype: Author
+  name: Pellegrini V
+- authtype: Author
+  name: Pomper U
+- authtype: Author
+  name: Spierings M
+- authtype: Author
+  name: Baumgartner R
+epubdate: 2026 Aug 25
+fulljournalname: Communications psychology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/11
+printpubdate: ''
+pubdate: 2026 Aug 25
+sortdate: 2026/08/25 00:00
+source: Commun Psychol
+title: Pupil dilation indicates arousal-related mediation of perceptual belief updating
+  across auditory domains.
+uid: '13852260'
+volume: '4'

@@ -1,0 +1,33 @@
+articleids:
+- idtype: pmid
+  value: '43161386'
+- idtype: pmcid
+  value: PMC13852279
+- idtype: doi
+  value: 10.1038/s42003-026-10852-2
+- idtype: pii
+  value: 10.1038/s42003-026-10852-2
+authors:
+- authtype: Author
+  name: Klaassen FH
+- authtype: Author
+  name: Bramson B
+- authtype: Author
+  name: Schoffelen JM
+- authtype: Author
+  name: de Voogd LD
+- authtype: Author
+  name: Roelofs K
+epubdate: 2026 Aug 31
+fulljournalname: Communications biology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/11
+printpubdate: ''
+pubdate: 2026 Aug 31
+sortdate: 2026/08/31 00:00
+source: Commun Biol
+title: Defensive cardiac states sharpen neural value representations during decision
+  making.
+uid: '13852279'
+volume: '9'

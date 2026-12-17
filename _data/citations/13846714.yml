@@ -1,0 +1,47 @@
+articleids:
+- idtype: pmid
+  value: '41920885'
+- idtype: pmcid
+  value: PMC13846714
+- idtype: doi
+  value: 10.1093/brain/awag118
+- idtype: pii
+  value: '8571341'
+authors:
+- authtype: Author
+  name: Loehrer PA
+- authtype: Author
+  name: Yassine S
+- authtype: Author
+  name: Weber I
+- authtype: Author
+  name: Sanner V
+- authtype: Author
+  name: He S
+- authtype: Author
+  name: Pogosyan A
+- authtype: Author
+  name: Chen L
+- authtype: Author
+  name: Witt L
+- authtype: Author
+  name: Fink GR
+- authtype: Author
+  name: Pedrosa DJ
+- authtype: Author
+  name: Timmermann L
+- authtype: Author
+  name: Tan H
+epubdate: ''
+fulljournalname: 'Brain : a journal of neurology'
+issue: '12'
+pages: 4305-4318
+pmclivedate: 2026/12/09
+printpubdate: 2026 Dec 8
+pubdate: 2026 Dec 8
+sortdate: 2026/12/08 00:00
+source: Brain
+title: Frequency-specific and spatiotemporal dynamics of β-γ phase-amplitude coupling
+  in Parkinson's disease.
+uid: '13846714'
+volume: '149'

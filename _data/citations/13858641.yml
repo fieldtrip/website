@@ -1,0 +1,45 @@
+articleids:
+- idtype: pmid
+  value: '43170514'
+- idtype: pmcid
+  value: PMC13858641
+- idtype: doi
+  value: 10.1111/ejn.70783
+- idtype: pii
+  value: e70783
+authors:
+- authtype: Author
+  name: Pande SR
+- authtype: Author
+  name: Liu Z
+- authtype: Author
+  name: Law KB
+- authtype: Author
+  name: Azhar MZB
+- authtype: Author
+  name: Huang H
+- authtype: Author
+  name: Czapla V
+- authtype: Author
+  name: Moffa AH
+- authtype: Author
+  name: Martin D
+- authtype: Author
+  name: Loo C
+- authtype: Author
+  name: Boonstra TW
+- authtype: Author
+  name: Nikolin S
+epubdate: ''
+fulljournalname: The European journal of neuroscience
+issue: '11'
+pages: ''
+pmclivedate: 2026/12/12
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/01 00:00
+source: Eur J Neurosci
+title: No Evidence of Frontoparietal Network Modulation Using Dual-Site Synchronized
+  Repetitive Transcranial Magnetic Stimulation.
+uid: '13858641'
+volume: '64'

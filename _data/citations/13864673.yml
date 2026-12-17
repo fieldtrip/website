@@ -1,0 +1,45 @@
+articleids:
+- idtype: pmid
+  value: '43181499'
+- idtype: pmcid
+  value: PMC13864673
+- idtype: doi
+  value: 10.1038/s41597-026-08237-5
+- idtype: pii
+  value: 10.1038/s41597-026-08237-5
+authors:
+- authtype: Author
+  name: Corsi MC
+- authtype: Author
+  name: Gitton C
+- authtype: Author
+  name: Gonzalez-Astudillo J
+- authtype: Author
+  name: Kahn AE
+- authtype: Author
+  name: Hugueville L
+- authtype: Author
+  name: Schwartz D
+- authtype: Author
+  name: George N
+- authtype: Author
+  name: Chavez M
+- authtype: Author
+  name: Dupont S
+- authtype: Author
+  name: Bassett DS
+- authtype: Author
+  name: De Vico Fallani F
+epubdate: 2026 Sep 1
+fulljournalname: Scientific data
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/15
+printpubdate: ''
+pubdate: 2026 Sep 1
+sortdate: 2026/09/01 00:00
+source: Sci Data
+title: Understanding Brain-Computer Interfaces training:a longitudinal and multimodal
+  dataset.
+uid: '13864673'
+volume: '13'

@@ -1,0 +1,39 @@
+articleids:
+- idtype: pmid
+  value: '43123927'
+- idtype: pmcid
+  value: PMC13855037
+- idtype: doi
+  value: 10.1371/journal.pbio.3004111
+- idtype: pii
+  value: PBIOLOGY-D-26-01400
+authors:
+- authtype: Author
+  name: Zeng X
+- authtype: Author
+  name: Meng F
+- authtype: Author
+  name: Yang J
+- authtype: Author
+  name: Ni J
+- authtype: Author
+  name: Tan H
+- authtype: Author
+  name: Axmacher N
+- authtype: Author
+  name: Xu C
+- authtype: Author
+  name: Ma Y
+epubdate: 2026 Dec 2
+fulljournalname: PLoS biology
+issue: '12'
+pages: e3004111
+pmclivedate: 2026/12/11
+printpubdate: ''
+pubdate: 2026 Dec
+sortdate: 2026/12/02 00:00
+source: PLoS Biol
+title: High-frequency broadband activity in a distributed set of regions encodes subjective
+  value and decision difficulty in the human brain.
+uid: '13855037'
+volume: '24'

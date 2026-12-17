@@ -1,0 +1,42 @@
+articleids:
+- idtype: pmid
+  value: '43189969'
+- idtype: pmcid
+  value: PMC13866220
+- idtype: doi
+  value: 10.1162/IMAG.a.1486
+- idtype: pii
+  value: IMAG.a.1486
+authors:
+- authtype: Author
+  name: Hill RM
+- authtype: Author
+  name: Schofield H
+- authtype: Author
+  name: Worcester F
+- authtype: Author
+  name: Tyler A
+- authtype: Author
+  name: Jackson E
+- authtype: Author
+  name: Gibson J
+- authtype: Author
+  name: Kennett E
+- authtype: Author
+  name: Kitajo K
+- authtype: Author
+  name: Holmes N
+- authtype: Author
+  name: Brookes MJ
+epubdate: 2026 Dec 11
+fulljournalname: Imaging neuroscience (Cambridge, Mass.)
+issue: ''
+pages: ''
+pmclivedate: 2026/12/15
+printpubdate: ''
+pubdate: '2026'
+sortdate: 2026/12/11 00:00
+source: Imaging Neurosci (Camb)
+title: A modular flexible helmet for OPM-MEG.
+uid: '13866220'
+volume: '4'

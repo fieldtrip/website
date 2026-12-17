@@ -1,0 +1,41 @@
+articleids:
+- idtype: pmid
+  value: '42133024'
+- idtype: MID
+  value: NIHMS2223930
+- idtype: pmcid
+  value: PMC13869188
+- idtype: doi
+  value: 10.1097/j.pain.0000000000003947
+- idtype: pii
+  value: 00006396-202606000-00031
+authors:
+- authtype: Author
+  name: Garrett JC
+- authtype: Author
+  name: Wilson S
+- authtype: Author
+  name: Jessup A
+- authtype: Author
+  name: Brandel MG
+- authtype: Author
+  name: Nerison CS
+- authtype: Author
+  name: Raslan AM
+- authtype: Author
+  name: Ben-Haim S
+- authtype: Author
+  name: Halgren E
+epubdate: ''
+fulljournalname: Pain
+issue: '6'
+pages: e191-e203
+pmclivedate: 2026/12/15
+printpubdate: 2026 Jun 1
+pubdate: 2026 Jun 1
+sortdate: 2026/06/01 00:00
+source: Pain
+title: Opioidergic pain relief in humans is mediated by beta and high-gamma modulation
+  in limbic regions.
+uid: '13869188'
+volume: '167'

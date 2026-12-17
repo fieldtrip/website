@@ -1,0 +1,29 @@
+articleids:
+- idtype: pmid
+  value: '38880896'
+- idtype: pmcid
+  value: PMC13865942
+- idtype: doi
+  value: 10.1111/ejn.16435
+authors:
+- authtype: Author
+  name: Alzate Sanchez AM
+- authtype: Author
+  name: Janssen MLF
+- authtype: Author
+  name: Temel Y
+- authtype: Author
+  name: Roberts MJ
+epubdate: 2024 Jun 16
+fulljournalname: The European journal of neuroscience
+issue: '9'
+pages: 6160-6174
+pmclivedate: 2026/12/15
+printpubdate: 2024 Nov
+pubdate: 2024 Nov
+sortdate: 2024/11/01 00:00
+source: Eur J Neurosci
+title: Aging suppresses subthalamic neuronal activity in patients with Parkinson's
+  disease.
+uid: '13865942'
+volume: '60'

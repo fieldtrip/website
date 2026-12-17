@@ -1,0 +1,34 @@
+articleids:
+- idtype: pmid
+  value: '43161294'
+- idtype: pmcid
+  value: PMC13852276
+- idtype: doi
+  value: 10.1038/s42003-026-11469-1
+- idtype: pii
+  value: 10.1038/s42003-026-11469-1
+authors:
+- authtype: Author
+  name: Fehring J
+- authtype: Author
+  name: Balestrieri E
+- authtype: Author
+  name: Focke NK
+- authtype: Author
+  name: Dannlowski U
+- authtype: Author
+  name: Stier C
+- authtype: Author
+  name: Gross J
+epubdate: 2026 Dec 9
+fulljournalname: Communications biology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/11
+printpubdate: ''
+pubdate: 2026 Dec 9
+sortdate: 2026/12/09 00:00
+source: Commun Biol
+title: Neurophysiological correlates of cortical hierarchy across the lifespan.
+uid: '13852276'
+volume: '9'

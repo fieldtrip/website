@@ -1,0 +1,37 @@
+articleids:
+- idtype: pmid
+  value: '43145604'
+- idtype: pmcid
+  value: PMC13842137
+- idtype: doi
+  value: 10.1002/cns.71312
+- idtype: pii
+  value: e71312
+authors:
+- authtype: Author
+  name: Sun Y
+- authtype: Author
+  name: Lyu M
+- authtype: Author
+  name: Wu L
+- authtype: Author
+  name: Li J
+- authtype: Author
+  name: Che X
+- authtype: Author
+  name: Luo X
+- authtype: Author
+  name: Liu N
+epubdate: ''
+fulljournalname: CNS neuroscience & therapeutics
+issue: '12'
+pages: ''
+pmclivedate: 2026/12/08
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/01 00:00
+source: CNS Neurosci Ther
+title: 'TMS-EEG Signatures of Obsessive-Compulsive Disorder: Altered Cortical Reactivity
+  Following SMA Stimulation.'
+uid: '13842137'
+volume: '32'

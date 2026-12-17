@@ -1,0 +1,32 @@
+articleids:
+- idtype: pmid
+  value: '43111011'
+- idtype: pmcid
+  value: PMC13841327
+- idtype: doi
+  value: 10.1016/j.neurot.2026.e01126
+- idtype: pii
+  value: S1878-7479(26)00296-5
+authors:
+- authtype: Author
+  name: Henao DL
+- authtype: Author
+  name: Escobar D
+- authtype: Author
+  name: Machado AG
+- authtype: Author
+  name: Baker KB
+epubdate: 2026 Nov 28
+fulljournalname: 'Neurotherapeutics : the journal of the American Society for Experimental
+  NeuroTherapeutics'
+issue: '1'
+pages: e01126
+pmclivedate: 2026/12/08
+printpubdate: ''
+pubdate: 2026 Nov 28
+sortdate: 2026/11/28 00:00
+source: Neurotherapeutics
+title: Dentate nucleus deep brain stimulation evokes fronto-central cortical potentials
+  linked to upper limb recovery after stroke.
+uid: '13841327'
+volume: '24'

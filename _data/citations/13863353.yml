@@ -1,0 +1,60 @@
+articleids:
+- idtype: pmid
+  value: '43180899'
+- idtype: pmcid
+  value: PMC13863353
+- idtype: doi
+  value: 10.1002/exp2.70263
+- idtype: pii
+  value: EXP270263
+authors:
+- authtype: Author
+  name: Tian Y
+- authtype: Author
+  name: Shu W
+- authtype: Author
+  name: Cao D
+- authtype: Author
+  name: Yang P
+- authtype: Author
+  name: Wang H
+- authtype: Author
+  name: Chen Y
+- authtype: Author
+  name: Zhou T
+- authtype: Author
+  name: Liu C
+- authtype: Author
+  name: Karabanov AN
+- authtype: Author
+  name: Chen Z
+- authtype: Author
+  name: Li Y
+- authtype: Author
+  name: Mei S
+- authtype: Author
+  name: Mao W
+- authtype: Author
+  name: Wang C
+- authtype: Author
+  name: Xu X
+- authtype: Author
+  name: Li J
+- authtype: Author
+  name: Meng F
+- authtype: Author
+  name: Liu Z
+- authtype: Author
+  name: Yang Y
+epubdate: 2026 Dec 12
+fulljournalname: Exploration (Beijing, China)
+issue: ''
+pages: '70263'
+pmclivedate: 2026/12/13
+printpubdate: ''
+pubdate: 2026 Dec 12
+sortdate: 2026/12/12 00:00
+source: Exploration (Beijing)
+title: EEG-Based Neural Signatures Detect Visual Impairments in Parkinson's Disease.
+uid: '13863353'
+volume: ''
