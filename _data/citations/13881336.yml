@@ -1,0 +1,45 @@
+articleids:
+- idtype: pmid
+  value: '42480914'
+- idtype: MID
+  value: NIHMS2227575
+- idtype: pmcid
+  value: PMC13881336
+- idtype: doi
+  value: 10.1016/j.brs.2026.103171
+- idtype: pii
+  value: S1935-861X(26)00148-8
+authors:
+- authtype: Author
+  name: Caulfield KA
+- authtype: Author
+  name: Sege CT
+- authtype: Author
+  name: Weaver J
+- authtype: Author
+  name: Murphy KR
+- authtype: Author
+  name: Passaro T
+- authtype: Author
+  name: Meads K
+- authtype: Author
+  name: Dadgar-Kiani E
+- authtype: Author
+  name: Antonucci MU
+- authtype: Author
+  name: Good C
+- authtype: Author
+  name: McTeague LM
+epubdate: 2026 Jul 21
+fulljournalname: Brain stimulation
+issue: '5'
+pages: '103171'
+pmclivedate: 2026/12/18
+printpubdate: 2026 Sep-Oct
+pubdate: 2026 Sep-Oct
+sortdate: 2026/09/01 00:00
+source: Brain Stimul
+title: Focused ultrasound to bilateral thalamic nuclei significantly improves human
+  cognitive attention in a frequency- and intensity-dependent manner.
+uid: '13881336'
+volume: '19'

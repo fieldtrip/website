@@ -1,0 +1,35 @@
+articleids:
+- idtype: pmid
+  value: '43052057'
+- idtype: pmcid
+  value: PMC13872969
+- idtype: doi
+  value: 10.1113/JP291582
+authors:
+- authtype: Author
+  name: Christiansen L
+- authtype: Author
+  name: Song Y
+- authtype: Author
+  name: Haagerup D
+- authtype: Author
+  name: Beck MM
+- authtype: Author
+  name: Montemagno KT
+- authtype: Author
+  name: Rothwell J
+- authtype: Author
+  name: Siebner HR
+epubdate: 2026 Nov 18
+fulljournalname: The Journal of physiology
+issue: '24'
+pages: 9841-9873
+pmclivedate: 2026/12/16
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/01 00:00
+source: J Physiol
+title: Immediate transcranial magnetic stimulation-evoked potentials reveal short-latency
+  intracortical inhibition.
+uid: '13872969'
+volume: '604'

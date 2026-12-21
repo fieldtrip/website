@@ -1,0 +1,32 @@
+articleids:
+- idtype: pmid
+  value: '43073044'
+- idtype: pmcid
+  value: PMC13873389
+- idtype: doi
+  value: 10.1523/ENEURO.0226-26.2026
+- idtype: pii
+  value: ENEURO.0226-26.2026
+authors:
+- authtype: Author
+  name: Wang Q
+- authtype: Author
+  name: Szewczyk J
+- authtype: Author
+  name: Fazekas J
+- authtype: Author
+  name: Berlot E
+- authtype: Author
+  name: de Lange FP
+epubdate: 2026 Dec 11
+fulljournalname: eNeuro
+issue: '12'
+pages: ''
+pmclivedate: 2026/12/16
+printpubdate: 2026 Dec
+pubdate: 2026 Dec
+sortdate: 2026/12/11 00:00
+source: eNeuro
+title: Neural Signatures of Predictive Processing during Natural Mandarin Speech Comprehension.
+uid: '13873389'
+volume: '13'

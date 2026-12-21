@@ -1,0 +1,46 @@
+articleids:
+- idtype: pmid
+  value: '43214245'
+- idtype: pmcid
+  value: PMC13882609
+- idtype: doi
+  value: 10.1177/20552076261494185
+- idtype: pii
+  value: '10.1177_20552076261494185'
+authors:
+- authtype: Author
+  name: Conley AC
+- authtype: Author
+  name: Vega JN
+- authtype: Author
+  name: Morimoto SS
+- authtype: Author
+  name: Key AP
+- authtype: Author
+  name: Begnoche JP
+- authtype: Author
+  name: Gong X
+- authtype: Author
+  name: Cote S
+- authtype: Author
+  name: Taylor WD
+- authtype: Author
+  name: Altizer RA
+- authtype: Author
+  name: Mayer IA
+- authtype: Author
+  name: Newhouse PA
+epubdate: 2026 Nov 20
+fulljournalname: Digital health
+issue: ''
+pages: '20552076261494185'
+pmclivedate: 2026/12/19
+printpubdate: ''
+pubdate: 2026 Jan-Dec
+sortdate: 2026/11/20 00:00
+source: Digit Health
+title: Executive functioning training CoNECCT (computerized neuroplasticity enhancing
+  cognitive control training) modulates task-related cortical power in patients with
+  cancer-related cognitive impairment.
+uid: '13882609'
+volume: '12'

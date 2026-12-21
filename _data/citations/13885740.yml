@@ -1,0 +1,32 @@
+articleids:
+- idtype: pmid
+  value: '43186029'
+- idtype: pmcid
+  value: PMC13885740
+- idtype: doi
+  value: 10.1371/journal.pcbi.1015011
+- idtype: pii
+  value: PCOMPBIOL-D-26-00847
+authors:
+- authtype: Author
+  name: Chien VSC
+- authtype: Author
+  name: Jiříček S
+- authtype: Author
+  name: Knösche TR
+- authtype: Author
+  name: Hlinka J
+- authtype: Author
+  name: Schmidt H
+epubdate: 2026 Dec 14
+fulljournalname: PLoS computational biology
+issue: '12'
+pages: e1015011
+pmclivedate: 2026/12/19
+printpubdate: ''
+pubdate: 2026 Dec
+sortdate: 2026/12/14 00:00
+source: PLoS Comput Biol
+title: Long-range input to cortical microcircuits shapes EEG-BOLD correlation.
+uid: '13885740'
+volume: '22'

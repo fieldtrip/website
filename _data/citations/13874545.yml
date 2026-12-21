@@ -1,0 +1,31 @@
+articleids:
+- idtype: pmid
+  value: '33675549'
+- idtype: pmcid
+  value: PMC13874545
+- idtype: doi
+  value: 10.1111/ejn.15176
+authors:
+- authtype: Author
+  name: Makin ADJ
+- authtype: Author
+  name: Tyson-Carr J
+- authtype: Author
+  name: Rampone G
+- authtype: Author
+  name: Morris A
+- authtype: Author
+  name: Bertamini M
+epubdate: 2021 Mar 17
+fulljournalname: The European journal of neuroscience
+issue: '9'
+pages: 3175-3184
+pmclivedate: 2026/12/17
+printpubdate: 2021 May
+pubdate: 2021 May
+sortdate: 2021/05/01 00:00
+source: Eur J Neurosci
+title: Right lateralized alpha desynchronization increases with the proportion of
+  symmetry in the stimulus.
+uid: '13874545'
+volume: '53'

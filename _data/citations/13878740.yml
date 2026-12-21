@@ -1,0 +1,41 @@
+articleids:
+- idtype: pmid
+  value: '42957320'
+- idtype: pmcid
+  value: PMC13878740
+- idtype: doi
+  value: 10.1523/JNEUROSCI.0762-26.2026
+- idtype: pii
+  value: JNEUROSCI.0762-26.2026
+authors:
+- authtype: Author
+  name: Choi DS
+- authtype: Author
+  name: Güth MR
+- authtype: Author
+  name: Ma M
+- authtype: Author
+  name: Harmon M
+- authtype: Author
+  name: Wischnewski M
+- authtype: Author
+  name: Park J
+- authtype: Author
+  name: Blenker A
+- authtype: Author
+  name: Lee S
+- authtype: Author
+  name: Opitz A
+epubdate: 2026 Dec 16
+fulljournalname: 'The Journal of neuroscience : the official journal of the Society
+  for Neuroscience'
+issue: '50'
+pages: ''
+printpubdate: ''
+pubdate: 2026 Dec 16
+sortdate: 2026/12/16 00:00
+source: J Neurosci
+title: State-Dependent Modulation of Corticospinal and Cortical Responses by Closed-Loop
+  Paired-Pulse TMS.
+uid: '13878740'
+volume: '46'

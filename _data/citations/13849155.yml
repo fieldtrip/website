@@ -1,0 +1,39 @@
+articleids:
+- idtype: pmid
+  value: '43112682'
+- idtype: pmcid
+  value: PMC13849155
+- idtype: doi
+  value: 10.1016/j.dcn.2026.101851
+- idtype: pii
+  value: S1878-9293(26)00193-3
+authors:
+- authtype: Author
+  name: Ladányi E
+- authtype: Author
+  name: Nayak S
+- authtype: Author
+  name: Bush CT
+- authtype: Author
+  name: Wang Y
+- authtype: Author
+  name: Woynaroski TG
+- authtype: Author
+  name: Lense M
+- authtype: Author
+  name: Leonard MK
+- authtype: Author
+  name: Gordon RL
+epubdate: 2026 Nov 17
+fulljournalname: Developmental cognitive neuroscience
+issue: ''
+pages: '101851'
+pmclivedate: 2026/12/10
+printpubdate: ''
+pubdate: 2026 Nov 17
+sortdate: 2026/11/17 00:00
+source: Dev Cogn Neurosci
+title: 'Neural correlates of beat processing in infancy and their association with
+  later grammar development: Evidence for the Atypical Rhythm Risk Hypothesis.'
+uid: '13849155'
+volume: '83'
