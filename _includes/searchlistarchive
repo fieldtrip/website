@@ -1,2 +1,7 @@
 <!-- Mailing list search -->
-<form method="get" action="https://www.google.com/search"><input type="hidden" name="q" value="site:mailman.science.ru.nl/pipermail/fieldtrip">Search the mailing list<input type="text" name="q" placeholder="using Google"><input type="submit" value="🔍" /></form>
+<form class="d-flex" role="search" method="get" action="https://www.google.com/search">
+  <input type="hidden" name="q" value="site:mailman.science.ru.nl/pipermail/fieldtrip"/>
+  <label class="visually-hidden" for="mailinglist-search">Search the mailing list</label>
+  <input id="mailinglist-search" class="form-control form-control-sm me-2" type="search" name="q" placeholder="Search the mailing list" size="30" style="width:auto">
+  <button class="btn btn-sm btn-outline-secondary" type="submit" aria-label="Search">🔍</button>
+</form>
