@@ -1,2 +1,7 @@
 <!-- Website and mailing list search -->
-<form method="get" action="https://www.google.com/search"><input type="hidden" name="q" value="site:www.fieldtriptoolbox.org OR site:mailman.science.ru.nl/pipermail/fieldtrip"/><input type="text" name="q" placeholder="Search using Google"><input type="submit" value="🔍" /></form>
+<form class="d-flex" role="search" method="get" action="https://www.google.com/search">
+  <input type="hidden" name="q" value="site:www.fieldtriptoolbox.org OR site:mailman.science.ru.nl/pipermail/fieldtrip"/>
+  <label class="visually-hidden" for="site-search">Search</label>
+  <input id="site-search" class="form-control form-control-sm me-2" type="search" name="q" placeholder="Search using Google">
+  <button class="btn btn-sm btn-outline-secondary" type="submit" aria-label="Search">🔍</button>
+</form>

@@ -3,25 +3,18 @@
 
 <script defer src="/assets/script/copy-code-button.js"></script>
 
-<footer class="footer">
+<footer class="footer mt-auto py-3 bg-light">
   <div class="container">
-
     <div class="row">
-      <div class="col-sm-1">
-
-      </div>
-      <div class="footer-content col-md-4 text-muted small">
+      <div class="footer-content col-lg-6 text-muted small">
         <p>Edit <a href="https://github.com/fieldtrip/website/blob/master/{{ page.path }}">this page on GitHub</a>.</p>
         <p>This page was last modified on {{ page.last_modified_at | date: "%Y-%m-%d %H:%M %z" }}</p>
         <p>Copyright (C) 1999-{{ "now" | date: "%Y" }}; <a href="https://creativecommons.org/licenses/by-sa/4.0/"><span class="fab fa-creative-commons"></span> License</a>; <a href="/privacy">Privacy</a></p>
       </div>
-      <div class="footer-content col-md-4 text-muted small">
+      <div class="footer-content col-lg-6 text-muted small">
         <!-- further footer content can go here -->
       </div>
-      <div class="col-sm-3">
-      </div>
     </div>
-
   </div>
 </footer>
 
@@ -30,7 +23,6 @@
 
 <!-- Add anchors just before the closing body tag, see https://www.bryanbraun.com/anchorjs -->
 <script>
-  anchors.options.visible = 'always';
   anchors.options.visible = 'touch';
   anchors.add('h1');
   anchors.add('h2');

@@ -4,15 +4,12 @@
 .gs-result:hover {
   background-color: #f8f9fa;
 }
-.gsc-search-box {
-  min-width: 30em;
-}
 
 /* -------------------------------------------------- */
 /* Main page content */
 
 .main-page-content {
-  margin-bottom: 110px;
+  margin-bottom: 2rem;
 }
 .main-page-content p {
   text-align: justify;
@@ -72,34 +69,20 @@ code.highlighter-rouge {
 /* Page Table of Contents */
 
 .page-toc {
-  position: fixed;
+  position: sticky;
+  top: 5rem;
   font-size: 80%;
   padding-top: 2em;
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
 }
 .page-toc a {
   color: #6c757d;
 }
 
 /* -------------------------------------------------- */
-/* Sticky footer styles */
+/* Footer */
 
-html {
-  position: relative;
-  min-height: 100%;
-}
-
-.footer {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  height: 90px; /* Set the fixed height of the footer here */
-  background-color: #f8f9fa;
-}
-
-.footer-content {
-  padding-top: 1em;
-  padding-bottom: 1em;
-}
 .footer-content p {
   margin: 0;
   padding: 0;
@@ -153,16 +136,22 @@ table tr th :last-child, table tr td :last-child {
 /* -------------------------------------------------- */
 /* Styles for homepage release and news item posts */
 
+#sec-release,
+#sec-citations,
 #sec-news {
   border-top: 1px solid #bbb;
   padding-top: 0em;
   padding-bottom: 0em;
 }
+#sec-release .post-excerpt,
+#sec-citations .post-excerpt,
 #sec-news .post-excerpt {
   border-top: 1px dashed #ccc;
   padding-top: 1em;
   padding-bottom: 0em;
 }
+#sec-release .post-excerpt:last-child,
+#sec-citations .post-excerpt:last-child,
 #sec-news .post-excerpt:last-child {
   border-top: 1px dashed #ccc;
   padding-top: 1em;
