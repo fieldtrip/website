@@ -12,7 +12,7 @@ The toolkit course is aimed at PhD and postdoctoral researchers that already hav
 The toolkit will consist of a number of interactive online lectures, followed by Q&A sessions. Besides lectures we will have interactive hands-on sessions in which you will be tutored through the complete analysis of a MEG/EEG data set using the FieldTrip toolbox. There will be plenty of opportunity to interact and also ask questions about your research and data. On the final day you will have the opportunity to work on your own dataset under supervision of skilled tutors.
 
 {% include markup/skyblue %}
-The number of participants is limited to ensure good interaction and sufficient individual attention to participants. The pre-registration has closed and participants that have been selected have been informed about this.
+The number of participants is limited to ensure good interaction and sufficient individual attention to participants. The pre-registration has closed and participants that have been selected have been informed.
 {% include markup/end %}
 
 ## Program
@@ -22,14 +22,6 @@ All interactive sessions will take place between 10:00 and 17:00 CET, i.e. cente
 We will also record the lectures and provide them for offline viewing at another moment, but especially the participation in Q&A and hands-on sessions requires you being online at the same time as us. If you cannot attend online, but want to watch the lectures anyway, have a look at the [online videos](/video) from previous years.
 
 To try and accommodate time-zone differences a little bit, we will also provide opportunities for more informal interactions among each other and with the tutors early in the morning and in the evening. Note that these do not replace interaction during the core of the day.
-
-This is the [public URL to the calendar](https://calendar.google.com/calendar/embed?src=lqm5cfqalbdfi1hen59r889rdg%40group.calendar.google.com) that you can view online.
-
-This is the [public address in iCal format](https://calendar.google.com/calendar/ical/lqm5cfqalbdfi1hen59r889rdg%40group.calendar.google.com/public/basic.ics) that you can add to your calendar application.
-
-<div class="video-container">
-<iframe src="https://calendar.google.com/calendar/embed?src=lqm5cfqalbdfi1hen59r889rdg%40group.calendar.google.com&ctz=Europe%2FAmsterdam" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-</div>
 
 ## Zoom meeting links
 
@@ -72,7 +64,7 @@ Please note that the stable release version corresponds to the "release" branch,
 
 For people that **do** use a computer at the DCCN (either a PC via remote desktop or the DCCN cluster):
 
-FieldTrip is installed on the cluster, on /home/common/matlab/fieldtrip. (on Windows PCs, this is usually mounted on H:\\common\\matlab\\fieldtrip. So you don’t need to download the latest release version of the FieldTrip toolbox from here or from here.
+FieldTrip is installed on the DCCN HPC cluster at `/home/common/matlab/fieldtrip`, which on Windows PCs is usually mounted on `H:\common\matlab\fieldtrip`. So you don’t need to download the latest release version of the FieldTrip toolbox from here or from here.
 
 ### 4. Download the handson data in advance, or check whether you can access it
 
@@ -82,10 +74,10 @@ Download the [Subject01.zip](https://download.fieldtriptoolbox.org/tutorial/Subj
 
 You should also download some pre-computed intermediate results for each tutorial. Please download all tutorial files in each directory, and keep them organized per directory.
 
--  [eventrelatedaveraging](https://download.fieldtriptoolbox.org/tutorial/eventrelatedaveraging/)
--  [timefrequencyanalysis](https://download.fieldtriptoolbox.org/tutorial/timefrequencyanalysis/)
--  [beamformer](https://download.fieldtriptoolbox.org/tutorial/beamformer/)
--  [statistics](https://download.fieldtriptoolbox.org/tutorial/cluster_permutation_timelock/)
+- [eventrelatedaveraging](https://download.fieldtriptoolbox.org/tutorial/eventrelatedaveraging/)
+- [timefrequencyanalysis](https://download.fieldtriptoolbox.org/tutorial/timefrequencyanalysis/)
+- [beamformer](https://download.fieldtriptoolbox.org/tutorial/beamformer/)
+- [statistics](https://download.fieldtriptoolbox.org/tutorial/cluster_permutation_timelock/)
 
 Downloading will take some time, especially if everyone tries to do it at the same moment. So please download in advance!
 
@@ -95,10 +87,10 @@ The data needed for the tutorials are available on `/home/common`, so if you are
 
 The raw MEG data set of ‘Subject01’, and associated data are located in `/home/common/matlab/fieldtrip/data`. Additional hands-on session specific data are located in  `/home/common/matlab/fieldtrip/data/ftp/tutorial`. These data are needed once we get to the respective hands-on session:
 
--   `/home/common/matlab/fieldtrip/data/ftp/tutorial/eventrelatedaveraging`
--   `/home/common/matlab/fieldtrip/data/ftp/tutorial/timefrequencyanalysis`
--   `/home/common/matlab/fieldtrip/data/ftp/tutorial/beamformer`
--   `/home/common/matlab/fieldtrip/data/ftp/tutorial/cluster_permutation_timelock`
+- `/home/common/matlab/fieldtrip/data/ftp/tutorial/eventrelatedaveraging`
+- `/home/common/matlab/fieldtrip/data/ftp/tutorial/timefrequencyanalysis`
+- `/home/common/matlab/fieldtrip/data/ftp/tutorial/beamformer`
+- `/home/common/matlab/fieldtrip/data/ftp/tutorial/cluster_permutation_timelock`
 
 ### 5. Test your MATLAB and FieldTrip installation in advance
 
