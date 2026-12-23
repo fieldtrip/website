@@ -1,39 +1,28 @@
 <!-- JS -->
-<script defer src="https://use.fontawesome.com/releases/v5.0.8/js/all.js" integrity="sha384-SlE991lGASHoBfWbelyBPLsUlwY1GwNDJo3jSJO04KZ33K2bwfV9YBauFfnzvynJ" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha512-e+7khtwPXnlvjbSjbxVllU8uzgqxAQhYZ1II5AyKC8G/IGlMsYo+YaUUea4Dnfv6adjq7+dOMPXFKOPTPfHJAQ==" crossorigin="anonymous"></script>
 
 <script defer src="/assets/script/copy-code-button.js"></script>
 
-<footer class="footer">
+<footer class="footer mt-auto py-3 bg-light">
   <div class="container">
-
     <div class="row">
-      <div class="col-sm-1">
-
-      </div>
-      <div class="footer-content col-md-4 text-muted small">
+      <div class="footer-content col-lg-6 text-muted small">
         <p>Edit <a href="https://github.com/fieldtrip/website/blob/master/{{ page.path }}">this page on GitHub</a>.</p>
         <p>This page was last modified on {{ page.last_modified_at | date: "%Y-%m-%d %H:%M %z" }}</p>
         <p>Copyright (C) 1999-{{ "now" | date: "%Y" }}; <a href="https://creativecommons.org/licenses/by-sa/4.0/"><span class="fab fa-creative-commons"></span> License</a>; <a href="/privacy">Privacy</a></p>
       </div>
-      <div class="footer-content col-md-4 text-muted small">
+      <div class="footer-content col-lg-6 text-muted small">
         <!-- further footer content can go here -->
       </div>
-      <div class="col-sm-3">
-      </div>
     </div>
-
   </div>
 </footer>
 
 <!-- Add anchors to all headings, see https://www.bryanbraun.com/anchorjs -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.2.2/anchor.js" integrity="sha384-HElOY1oibbNAQVjxafaUDbLFY5ndMxTz9e+q4KXScE8f47emG0BJne2ZvJxS0lWD" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/anchor-js@4.2.2/anchor.min.js" integrity="sha512-I7w3ZdSFzw5j3jU3ZkNikBNeIrl3i+hEuEdwNmqUJvwNcaBUNcijnP2gd9DtGlgVYDplfjGoD8vTNsID+lCjqg==" crossorigin="anonymous"></script>
 
 <!-- Add anchors just before the closing body tag, see https://www.bryanbraun.com/anchorjs -->
 <script>
-  anchors.options.visible = 'always';
   anchors.options.visible = 'touch';
   anchors.add('h1');
   anchors.add('h2');
