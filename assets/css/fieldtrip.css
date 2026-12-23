@@ -1,8 +1,26 @@
 /* -------------------------------------------------- */
-/* Google custom search box and results */
+/* Styles for homepage release and news item posts */
 
-.gs-result:hover {
-  background-color: #f8f9fa;
+#sec-release,
+#sec-citations,
+#sec-news {
+  border-top: 1px solid #bbb;
+  padding-top: 0em;
+  padding-bottom: 0em;
+}
+#sec-release .post-excerpt,
+#sec-citations .post-excerpt,
+#sec-news .post-excerpt {
+  border-top: 1px dashed #ccc;
+  padding-top: 1em;
+  padding-bottom: 0em;
+}
+#sec-release .post-excerpt:last-child,
+#sec-citations .post-excerpt:last-child,
+#sec-news .post-excerpt:last-child {
+  border-top: 1px dashed #ccc;
+  padding-top: 1em;
+  padding-bottom: 0em;
 }
 
 /* -------------------------------------------------- */
@@ -48,24 +66,6 @@ a:active {
 }
 
 /* -------------------------------------------------- */
-/* Code blocks */
-
-div.highlight {
-  padding: 0.8em;
-  border-radius: 0.3em;
-  margin-bottom: 0.5rem;
-}
-pre {
-  font-size: 82.5%;
-  margin-bottom: 0;
-}
-
-/* don't highlight inline code segments */
-code.highlighter-rouge {
-  color: inherit;
-}
-
-/* -------------------------------------------------- */
 /* Page Table of Contents */
 
 .page-toc {
@@ -78,6 +78,24 @@ code.highlighter-rouge {
 }
 .page-toc a {
   color: #6c757d;
+}
+
+/* -------------------------------------------------- */
+/* Code blocks */
+
+div.highlight {
+  padding: 0.8em;
+  border-radius: 0.3em;
+  margin-bottom: 0.5rem;
+}
+pre {
+  font-size: 82.5%;
+  margin-bottom: 0;
+}
+
+/* Do not highlight inline code segments */
+code.highlighter-rouge {
+  color: inherit;
 }
 
 /* -------------------------------------------------- */
@@ -134,26 +152,8 @@ table tr th :last-child, table tr td :last-child {
 }
 
 /* -------------------------------------------------- */
-/* Styles for homepage release and news item posts */
+/* Google custom search box and results */
 
-#sec-release,
-#sec-citations,
-#sec-news {
-  border-top: 1px solid #bbb;
-  padding-top: 0em;
-  padding-bottom: 0em;
-}
-#sec-release .post-excerpt,
-#sec-citations .post-excerpt,
-#sec-news .post-excerpt {
-  border-top: 1px dashed #ccc;
-  padding-top: 1em;
-  padding-bottom: 0em;
-}
-#sec-release .post-excerpt:last-child,
-#sec-citations .post-excerpt:last-child,
-#sec-news .post-excerpt:last-child {
-  border-top: 1px dashed #ccc;
-  padding-top: 1em;
-  padding-bottom: 0em;
+.gs-result:hover {
+  background-color: #f8f9fa;
 }
