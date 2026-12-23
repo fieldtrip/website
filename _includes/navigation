@@ -3,12 +3,12 @@
     <img src="/assets/img/fieldtriplogo-75.png" width="75" alt="FieldTrip logo">
   </a>
 
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
   </button>
 
   <div class="collapse navbar-collapse" id="navbarSupportedContent">
-    <ul class="navbar-nav mr-auto">
+    <ul class="navbar-nav me-auto">
       {% for item in site.data.navigation %}
         <li class="nav-item {% if item.link == page.url %} active {% endif %}">
           <a class="nav-link {% if item.link == page.url %} active {% endif %}" href="{{ item.link }}">{{ item.name }}</a>

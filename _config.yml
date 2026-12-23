@@ -9,11 +9,6 @@ twitter_username: fieldtriptoolbx
 github_username:  fieldtrip
 
 excerpt_separator: <!--more-->
-
-# Build settings
-sass:
-  sass_dir: ./assets/css
-
 # see https://jekyllrb.com/docs/configuration/front-matter-defaults/
 defaults:
   -
