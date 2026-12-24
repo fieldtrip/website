@@ -5,7 +5,7 @@ function test_tutorial_denoising_opm(datadir)
 % DEPENDENCY ft_preprocessing ft_timelockanalysis ft_multiplotER ft_singleplotER ft_topoplotER ft_denoise_hfc ft_denoise_ssp
 % DATA public
 
-% see http://www.fieldtriptoolbox.org/tutorial/preproc/denoising_opm
+% see https://www.fieldtriptoolbox.org/tutorial/preproc/denoising_opm
 % this testscript corresponds to the version on the wiki at 10 September 2026
 
 if nargin<1

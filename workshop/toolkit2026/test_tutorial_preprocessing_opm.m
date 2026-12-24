@@ -5,7 +5,7 @@ function test_tutorial_preprocessing_opm(datadir)
 % DEPENDENCY ft_preprocessing ft_timelockanalysis
 % DATA public
 
-% see http://www.fieldtriptoolbox.org/tutorial/preproc/denoising_opm
+% see https://www.fieldtriptoolbox.org/tutorial/preproc/denoising_opm
 % this test function corresponds to the version on the wiki at 10 September 2026
 
 if nargin<1

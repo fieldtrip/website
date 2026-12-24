@@ -102,7 +102,7 @@ Please do ensure that your present working directory is the `cuttingeegx` which 
 
         % Copyright (C) 2023, Konstantinos Tsilimparis
         %
-        % This file is part of FieldTrip, see http://www.fieldtriptoolbox.org
+        % This file is part of FieldTrip, see https://www.fieldtriptoolbox.org
         % for the documentation and details.
         %
         %    FieldTrip is free software: you can redistribute it and/or modify

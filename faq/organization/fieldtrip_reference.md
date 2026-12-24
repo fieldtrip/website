@@ -15,6 +15,6 @@ Oostenveld, R., Fries, P., Maris, E., Schoffelen, JM (2011). **FieldTrip: Open S
 
 Besides referring to the paper, you could use a phrasing like this, where _REF_ corresponds to the reference to the paper.
 
-- The data analysis was performed using the FieldTrip toolbox for EEG/MEG-analysis (_REF_; Donders Institute for Brain, Cognition and Behaviour, Radboud University, the Netherlands. See <http://fieldtriptoolbox.org>).
-- The data analysis was performed using the FieldTrip toolbox for EEG/MEG-analysis, developed at the Donders Institute for Brain, Cognition and Behaviour (_REF_; <http://fieldtriptoolbox.org>).
-- The data analysis was performed using FieldTrip (_REF_; <http://fieldtriptoolbox.org>).
+- The data analysis was performed using the FieldTrip toolbox for EEG/MEG-analysis (_REF_; Donders Institute for Brain, Cognition and Behaviour, Radboud University, the Netherlands. See <https://www.fieldtriptoolbox.org>).
+- The data analysis was performed using the FieldTrip toolbox for EEG/MEG-analysis, developed at the Donders Institute for Brain, Cognition and Behaviour (_REF_; <https://www.fieldtriptoolbox.org>).
+- The data analysis was performed using FieldTrip (_REF_; <https://www.fieldtriptoolbox.org>).

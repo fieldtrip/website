@@ -5,7 +5,7 @@ function test_tutorial_opm_helmet_design(datadir)
 % DEPENDENCY ft_read_headshape ft_electroderealign ft_defacemesh
 % DATA public
 
-% see http://www.fieldtriptoolbox.org/tutorial/preproc/denoising_opm
+% see https://www.fieldtriptoolbox.org/tutorial/preproc/denoising_opm
 % this test function corresponds to the version on the wiki at 10 September
 % 2026, NOTE that it has been stripped down to the parts that can run
 % non-interactively, so that it is a part of the daily test batch. Also the

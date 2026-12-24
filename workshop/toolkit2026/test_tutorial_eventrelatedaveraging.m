@@ -5,7 +5,7 @@ function test_tutorial_eventrelatedaveraging(dataset)
 % DEPENDENCY ft_preprocessing ft_timelockanalysis ft_multiplotER ft_singleplotER ft_topoplotER ft_megplanar ft_combineplanar
 % DATA public
 
-% see http://www.fieldtriptoolbox.org/tutorial/eventrelatedaveraging
+% see https://www.fieldtriptoolbox.org/tutorial/eventrelatedaveraging
 % this testscript corresponds to the version on the wiki at 23 December 2012
 
 if nargin<1
