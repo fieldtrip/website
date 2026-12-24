@@ -1,0 +1,31 @@
+articleids:
+- idtype: pmid
+  value: '43230271'
+- idtype: pmcid
+  value: PMC13895539
+- idtype: doi
+  value: 10.1093/braincomms/fcag489
+- idtype: pii
+  value: fcag489
+authors:
+- authtype: Author
+  name: Ma L
+- authtype: Author
+  name: Miura M
+- authtype: Author
+  name: Talu I
+- authtype: Author
+  name: Cross KA
+epubdate: 2026 Dec 15
+fulljournalname: Brain communications
+issue: '6'
+pages: fcag489
+pmclivedate: 2026/12/23
+printpubdate: ''
+pubdate: '2026'
+sortdate: 2026/12/15 00:00
+source: Brain Commun
+title: Sensorimotor cortex activity during cued gait differs in Parkinson's freezers
+  and non-freezers.
+uid: '13895539'
+volume: '8'

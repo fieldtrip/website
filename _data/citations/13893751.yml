@@ -1,0 +1,35 @@
+articleids:
+- idtype: pmid
+  value: '43223963'
+- idtype: pmcid
+  value: PMC13893751
+- idtype: doi
+  value: 10.1038/s42003-026-10904-7
+- idtype: pii
+  value: 10.1038/s42003-026-10904-7
+authors:
+- authtype: Author
+  name: Erazo Hidalgo A
+- authtype: Author
+  name: Pearson L
+- authtype: Author
+  name: Oku T
+- authtype: Author
+  name: Kimoto Y
+- authtype: Author
+  name: Furuya S
+- authtype: Author
+  name: Herrojo Ruiz M
+epubdate: 2026 Sep 15
+fulljournalname: Communications biology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/23
+printpubdate: ''
+pubdate: 2026 Sep 15
+sortdate: 2026/09/15 00:00
+source: Commun Biol
+title: Performance anxiety is associated with uncertainty-dependent reward and punishment
+  learning biases in skilled performers.
+uid: '13893751'
+volume: '9'
