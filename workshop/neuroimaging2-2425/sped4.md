@@ -21,7 +21,7 @@ MEG signals were recorded with a 151-channel CTF system. In addition, the EOG wa
 
 The MEG data are stored as epochs or trials of fixed length around each stimulus trigger.
 
-There is no information in this tutorial about how to compare conditions, how to grandaverage the results across subjects or how to do statistical analysis on the time-frequency data. Some of these issues are covered in other tutorials (see the [summary and suggested further reading](#Summary and suggested further reading) section).
+There is no information in this tutorial about how to compare conditions, how to grandaverage the results across subjects or how to do statistical analysis on the time-frequency data. Some of these issues are covered in other tutorials (see the [optional further reading](#optional-further-reading) section).
 
 ## Background on time-frequency analysis
 
@@ -49,7 +49,7 @@ To calculate the time-frequency analysis for the example dataset we will perform
 
 _Figure: Schematic overview of the steps in time-frequency analysis_
 
-In this tutorial, procedures of 4 types of time-frequency analysis will be shown. You can see each of them under the titles: Time-frequency analysis I, II ... and so on. If you are interested in a detailed description about how to visualize the results, look at the [visualization](#visualization) part.
+In this tutorial, procedures of 4 types of time-frequency analysis will be shown. You can see each of them under the titles: Time-frequency analysis I, II ... and so on. If you are interested in a detailed description about how to visualize the results, look at the [visualization](#visualization-with-fieldtrip-code) part.
 
 ## Preprocessing
 
@@ -219,7 +219,7 @@ It is also possible to calculate the TFRs with respect to a time window that var
 **Exercise 6**: Why is it the case that increased temporal resolution is at the expence of frequency resolution?
 {% include markup/end%}
 
-We will here show how to perform a frequency-dependent time-window analysis, using a sliding window Hanning taper based approach. The approach is very similar to wavelet analysis. A wavelet analysis performed with a Morlet wavelet mainly differs by applying a Gaussian shaped taper (see [Time-frequency analysis IV](#time-frequency-analysis-iv)).
+We will here show how to perform a frequency-dependent time-window analysis, using a sliding window Hanning taper based approach. The approach is very similar to wavelet analysis. A wavelet analysis performed with a Morlet wavelet mainly differs by applying a Gaussian shaped taper (see [TFR III: Morlet wavelets](#tfr-iii-morlet-wavelets)).
 
 The analysis is best done by first selecting the numbers of cycles per time window which will be the same for all frequencies. For instance if the number of cycles per window is 7, the time window is 1000 ms for 7 Hz (1/7 x 7 cycles); 700 ms for 10 Hz (1/10 x 7 cycles) and 350 ms for 20 Hz (1/20 x 7 cycles). The frequency can be chosen arbitrarily - however; too fine a frequency resolution is just going to increase the redundancy rather than providing new information.
 

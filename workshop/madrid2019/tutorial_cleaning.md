@@ -88,7 +88,7 @@ first step in de Cheveigne & Arzounian's guidelines, so we will now use the
 mark time segments where data is noisy. We can use this function to
 simultaneously mark and keep track of different types of physiological
 artifacts, such as blinks or muscle artifacts. If you have not used the
-databrowser before, read [here](/faq/preproc/databrowser) how to use
+databrowser before, read [here](/faq/plotting/databrowser) how to use
 it.
 
     cfg = [];

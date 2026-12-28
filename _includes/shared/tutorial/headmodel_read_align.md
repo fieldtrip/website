@@ -30,7 +30,7 @@ The structure of the `mri` variable contains the following fields:
 -   `coordsys` specifies the coordinate system
 -   `unit` specifies the units of distance
 
-You can see that in the data we just read in the `coordsys` specifies that it is already aligned to the [CTF coordinate system](/faq/coordsys#details-of-the-ctf-coordinate-system). This MRI was not read from the original DICOM images, but was in the past already processed using the CTF MRIConverter tool. We will get back to this in the next section.
+You can see that in the data we just read in the `coordsys` specifies that it is already aligned to the [CTF coordinate system](/faq/source/coordsys/#details-of-the-ctf-coordinate-system). This MRI was not read from the original DICOM images, but was in the past already processed using the CTF MRIConverter tool. We will get back to this in the next section.
 
 We can check the overall quality of the MRI image using **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)**, which allows us to browse through the whole volume.
 
@@ -49,7 +49,7 @@ Things to pay attention to when judging the quality of the MRI are
 - is the MRI image of good quality overall?
 - is the coverage complete, including the tip of the nose, back and top of the head and the ears? Complete coverage is especially important for EEG, as the headmodel includes the scalp.
 - is the MRI contrast homogenous over the whole volume? If not, consider **[ft_volumebiascorrect](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumebiascorrect.m)**.
-- do you see the fiducials that you expect, such as vitamine-E capsules? In this case there are [earmold markers](/faq/how_are_the_lpa_and_rpa_points_defined/#the-lparpa-in-the-donders-meg-and-mri-labs) along the ear canals, and a marker behind the right ear (for a left/right check).
+- do you see the fiducials that you expect, such as vitamine-E capsules? In this case there are [earmold markers](/faq/source/anat_landmarks/#the-lparpa-in-the-donders-meg-and-mri-labs) along the ear canals, and a marker behind the right ear (for a left/right check).
 - is the part of the MRI outside the head (i.e., the air) uniform and black? If not, you might be able to clean it up with  **[ft_defacevolume](https://github.com/fieldtrip/fieldtrip/blob/master/ft_defacevolume.m)**.
 - are the anatomical landmarks at the expected coordinates? In this case the nasion is at (116,0,0) mm, the left ear at (0,72,0) mm, the right ear at (0,-71,0) mm, in line with the CTF convention. If not, you will have to realign the MRI to the desired coordinate system (see next section).
 
@@ -57,7 +57,7 @@ Things to pay attention to when judging the quality of the MRI are
 
 The EEG head model needs to be expressed in the same coordinate system as the electrodes and the source model. It is not really relevant which specific coordinate system is used, as long as all are consistently [aligned](/faq/source/anat_coreg).
 
-Using **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** we can check the orientation of the axes and the position of the origin by looking at the numbers taht are printed on screen. Alternatively, we can make a 3D image with **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)**. In the command window it will print that the positive x-axis is pointing towards "anterior", the positive y-axis is pointing towards the "left" and the positive z-axis is pointing towards "superior", in line with the CTF convention. You can also see this in the figure, which has the x-axis (red), y-axis (green) and z-axis (blue) pointing in these three directions of the head. The figure also reveals that the y-axis passes through both ears, consistent with the [convention](/faq/how_are_the_lpa_and_rpa_points_defined/#the-lparpa-in-the-donders-meg-and-mri-labs) at the Donders Centre for Cognitive Neuroimaging (DCCN).
+Using **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/ft_sourceplot.m)** we can check the orientation of the axes and the position of the origin by looking at the numbers taht are printed on screen. Alternatively, we can make a 3D image with **[ft_determine_coordsys](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_determine_coordsys.m)**. In the command window it will print that the positive x-axis is pointing towards "anterior", the positive y-axis is pointing towards the "left" and the positive z-axis is pointing towards "superior", in line with the CTF convention. You can also see this in the figure, which has the x-axis (red), y-axis (green) and z-axis (blue) pointing in these three directions of the head. The figure also reveals that the y-axis passes through both ears, consistent with the [convention](/faq/source/anat_landmarks/#the-lparpa-in-the-donders-meg-and-mri-labs) at the Donders Centre for Cognitive Neuroimaging (DCCN).
 
     ft_determine_coordsys(mri)
     % rotate the anatomical MRI around and pay attention to the labels along the axes

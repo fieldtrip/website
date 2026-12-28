@@ -1,6 +1,6 @@
 ---
 title: Dipole fitting of combined MEG/EEG data
-tags: [natmeg2014, meg+eeg, dipole, meg-audodd]
+tags: [natmeg2014, meg-eeg, dipole, meg-audodd]
 category: tutorial
 weight: 85
 redirect_from:
@@ -87,7 +87,7 @@ It is possible to visualize the anatomical MRI using the **[ft_sourceplot](https
 
 {% include image src="/assets/img/workshop/natmeg2014/dipolefitting/natmeg_dip_mri_orig.png" width="500" %}
 
-You can see that the MRI is displayed upside down. That in itself is not a problem, as long as the coordinate system correctly describes the MRI. This [frequently asked question](/faq/source/anat_upsidedown) explains why it is not a problem. However, if you click around in the MRI and look how the [x y z] position in the lower right panel is updated, you should recognize that the MRI is not coregistered with the [Neuromag head coordinate system](/faq/coordsys#details_of_the_neuromag_coordinate_system).
+You can see that the MRI is displayed upside down. That in itself is not a problem, as long as the coordinate system correctly describes the MRI. This [frequently asked question](/faq/source/anat_upsidedown) explains why it is not a problem. However, if you click around in the MRI and look how the [x y z] position in the lower right panel is updated, you should recognize that the MRI is not coregistered with the [Neuromag head coordinate system](/faq/source/coordsys/#details-of-the-neuromag-coordinate-system).
 
 ### Coregister the anatomical MRI to the MEG coordinate system
 
@@ -353,7 +353,7 @@ As before, we also compute the difference waveform, i.e. the [mismatch negativit
 
 ### Fit a dipole model to the MEG data
 
-Having constructed the volume conduction model and completed the processing of the channel level data, we can investigate how well the data can be modeled with an Equivalent current Dipole (ECD) model. Since we expect activity in both auditory cortices, we will use a two-dipole model. Scanning the whole brain with two separate dipoles is not possible, but we can also start with the assumption that the two dipoles are symmetric. In the [Neuromag coordinate system](/faq/coordsys#details_of_the_neuromag_coordinate_system) the x-axis runs from the right to the left, hence we specify symmetry along the x-direction.
+Having constructed the volume conduction model and completed the processing of the channel level data, we can investigate how well the data can be modeled with an Equivalent current Dipole (ECD) model. Since we expect activity in both auditory cortices, we will use a two-dipole model. Scanning the whole brain with two separate dipoles is not possible, but we can also start with the assumption that the two dipoles are symmetric. In the [Neuromag coordinate system](/faq/source/coordsys/#details-of-the-neuromag-coordinate-system) the x-axis runs from the right to the left, hence we specify symmetry along the x-direction.
 
     cfg = [];
     cfg.latency = [0.080 0.110];
@@ -629,7 +629,7 @@ One solution would be to inflate the scalp mesh a bit, i.e. to scale it a bit ou
 
 This does address the problem, however also causes the skin to become thicker all-over.
 
-A better approach is to return to the segmented anatomical MRI and to use image processing tools to fix the segmentation. The tools we will use are [imerode](http://www.mathworks.nl/help/images/ref/imerode.html) and [imdilate](http://www.mathworks.nl/help/images/ref/imdilate.html). Their effect is demonstrated in one of the [frequently asked questions](/faq/how_can_i_fine-tune_my_bem_volume_conduction_model#converting_segmentation_to_segmentation).
+A better approach is to return to the segmented anatomical MRI and to use image processing tools to fix the segmentation. The tools we will use are [imerode](http://www.mathworks.nl/help/images/ref/imerode.html) and [imdilate](http://www.mathworks.nl/help/images/ref/imdilate.html). Their effect is demonstrated in one of the [frequently asked questions](/faq/source/bem_finetune/#converting-segmentation-to-segmentation).
 
 Here we will divert from FieldTrip and use some off-the-shelf MATLAB code. We start by copying the 3-D arrays of the segmentation into three separate variables. Using \|, i.e. the logical “OR” operator, we can combine the brain skull and scalp into filled volumes.
 

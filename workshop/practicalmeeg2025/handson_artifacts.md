@@ -210,7 +210,7 @@ You can see that without changing the threshold it identified around 90 blinks. 
     cfg.artfctdef.reject = 'complete';
     data_clean = ft_rejectartifact(cfg, data);
 
-The EOG detection above makes use of **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)**, which filters, transforms and combines channels. This is especially useful in cases the artifacts are visible on many channels. We can also use it on the EEG channels, or on the frontal MEG channels. The procedure is explained in more detail [here](/tutorial/automatic_artifact_rejection/#iii-z-transforming-the-filtered-data-and-averaging-it-over-channels)
+The EOG detection above makes use of **[ft_artifact_zvalue](https://github.com/fieldtrip/fieldtrip/blob/master/ft_artifact_zvalue.m)**, which filters, transforms and combines channels. This is especially useful in cases the artifacts are visible on many channels. We can also use it on the EEG channels, or on the frontal MEG channels. The procedure is explained in more detail [here](/tutorial/preproc/automatic_artifact_rejection/#iii-z-transforming-the-filtered-data-and-averaging-it-over-channels)
 
 #### Exercise 1
 
@@ -321,7 +321,7 @@ After we are done with adding, removing and/or updating the marked artifacts, we
 
 ### Using the summary mode to remove artifacts
 
-The **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** function that we used before with the **channel** mode also has the **trial** and the **summary** mode. The summary mode can be very efficient in quickly processing large amounts of data. It computes a summary metric (for example the variance) for every channel and every trial and displays that. Furthermore, it displays the maximum variance over all channels, and the maxium variance over all trials. That allows you to quickly identify trials or channels with large variance, which is indicative of there being an artifact. The function is explained in more detail [here](/tutorial/visual_artifact_rejection/#manual-artifact-rejection---display-a-summary).
+The **[ft_rejectvisual](https://github.com/fieldtrip/fieldtrip/blob/master/ft_rejectvisual.m)** function that we used before with the **channel** mode also has the **trial** and the **summary** mode. The summary mode can be very efficient in quickly processing large amounts of data. It computes a summary metric (for example the variance) for every channel and every trial and displays that. Furthermore, it displays the maximum variance over all channels, and the maxium variance over all trials. That allows you to quickly identify trials or channels with large variance, which is indicative of there being an artifact. The function is explained in more detail [here](/tutorial/preproc/visual_artifact_rejection/#manual-artifact-rejection---display-a-summary).
 
 In this case we have very different channel types with very different units (V, T, T/m), which makes the variance not comparable over the channels. We could use the `cfg.eegscale`, `cfg.gradscale` and `cfg.magscale` options to make the channels more numerically comparable, however here we will just look at the different channel types sequentially.
 

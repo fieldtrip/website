@@ -83,7 +83,7 @@ And plot this using a schematic layout of the channels.
 
 {% include image src="/assets/img/getting_started/opm_fil/figure1.png" width="500" %}
 
-This does not follow the position of the channels over the head, but simply puts them in a regular grid. There are multiple options for this; it is explained in more detail in the [layout tutorial](/tutorial/layout/#creating-a-schematic-ieeg-layout).
+This does not follow the position of the channels over the head, but simply puts them in a regular grid. There are multiple options for this; it is explained in more detail in the [layout tutorial](/tutorial/plotting/layout/#creating-a-schematic-ieeg-layout).
 
 ## Spatial position and orientation of sensors
 
@@ -121,7 +121,7 @@ We could in principle now continue with further coregistration, using either one
 
 Now that the coordinate system is well defined, we can make a better layout that represents the channels relative to their location on the head.
 
-Since it is not a whole head MEG array, but a small array with limited coverage, it is recommended not to make a whole-head pancake plot of it, as the coverage would be rather small. Instead we can use an orthographic projection from the upper-right side of the subject to get a good view on the sensor array. This is also explained in the [layout tutorial](/tutorial/layout/#creating-a-layout-from-sensor-positions) where an example is presented for a view of the MEG helmet from the left and from the right.
+Since it is not a whole head MEG array, but a small array with limited coverage, it is recommended not to make a whole-head pancake plot of it, as the coverage would be rather small. Instead we can use an orthographic projection from the upper-right side of the subject to get a good view on the sensor array. This is also explained in the [layout tutorial](/tutorial/plotting/layout/#creating-a-layout-from-sensor-positions) where an example is presented for a view of the MEG helmet from the left and from the right.
 
     cfg = [];
     cfg.grad = grad;

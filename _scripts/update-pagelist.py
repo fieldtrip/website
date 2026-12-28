@@ -51,6 +51,8 @@ def tree_to_menu(tree, base=""):
         else:
             item["title"] = key
         item["link"] = '/' + dirname[len(rootdir)+1:] + '/'
+        if item["link"] == '/index/':
+            item["link"] = '/'
         if "nav_order" in page and page["nav_order"]:
             item["nav_order"] = page["nav_order"]
         else:

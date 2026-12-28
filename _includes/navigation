@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-md navbar-light bg-light sticky-top">
+<nav class="navbar navbar-expand-xl navbar-light bg-light sticky-top">
   <a class="navbar-brand" href="/">
     <img src="/assets/img/fieldtriplogo-75.png" width="75" alt="FieldTrip logo">
   </a>

@@ -1,4 +1,4 @@
 ---
 layout: tag
-tag: meg+eeg
+tag: meg-eeg
 ---

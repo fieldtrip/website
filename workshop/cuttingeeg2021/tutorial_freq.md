@@ -7,7 +7,7 @@ tags: [cuttingeeg2021, eeg-language]
 
 In this tutorial we will be looking at frequency analysis, and specifically on time-frequency analysis on short time scales (around the stimulus) and long time scales (over the course of hours). This tutorial is an adaptation from [this](/tutorial/sensor/timefrequencyanalysis) and [this](/tutorial/sensor/sleep) tutorial, using an EEG dataset that was recorded in a language experiment.
 
-Using this tutorial you will learn how to do EEG preprocessing, time-frequency analysis and continuous analysis (as if it were sleep or resting-state data). After this tutorial, you could continue with the [tutorials on statistics](/tutorial/#statistics), or with one of the example scripts on using general linear modeling (GLM) on [time series data](/example/stats/glm_timeseries) or over [trials](/example/stats/glm_trials).
+Using this tutorial you will learn how to do EEG preprocessing, time-frequency analysis and continuous analysis (as if it were sleep or resting-state data). After this tutorial, you could continue with the [tutorials on statistics](/tutorial/#statistical-analysis), or with one of the example scripts on using general linear modeling (GLM) on [time series data](/example/stats/glm_timeseries) or over [trials](/example/stats/glm_trials).
 
 We assume that you are already familiar with the basic concepts of EEG processing, that you know how to use MATLAB, and that you have some idea on how to use FieldTrip. The focus will be on explaining the strategy used for data analysis, i.e. building a FieldTrip analysis pipeline, and explaining the options relevant for the analysis.
 
@@ -562,6 +562,6 @@ In this tutorial we demonstrated EEG preprocessing, event-related potentials (ER
 The next steps in the analysis that are not covered here would consist of processing the data from more participants and doing statistics. You could continue with one of the following:
 
 - Creating a clean and efficient [analysis script](/tutorial/scripting)
-- You can follow one of the [tutorials on statistics](/tutorial#statistics)
+- You can follow one of the [tutorials on statistics](/tutorial/#statistical-analysis)
 - You can look at the example scripts for [GLM on time series data](/example/stats/glm_timeseries) or [GLM over trials](/example/stats/glm_trials)
 - You can have a look at the [sleep tutorial](/tutorial/sensor/sleep) to learn more about the analysis of long continuous recordings

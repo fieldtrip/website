@@ -28,9 +28,19 @@
 
 .main-page-content {
   margin-bottom: 2rem;
+  overflow-wrap: break-word;
 }
-.main-page-content p {
-  text-align: justify;
+.main-page-content img {
+  max-width: 100%;
+  height: auto;
+}
+.main-page-content iframe {
+  max-width: 100%;
+}
+.main-page-content iframe[src*="youtube"],
+.main-page-content iframe[src*="vimeo"] {
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 h1 {

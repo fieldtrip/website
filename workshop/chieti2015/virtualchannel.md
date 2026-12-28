@@ -60,7 +60,7 @@ Best is always to check the coordinate system of the MRI.
 {% include image src="/assets/img/workshop/chieti2015/virtualchannel/screen_shot_2015-09-17_at_09.36.22.png" width="500" %}
 
 {% include markup/skyblue %}
-Click around in the figure and look at the "bti" head coordinates that are printed in the screen. Subsequently look up the definition of the 4D/BTi head coordinate system in this [frequently asked question](/faq/coordsys#details_of_the_4dbti_coordinate_system).
+Click around in the figure and look at the "bti" head coordinates that are printed in the screen. Subsequently look up the definition of the 4D/BTi head coordinate system in this [frequently asked question](/faq/source/coordsys/#details-of-the-bti4d-coordinate-system).
 
 You can see that the orientation of the MRI is not as expected. Especially annoying is that it has a left-right flip. Note that each voxel's coordinates are technically OK, but the interpretation of the figure will be easier if the MRI is resliced on a voxel grid that is aligned along the axes of the 4D/BTi coordinate system.
 {% include markup/end %}
@@ -313,7 +313,7 @@ Using the cross-spectral density matrix, we can do the beamformer estimate of th
 The source reconstruction contains the power at each grid location, but also the noise. Explore the structure, especially "source.avg". Can you find the power and the noise estimate? Why is the estimate not computed for all grid locations?
 {% include markup/end %}
 
-The beamformer can be biassed to deep locations, since noise gets projected to locations with a very small lead field (deep inside the head). The neural activity index allows for compensating for the depth bias, as [explained here](/tutorial/beamformer#neural_activity_index).
+The beamformer can be biassed to deep locations, since noise gets projected to locations with a very small lead field (deep inside the head). The neural activity index allows for compensating for the depth bias, as [explained here](/tutorial/source/beamformer/#neural-activity-index).
 
 Using ft_sourcedescriptives we compute the neural activity index, i.e. the ratio between power and the projected noise estimate.
 

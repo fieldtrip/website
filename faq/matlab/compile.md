@@ -50,7 +50,7 @@ cd ../test
 make
 ```
 
-Please see [this page](/development/realtime/buffer#compiling_the_code) for more detailed instructions.
+Please see [this page](/development/realtime/buffer/) for more detailed instructions.
 
 ## Peer distributed computing
 

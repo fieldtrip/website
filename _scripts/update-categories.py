@@ -45,6 +45,13 @@ for (root,dirs,files) in os.walk(rootdir, topdown=True):
 for category in allcategories:
     allcategories[category].sort(key=lambda x: x['link'])
 
+# remove the files for categories that are not used any more
+for directory, extension in [('_data/categories', '.yml'), ('category', '.md')]:
+    for file in os.listdir(f"{rootdir}/{directory}"):
+        name, ext = os.path.splitext(file)
+        if ext == extension and name not in [str(category) for category in allcategories]:
+            os.remove(f"{rootdir}/{directory}/{file}")
+
 # update the yaml files
 for category in allcategories:
     with open(f"{rootdir}/_data/categories/{category}.yml", 'w') as file:

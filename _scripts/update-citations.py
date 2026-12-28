@@ -44,7 +44,7 @@ while len(remaining):
     # go through the list in small batches
     if len(remaining)>10:
         subset = remaining[0:10]
-        remaining = remaining[11:]
+        remaining = remaining[10:]
     else:
         subset = remaining
         remaining = []

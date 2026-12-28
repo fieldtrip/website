@@ -13,7 +13,7 @@ This tutorial demonstrates how to analyze a functional near-infrared spectroscop
 
 By the end of this tutorial, you will be able to read in fNIRS data, segment it and apply different pre-processing steps. This tutorial thus also serves as a kind of general introduction into the basic fundamentals of FieldTrip. You will also learn how to create basic visualizations of the data such as plotting single traces or topographic mapping. Finally, in this tutorial you will compute time-locked averages from the segmented data.
 
-This tutorial does not show how to deal with bad channels as it only operates on single channel data. You can find more information about [how to remove bad channels](/tutorial/nirs_multichannel#remove_bad_channels) and generally how to analyise multiple channels in the [preprocessing and averaging of multi-channel NIRS data](/tutorial/nirs/nirs_multichannel) tutorial.
+This tutorial does not show how to deal with bad channels as it only operates on single channel data. You can find more information about [how to remove bad channels](/tutorial/nirs/nirs_multichannel/#remove-bad-channels) and generally how to analyise multiple channels in the [preprocessing and averaging of multi-channel NIRS data](/tutorial/nirs/nirs_multichannel) tutorial.
 
 ## Background
 
@@ -122,7 +122,7 @@ Let us dive deeper into our data for now. For having a quick look at our data, w
 
 _Figure 2: Display of raw data in the databrowser._
 
-Using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**, you can also cut out pieces of your data that you do not need. For instance, if you have started the recording while putting the optodes in place, you will probably have a chunk of data at the start of the recording that you don't need and which contains very high (not brain-related) values that rapidly fluctuate. It is useful to cut these pieces out (trimming). In the tutorial dataset, this is not needed, but see here for an [illustration of how trimming works within ft_databrowser](/tutorial/visual_artifact_rejection#use_ft_databrowser_to_mark_the_artifacts_manually).
+Using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**, you can also cut out pieces of your data that you do not need. For instance, if you have started the recording while putting the optodes in place, you will probably have a chunk of data at the start of the recording that you don't need and which contains very high (not brain-related) values that rapidly fluctuate. It is useful to cut these pieces out (trimming). In the tutorial dataset, this is not needed, but see here for an [illustration of how trimming works within ft_databrowser](/tutorial/preproc/visual_artifact_rejection/#use-ft_databrowser-to-mark-the-artifacts).
 
 Additionally, we'll from here select just one pair of channels, to reduce the complexity for those new to fNIRS analyses.
 

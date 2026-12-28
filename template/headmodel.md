@@ -65,7 +65,7 @@ As of August 23, 2018, the hdr-field has been removed from the data structures i
 
 ## skin
 
-This directory contains a triangulated high-resolution geometrical description of the skin surface. This skin surface is not used for the BEM model itself, but can be used for visualization. Just like the BEM model, it is expressed in [MNI coordinates](/faq/coordsys/#details-of-the-mni-coordinate-system) in mm.
+This directory contains a triangulated high-resolution geometrical description of the skin surface. This skin surface is not used for the BEM model itself, but can be used for visualization. Just like the BEM model, it is expressed in [MNI coordinates](/faq/source/coordsys/#details-of-the-mni-coordinate-system) in mm.
 
 You can load and visualize it with
 

@@ -339,7 +339,7 @@ If you see artifacts in your figure, see [this FAQ](/faq/plotting/opacityrenderi
 
 Note the boundary effects, in particular for the lower frequency bins, i.e. the blue (or white) region in the time frequency plane. Within this region, no power values are calculated. The reason for this is that for the corresponding time points, the requested timewindow is not entirely filled with data. For example, for 2 Hz the time window has a length of 3.5 s (7 cycles for 2 cycles/s = 3.5 s), this does not fit in the 2.3 sec window that is preprocessed and therefore there is no estimate of power. For 5 Hz the window has a length of 1.4 s (7 cycles for 5 cycles/s = 1.4 s). We preprocessed data between t = -.8 sec and t = 1.5 sec so the first power value is assigned to t= -0.1 (since -.8 + (0.5 \* 1.4) = -0.1). Because of these boundary effects it is important to apply **[ft_freqanalysis ](https://github.com/fieldtrip/fieldtrip/blob/master/ft_freqanalysis.m)** to a larger time window to get all the time frequency points for your time window of interest. This requires some thinking ahead when designing your experiment, because inclusion of data from epochs-of-non-interest might contaminate your data with artifacts or other unwanted data features (e.g., stimulus-offset related rebounds).
 
-If you would like to learn more about plotting of time-frequency representations, please see the [visualization](#Visualization) section.
+If you would like to learn more about plotting of time-frequency representations, please see the [visualization](#visualization) section.
 
 #### Exercise 4
 
@@ -423,7 +423,7 @@ Plot the result
 
 _Figure: Time-frequency representations of power calculated using multitapers._
 
-If you would like to learn more about plotting of time-frequency representations, please see the [visualization](#Visualization) section.
+If you would like to learn more about plotting of time-frequency representations, please see the [visualization](#visualization) section.
 
 #### Exercise 5
 
@@ -488,4 +488,4 @@ _Figure: Time-frequency representations of power calculated using Morlet wavelet
 Adjust `cfg.width` for the wavelets and see how the TFRs change.
 {% include markup/end %}
 
-If you would like to learn more about plotting of time-frequency representations, please see [visualization](#Visualization).
+If you would like to learn more about plotting of time-frequency representations, please see [visualization](#visualization).

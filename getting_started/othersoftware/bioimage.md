@@ -1,6 +1,6 @@
 ---
 title: Getting started with BioImage Suite
-tags: [dataformat, bioimagesuite, bioimage, ieeg, ecog, seeg, localization]
+tags: [dataformat, bioimagesuite, ieeg, ecog, seeg, localization]
 category: getting_started
 redirect_from:
     - /getting_started/bioimage/

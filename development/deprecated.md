@@ -19,7 +19,7 @@ FieldTrip is developed in a continuous fashion, i.e. there are no fixed or sched
 
 Typically we will try to keep FieldTrip backward compatible whenever we replace a function or an option with something else. However, it is not possible to maintain backward compatibility forever. That is why specific functionality is _deprecated_. This page tries to give an overview of deprecated functions and/or functionality.
 
-The [code development guidelines](/development/guideline/code?&#document_deprecated_source_code) explain how you (as developer) should deal with deprecating functions, options or other pieces of functionality.
+The [code development guidelines](/development/guideline/code/#document-deprecated-source-code) explain how you (as developer) should deal with deprecating functions, options or other pieces of functionality.
 
 ## Overview of deprecated functions
 

@@ -275,7 +275,7 @@ Adjust `cfg.width` and see how the TFRs change.
 {% include markup/end %}
 
 If you would like to learn more about plotting of time-frequency
-representations, please see the [visualization section](#Visualization) or the
+representations, please see the [visualization section](#visualization) or the
 [plotting tutorial](/tutorial/plotting).
 
 ## Part II: Spectral analysis on EEG resting state data

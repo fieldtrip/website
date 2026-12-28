@@ -1,6 +1,6 @@
 ---
 title: Preprocessing and event-related activity in combined MEG/EEG data
-tags: [natmeg2014, meg+eeg, raw, preprocessing, meg-audodd]
+tags: [natmeg2014, meg-eeg, raw, preprocessing, meg-audodd]
 category: tutorial
 weight: 40
 redirect_from:

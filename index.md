@@ -82,7 +82,7 @@ _These are recent citations on [Pubmed](https://pubmed.ncbi.nlm.nih.gov/21253357
       {% assign pmcid = item[1].articleids | where: "idtype", "pmcid" %}
       {% assign pmcid = pmcid[0].value %}
   
-<h3>{{ title }}</h3>
+<h3 id="{{ title | downcase | remove: "'" | slugify }}">{{ title }}</h3>
 
 {%- if issue.size == 0 -%}
 {{ authors }} <em>{{ fulljournalname }}, {{ pubdate }}; {{ volume }}:{{ pages }}.</em>

@@ -15,7 +15,7 @@ In this tutorial you will learn about applying beamformer techniques in the freq
 
 It is expected that you understand the previous steps of preprocessing and filtering and understand the essence of (time-)frequency analysis of the sensor data. Some understanding of the options for computing the head model and forward lead field is also useful. Also you should be at least familiar with how to compute coherence on the sensor-level data before diving into the source-level.
 
-This tutorial will not cover the time-domain option for LCMV/SAM beamformers nor beamformers applied to evoked/averaged data (although see [the appendix](/tutorial/beamformingextended#appendix_1computation_of_virtual_meg_channels_in_source-space) and [here](/tutorial/source/beamformer_lcmv) for an example). Also, we will not provide a full-fledged background on coherence or other connectivity measures. For more information on coherence, you should either read the [sensor level tutorial](/tutorial/sensor/sensor_analysis) or the [coherence tutorial](/tutorial/connectivity/coherence). Other connectivity measures such as Granger causality and a more elaborate explanation of undirected and directed connectivity analysis can be found in the [connectivity tutorial](/tutorial/connectivity).
+This tutorial will not cover the time-domain option for LCMV/SAM beamformers nor beamformers applied to evoked/averaged data (although see [here](/tutorial/source/beamformer_lcmv) for an example). Also, we will not provide a full-fledged background on coherence or other connectivity measures. For more information on coherence, you should either read the [sensor level tutorial](/tutorial/sensor/sensor_analysis) or the [coherence tutorial](/tutorial/connectivity/coherence). Other connectivity measures such as Granger causality and a more elaborate explanation of undirected and directed connectivity analysis can be found in the [connectivity tutorial](/tutorial/connectivity).
 
 ## Background
 
@@ -223,7 +223,7 @@ As mentioned in the Background, it is ideal to contrast the activity of interest
     -   Activity contrasted with estimated noise
     -   Use normalized leadfields
 
-The latter two cases are covered in [another tutorial](/tutorial/beamformer#source_analysiswithout_contrasting_condition) that we will not deal with today.
+The latter two cases are covered in [another tutorial](/tutorial/source/beamformer/#source-analysis-without-contrasting-condition) that we will not deal with today.
 
 The null hypothesis for both options in (1) is that the data (thus also the noise-level) in these conditions are the same, and thus the best spatial filter is the one computed using both these conditions together (also known as ['common filters'](/example/source/beamformer_commonfilter)). This common filter is then applied separately to each condition.
 
@@ -493,7 +493,7 @@ How do all these beamforming result relate to the [sensor level analysis](/tutor
 
 We demonstrated how to apply the DICS beamformer algorithm in the frequency domain. The essence of a source reconstruction model requires to compute a head- and sourcemodel to derive the leadfields. Here, we showed how to compute a head model (single shell) and forward lead field based on an anatomical template in MNI space. Then, we applied the beamformer to retrieve activity on source level. We interpolated the source level result and plotted it against the template anatomy. Subsequently, options for plotting on slices, orthogonal views, or on the surface were shown. In a next step, we discussed how to identify sources of cortico-muscular coherence using the nearly exact pipeline as for ordinary source reconstruction.
 
-Details on head models can be found [here](/tutorial/source/headmodel_meg) or [here](/example/source/headmodel_various). Another tutorial on beamforming that covers options without contrasting conditions [can be found here](/tutorial/beamformer#source_analysiswithout_contrasting_condition).
+Details on head models can be found [here](/tutorial/source/headmodel_meg) or [here](/example/source/headmodel_various). Another tutorial on beamforming that covers options without contrasting conditions [can be found here](/tutorial/source/beamformer/#source-analysis-without-contrasting-condition).
 Computing event-related fields with [MNE](/tutorial/source/minimumnormestimate) or [LCMV](/tutorial/source/beamformer_lcmv) might be of interest. More information on [common filters can be found here](/example/source/beamformer_commonfilter). See [here for source statistics](/example/stats/source_statistics). If you want to dive deeper into coherence, [take a look here](/tutorial/connectivity/coherence). And in the appendix there is a way described how to [compute virtual meg sensors](/tutorial/source/virtual_sensors).
 
 ## See also these frequently asked questions

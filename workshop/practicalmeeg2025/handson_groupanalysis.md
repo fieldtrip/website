@@ -27,7 +27,7 @@ An important feature of the MEG and EEG data is that it has a spatial temporal s
 
 When parametric statistics are used, one method that addresses this problem is the so-called Bonferroni correction. The idea is if the experimenter is conducting _n_ number of statistical tests then each of the individual tests should be tested under a significance level that is divided by _n_. The Bonferroni correction was derived from the observation that if _n_ tests are performed with an _alpha_ significance level, then the probability that one comes out significantly is smaller than or equal to _n_ times _alpha_ (Boole's inequality). In order to keep this probability lower, we can use an _alpha_ that is divided by _n_ for each test. However, the correction comes at the cost of increasing the probability of false negatives, i.e. the test does not have enough power to reveal differences among conditions.
 
-In contrast to the familiar parametric statistical framework, it is straightforward to solve the MCP in the nonparametric framework. Nonparametric tests offer more freedom to the experimenter regarding which test statistics are used for comparing conditions, and help to maximize the sensitivity to the expected effect. For more details see the publication by [Maris and Oostenveld (2007)](/references_to_implemented_methods#statistical_inference_by_means_of_permutation) and the [Cluster-based permutation tests on event-related fields](/tutorial/stats/cluster_permutation_timelock)
+In contrast to the familiar parametric statistical framework, it is straightforward to solve the MCP in the nonparametric framework. Nonparametric tests offer more freedom to the experimenter regarding which test statistics are used for comparing conditions, and help to maximize the sensitivity to the expected effect. For more details see the publication by [Maris and Oostenveld (2007)](/references_methods/#statistical-inference-by-means-of-permutation) and the [Cluster-based permutation tests on event-related fields](/tutorial/stats/cluster_permutation_timelock)
 and the [Cluster-based permutation tests on time-frequency data](/tutorial/stats/cluster_permutation_freq) tutorials.
 
 ## Procedure
@@ -100,7 +100,7 @@ We can calculate the grand-average over subjects for each of the conditions.
     grandavg_scrambled = ft_timelockgrandaverage(cfg, avg_scrambled{:});
     % "{:}" means to use data from all elements of the cell-array
 
-Now we plot all channels with **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)** to find a channel of interest. Since the data represents virtual-channel timeseries, we cannot use a standard (helmet or head-like) layout. Instead we use a regular ordered layout. See also [this section](/tutorial/layout/#creating-a-schematic-ieeg-layout) in the plotting tutorial. Using the inflated representation of the cortical surface, it would be possible to make a nicer layout, but that is out of scope for this tutorial.
+Now we plot all channels with **[ft_multiplotER](https://github.com/fieldtrip/fieldtrip/blob/master/ft_multiplotER.m)** to find a channel of interest. Since the data represents virtual-channel timeseries, we cannot use a standard (helmet or head-like) layout. Instead we use a regular ordered layout. See also [this section](/tutorial/plotting/layout/#creating-a-schematic-ieeg-layout) in the plotting tutorial. Using the inflated representation of the cortical surface, it would be possible to make a nicer layout, but that is out of scope for this tutorial.
 
     %% virtual channels are not arranged according to a known layout
     cfg = [];
@@ -406,7 +406,7 @@ Also in the non-parametric approach for testing of statistical significance, dif
 
 ### Permutation test based on cluster statistics
 
-FieldTrip also implements a special way to correct for multiple comparisons, which makes use of the feature in the data that the effects at neighbouring timepoints are highly correlated. For more details see the cluster permutation tutorials for [ERFs](/tutorial/stats/cluster_permutation_timelock) and [time frequency data](/tutorial/stats/cluster_permutation_freq) and the publication by [Maris and Oostenveld (2007)](/references_to_implemented_methods#statistical_inference_by_means_of_permutation).
+FieldTrip also implements a special way to correct for multiple comparisons, which makes use of the feature in the data that the effects at neighbouring timepoints are highly correlated. For more details see the cluster permutation tutorials for [ERFs](/tutorial/stats/cluster_permutation_timelock) and [time frequency data](/tutorial/stats/cluster_permutation_freq) and the publication by [Maris and Oostenveld (2007)](/references_methods/#statistical-inference-by-means-of-permutation).
 
 If your channels in the data are close to each other, you can also use the feature that neighbouring channels are likely to show similar effects. This requires that you specify which channels are neighbours, see **[ft_prepare_neighbours](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_neighbours.m)**. In this case we will not assume that neighbouring patches see the same thing, and will only rely on clustering over the time axis.
 

@@ -315,7 +315,7 @@ For 2D plotting of the channel data, FieldTrip makes use of so-called [layouts](
 {% include image src="/assets/img/tutorial/mouse_eeg/figure8.png" width="500" %}
 _Figure: Outline of the desired image for the channel layout._
 
-The bregma and lambda points are located along the anterio-posterior axis of the [Paxinos](/faq/coordsys/#details-on-the-paxinos-franklin-mouse-coordinate-system) coordinate system. The electrode array has been carefully aligned with the anterio-posterior axis between bregma and lambda points. As the coordinate system origin (0,0), the array was placed such that the bregma point is located in the middle of the 4th row of the electrode array.
+The bregma and lambda points are located along the anterio-posterior axis of the [Paxinos](/faq/source/coordsys/#details-on-the-paxinos-franklin-mouse-coordinate-system) coordinate system. The electrode array has been carefully aligned with the anterio-posterior axis between bregma and lambda points. As the coordinate system origin (0,0), the array was placed such that the bregma point is located in the middle of the 4th row of the electrode array.
 
 For the layout of the EEG array, we start with a photo of the electrode arrangement taken from Lee et al. (2011) Journal of Visualized Experiments ([video](http://www.jove.com/video/2562/high-density-eeg-recordings-freely-moving-mice-using-polyimide-based), [pdf](http://www.jove.com/pdf/2562/jove-protocol-2562-high-density-eeg-recordings-freely-moving-mice-using-polyimide-based)).
 
@@ -588,7 +588,7 @@ _Figure: determine the initial units and coordinate system._
 
 This gives a figure that shows the origin as a white sphere, the x-axis in red, the y-axis in green and the z-axis in blue (remember "RGB"). The positive x-axis points to right, the y-axis to inferior, the z-axis to anterior. Hence the MRI is expressed in a RIA (right-inferior-anterior) coordinate system.
 
-We notice that the origin is not at Bregma, nor at the interaural point. Both the direction of the axes and the origin are inconsistent with the desired [coordinate system](/faq/coordsys#details_on_the_paxinos-franklin_mouse_coordinate_system), hence we have to realign the anatomical MRI.
+We notice that the origin is not at Bregma, nor at the interaural point. Both the direction of the axes and the origin are inconsistent with the desired [coordinate system](/faq/source/coordsys/#details-on-the-paxinos-franklin-mouse-coordinate-system), hence we have to realign the anatomical MRI.
 
 Furthermore, we notice that the unit has been estimated as 'cm' and that the scale of the mouse brain is incorrect. The white sphere is 1 cm in diameter, so the brain is way too large. We can correct and check this, now plotting it with 15 mm axes and a 1 mm white sphere at the origin.
 

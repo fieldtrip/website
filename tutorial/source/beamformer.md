@@ -188,7 +188,7 @@ If you are not contrasting the activity of interest against another condition or
 
 ## Source Analysis
 
-At this point we have computed all necessary ingredients for the beamformer source analysis. As mentioned in the [background](/tutorial/beamformer#background) section, it is ideal to contrast the activity of interest against some control.
+At this point we have computed all necessary ingredients for the beamformer source analysis. As mentioned in the [background](/tutorial/source/beamformer/#background) section, it is ideal to contrast the activity of interest against some control.
 
 1.  Suitable control windows are, for example:
     - Activity contrasted with baseline (example shown here dataPost - dataPre)
@@ -216,7 +216,7 @@ Using the cross-spectral density and the lead field matrices a spatial filter is
 
     sourcePost_nocon = ft_sourceanalysis(cfg, freqPost);
 
-The purpose of cfg.dics.projectnoise will become more clear in the section on the [neural activity index](/tutorial/beamformer#neural-activity-index). The purpose of lambda is discussed in Exercise 6.
+The purpose of cfg.dics.projectnoise will become more clear in the section on the [neural activity index](/tutorial/source/beamformer/#neural-activity-index). The purpose of lambda is discussed in Exercise 6.
 
 Save the output:
 

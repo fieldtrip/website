@@ -23,7 +23,7 @@ In this tutorial you will learn:
 - How to apply adaptive multipole modeling (AMM) for motion artifact cleaning
 - How to compare the effectiveness of different denoising approaches
 
-This tutorial assumes that you have some experience with MEG data and are familiar with the basic preprocessing workflow. It focuses specifically on denoising techniques for OPM data. For a more general introduction to MEG preprocessing see the [event-related averaging and MEG planar gradient](/tutorial/eventrelatedaveraging) tutorial and for OPM data processing see the [OPM preprocessing tutorial](/tutorial/sensor/opm_preprocessing).
+This tutorial assumes that you have some experience with MEG data and are familiar with the basic preprocessing workflow. It focuses specifically on denoising techniques for OPM data. For a more general introduction to MEG preprocessing see the [event-related averaging and MEG planar gradient](/tutorial/eventrelatedaveraging) tutorial and for OPM data processing see the [OPM preprocessing tutorial](/tutorial/sensor/preprocessing_opm).
 
 The denoising techniques demonstrated here are particularly relevant for OPM recordings in environments with residual magnetic fields, where movement artifacts and environmental noise can significantly degrade data quality. Note that denoising is not a substitute for good experimental design - proper MSR shielding, nulling coils, and minimizing participant movement are still essential.
 

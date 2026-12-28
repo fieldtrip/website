@@ -35,4 +35,4 @@ For use in **[ft_sourceplot](https://github.com/fieldtrip/fieldtrip/blob/master/
 
 For method _"surface"_ you don't need to interpolate. However, you have to use a large sphereradius (15 for instance) to pull the source to plot nicely on the surface.
 
-Also see the [plotting tutorial](/tutorial/plotting#plotting#plotting_data_at_the_source_level).
+Also see the [plotting tutorial](/tutorial/plotting).

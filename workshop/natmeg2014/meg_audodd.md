@@ -1,6 +1,6 @@
 ---
 title: Details of the auditory oddball combined MEG/EEG dataset
-tags: [natmeg2014, meg+eeg, meg-audodd]
+tags: [natmeg2014, meg-eeg, meg-audodd]
 redirect_from:
   - /workshop/natmeg/meg_audodd/
 ---

@@ -15,7 +15,7 @@ This tutorial is a shortened version of the tutorial on [designing a custom 3D-p
 
 ### Install and start FieldTrip
 
-If you have not yet done so, [install FieldTrip](/getting_started/installation) and start it with
+If you have not yet done so, [install FieldTrip](/faq/matlab/installation) and start it with
 
     restoredefaultpath
     cd path_to_directory/fieldtrip-xxxxxxxx

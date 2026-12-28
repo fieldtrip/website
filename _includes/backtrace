@@ -10,7 +10,15 @@
 <a href="/documentation">{{ item }}</a> /
 {% else %}
 {% assign thisurl = thisurl | append: "/" | append: item %}
+{% assign folderurl = thisurl | append: "/" %}
+{% assign target = site.pages | where: "url", folderurl | first %}
+{% if thisurl == "/news" or thisurl == "/release" %}
+<a href="/category/{{ item }}/">{{ item }}</a> /
+{% elsif target or forloop.last %}
 <a href="{{ thisurl }}">{{ item }}</a> /
+{% else %}
+{{ item }} /
+{% endif %}
 {% endif %}
 {% endfor %}
 </p></small>

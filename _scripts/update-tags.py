@@ -45,6 +45,13 @@ for (root,dirs,files) in os.walk(rootdir, topdown=True):
 for tag in alltags:
     alltags[tag].sort(key=lambda x: x['link'])
 
+# remove the files for tags that are not used any more
+for directory, extension in [('_data/tags', '.yml'), ('tag', '.md')]:
+    for file in os.listdir(f"{rootdir}/{directory}"):
+        name, ext = os.path.splitext(file)
+        if ext == extension and name not in [str(tag) for tag in alltags]:
+            os.remove(f"{rootdir}/{directory}/{file}")
+
 # update the yaml files
 for tag in alltags:
     with open(f"{rootdir}/_data/tags/{tag}.yml", 'w') as file:

@@ -7,33 +7,37 @@
     {% seo %}
   </head>
 
-  <body>
+  <body class="d-flex flex-column min-vh-100">
     {% include navigation %}
 
-    <div class="container">
-     <div class="row">
-
-        <div class="col-sm-1">
-          {% include left %}
-        </div>
-        <div class="col-sm-8 main-page-content">
+    <main class="container flex-grow-1">
+      <div class="row">
+        <div class="col-12 col-lg-9 main-page-content">
+          {% include backtrace %}
           <h1>Pages tagged with "{{ page.tag }}"</h1>
           {% if site.data.tags[page.tag] != nill %}
+            {% assign list = site.data.tags[page.tag] | sort_natural: "title" %}
             <ul>
-              {% assign list = site.data.tags[page.tag] | sort_natural: "title" %}
               {% for item in list %}
-                <li><a href="{{ item.link }}" {% if page.url == item.link %}style="color: red;"{% endif %}>
+                {% assign link = item.link %}
+                {% if link contains "/_posts/" %}
+                  {% comment %} the data refers to the source file of a post, not to its URL {% endcomment %}
+                  {% assign source = link | remove_first: "/" | append: ".md" %}
+                  {% assign post = site.posts | where: "relative_path", source | first %}
+                  {% assign link = post.url %}
+                {% endif %}
+                <li><a href="{{ link }}" {% if page.url == item.link %}style="color: red;"{% endif %}>
                   {{ item.title }}
                 </a></li>
               {% endfor %}
             </ul>
           {% endif %}
         </div>
-        <div class="col-sm-3">
+        <aside class="col-lg-3 d-none d-lg-block">
           {% include right %}
-        </div>
+        </aside>
       </div>
-    </div>
+    </main>
 
     {% include footer %}
   </body>

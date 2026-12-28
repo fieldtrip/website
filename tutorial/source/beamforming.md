@@ -1,6 +1,6 @@
 ---
 title: Beamforming oscillatory responses in combined MEG/EEG data
-tags: [natmeg2014, meg+eeg, beamforming, meg-audodd]
+tags: [natmeg2014, meg-eeg, beamforming, meg-audodd]
 category: tutorial
 weight: 72
 redirect_from:

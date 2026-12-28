@@ -26,7 +26,7 @@ A successful analysis of EEG signals requires clean data. That is non-trivial fo
 
 The data used in this tutorial is available from our [download server](https://download.fieldtriptoolbox.org/tutorial/tms/) where you can find a single-pulse dataset (used here) and a paired-pulse dataset.
 
-**Measurement:** The data were recorded using two 32-channel TMS-compatible BrainAmp DC Amplifiers (BrainProducts) connected to a 61 channel TMS-compatible EEG cap (EasyCap). Sampling was done at 5kHz with a 1kHz cut-off frequency and with 0.1 microvolt/bit resolution. Please click on the image below for an enlarged image of the [equidistant 61-channel arrangement](/template/layout#triangulated_equidistant_arrangements).
+**Measurement:** The data were recorded using two 32-channel TMS-compatible BrainAmp DC Amplifiers (BrainProducts) connected to a 61 channel TMS-compatible EEG cap (EasyCap). Sampling was done at 5kHz with a 1kHz cut-off frequency and with 0.1 microvolt/bit resolution. Please click on the image below for an enlarged image of the [equidistant 61-channel arrangement](/template/layout/#easycap-triangulated-equidistant-arrangements).
 
 {% include image src="/assets/img/tutorial/tms-eeg/figure1.png" %}
 
@@ -129,7 +129,7 @@ It is important that you clean your data from TMS artifacts _prior_ to any other
 
 We start with the original dataset in BrainVision format which is available [here](https://download.fieldtriptoolbox.org/tutorial/tms/sp/sp_motor.zip). Please be aware that the file is rather large (472 MB) due to the EEG being sampled at 5kHz.
 
-We are interested in what happens in response to the TMS pulse. The TMS pulses are therefore our events of interest and our trials are defined by the pulses. As stated in the background information, event markers are present at the onset of each pulse. We will first have a look at our trials using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**, a convenient tool to browse data directly from disk or in memory (also see this [frequently asked question](/faq/preproc/databrowser)).
+We are interested in what happens in response to the TMS pulse. The TMS pulses are therefore our events of interest and our trials are defined by the pulses. As stated in the background information, event markers are present at the onset of each pulse. We will first have a look at our trials using **[ft_databrowser](https://github.com/fieldtrip/fieldtrip/blob/master/ft_databrowser.m)**, a convenient tool to browse data directly from disk or in memory (also see this [frequently asked question](/faq/plotting/databrowser)).
 
 The complete dataset is rather memory demanding, hence we will only read the segments of interest (i.e. the trials) from disk using **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**. For this purpose we first need to create a trial matrix, which specifies which parts of the data on disk are to be represented as trials. This matrix has three (or more) columns and as many rows as there are trials. The first two columns indicate the sample number in the data file on disk corresponding to the first and last sample of each trial. The third column reflects the so-called offset, i.e. which sample corresponds to time point zero in each trial. The matrix can have additional columns containing information, such as the experimental condition for each trial, the reaction time, etc. The trial matrix is created using **[ft_definetrial](https://github.com/fieldtrip/fieldtrip/blob/master/ft_definetrial.m)** as explained in the [preprocessing - segmenting and reading trial-based EEG and MEG data](/tutorial/preproc/preprocessing) tutorial.
 
@@ -587,7 +587,7 @@ At this point we've removed the ringing/step response and discharge artifact by 
 
 Remember that our data is divided into segments of trials excluding the ringing/step response artifact and the recharging artifact. We are first going to recreate the original trial structure by combining the trial segments. The gaps that we've created by excluding certain segments will first be filled with nans. Afterwards all the segments containing nans will be interpolated. The period containing the muscle artifact will also be replaced by nans so that it can be interpolated as well.
 
-We will first recreate our original trial structure. For this purpose we require the original trl matrix created at the beginning of the tutorial [here](#Visual data inspection).
+We will first recreate our original trial structure. For this purpose we require the original trl matrix created at the beginning of the tutorial [here](#visual-data-inspection).
 
     % Apply original structure to segmented data, gaps will be filled with nans
     cfg     = [];

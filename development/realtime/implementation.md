@@ -47,10 +47,10 @@ This page deals with specific implemenations of the FieldTrip buffer protocol. T
 
 - [viewer](/development/realtime/viewer) is a graphical C++ application to visualize online signals from the FieldTrip buffer
 - [serial_event](/development/realtime/serial_event) is a C application that turns incoming characters from a serial port into FieldTrip buffer events (used for translating TTL pulses in [realtime fMRI](/getting_started/realtime/fmri))
-- [buffer_java#MidiToBuffer](/development/realtime/buffer_java#MidiToBuffer) is a Java application that turns MIDI messages into FieldTrip buffer events
-- [buffer_java#MarkerGUI](/development/realtime/buffer_java#MarkerGUI) is a graphical Java application that allows to write FieldTrip buffer events with a freely chosen _type_ and _value_ string.
+- [buffer_java#MidiToBuffer](/development/realtime/buffer_java/#miditobuffer) is a Java application that turns MIDI messages into FieldTrip buffer events
+- [buffer_java#MarkerGUI](/development/realtime/buffer_java/#markergui) is a graphical Java application that allows to write FieldTrip buffer events with a freely chosen _type_ and _value_ string.
 - [Testing with sine waves and pre-recorded EEG data](/development/realtime/eeg)
-- [Testing with pre-recorded fMRI data](/getting_started/realtime/fmri#testing_with_pre-recorded_fmri_data)
+- [Testing with pre-recorded fMRI data](/getting_started/realtime/fmri/#testing-with-pre-recorded-fmri-data)
 
 ## Recording and playing back online experiments
 

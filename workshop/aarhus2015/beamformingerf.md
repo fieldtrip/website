@@ -1,6 +1,6 @@
 ---
 title: Beamforming evoked fields and potentials in combined MEG/EEG data
-tags: [aarhus2015, meg+eeg, beamforming, erf, lcmv, meg-audodd]
+tags: [aarhus2015, meg-eeg, beamforming, erf, lcmv, meg-audodd]
 redirect_from:
     - /workshop/aarhus/beamformingerf/
 ---
@@ -272,7 +272,7 @@ The source data structure has the following fields:
 
 ### Plotting sources of response related evoked field
 
-The strategy around circumventing the noise bias towards the center of the head has been addressed and the bias itself has been illustrated [here](/tutorial/source/beamforming#plotting_sources_of_oscillatory_beta-band_activity). Here we will contrast the estimated source power of the response interval against the one from the pre-response.
+The strategy around circumventing the noise bias towards the center of the head has been addressed and the bias itself has been illustrated [here](/tutorial/source/beamforming/#plotting-sources-of-oscillatory-beta-band-activity). Here we will contrast the estimated source power of the response interval against the one from the pre-response.
 
     M1=sourcepstM1;
     M1.avg.pow=(sourcepstM1.avg.pow-sourcepreM1.avg.pow)./sourcepreM1.avg.pow;

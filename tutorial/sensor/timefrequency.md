@@ -1,6 +1,6 @@
 ---
 title: Time-frequency analysis of combined MEG/EEG data
-tags: [natmeg2014, meg+eeg, frequency, meg-audodd]
+tags: [natmeg2014, meg-eeg, frequency, meg-audodd]
 category: tutorial
 weight: 65
 redirect_from:
@@ -506,4 +506,4 @@ This tutorial showed how to do time-frequency analysis on a single's subject MEG
 
 As we noted in the introduction, there are more ways of doing a frequency analysis. If you want to know more about how to do wavelet analysis, adaptive time-windows and multitapers, please take a look at standard (MEG only) [time-frequency analysis tutorial](/tutorial/sensor/timefrequencyanalysis), starting at part II. You can copy-paste parts of it into your own script and use them on our dataset.
 
-If you would like to learn more about plotting of time-frequency representations, please see [visualization](#Visualization).
+If you would like to learn more about plotting of time-frequency representations, please see [visualization](#visualization).

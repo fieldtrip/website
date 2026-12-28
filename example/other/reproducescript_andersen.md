@@ -10,7 +10,7 @@ This example script will introduce you to functionality in the FieldTrip toolbox
 
 ## Example 3
 
-Example [1](/example/reproducescript/#example-1) and [2](/example/reproducescript_group/#example-2) were fairly simple analysis pipelines that didn't particularly benefit from _reproducescript_ because the original scripts and data organisation were already clear. Those examples are intended to show how _reproducescript_ works and how it's used. In this example, we apply _reproducescript_ to a published analysis pipeline of MEG data by [Andersen (2018)](https://doi.org/10.3389/fnins.2018.00261). We hope that this will help you to set up your own analysis pipeline using _reproducescript_.
+Example [1](/example/other/reproducescript/#example-1) and [2](/example/other/reproducescript_group/#example-2) were fairly simple analysis pipelines that didn't particularly benefit from _reproducescript_ because the original scripts and data organisation were already clear. Those examples are intended to show how _reproducescript_ works and how it's used. In this example, we apply _reproducescript_ to a published analysis pipeline of MEG data by [Andersen (2018)](https://doi.org/10.3389/fnins.2018.00261). We hope that this will help you to set up your own analysis pipeline using _reproducescript_.
 
 ### Original analysis
 

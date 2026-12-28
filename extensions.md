@@ -16,7 +16,7 @@ If you are preparing a new extension, please also see the
 
 {% assign extensions = site.data.extensions | sort %}
 {% for item in extensions %}
-<h2>{{ item[1].name }}</h2>
+<h2 id="{{ item[1].name | downcase | replace: " ", "-" | remove: "(" | remove: ")" }}">{{ item[1].name }}</h2>
 <p>{{ item[1].description }}</p>
 <p>This extension was authored by {{ item[1].authors }}.</p>
 <p>For more information see <a href="{{ item[1].url }}">here</a >.</p>

@@ -48,7 +48,7 @@ To execute this in combination with MNE, you can modify [this code](https://mne.
 
 #### Compilation
 
-On the command line, change to the "realtime/datasource/BrainAmp" directory and type "make". The Makefile will also work with the MinGW compiler on Windows. You will need to [compile](/development/realtime/reference_implementation#compiling_the_code) the **libbuffer** library first.
+On the command line, change to the "realtime/datasource/BrainAmp" directory and type "make". The Makefile will also work with the MinGW compiler on Windows. You will need to [compile](/development/realtime/reference_implementation/#compiling-the-code) the **libbuffer** library first.
 
 ### Alternative interface using BCI2000
 

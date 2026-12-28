@@ -107,7 +107,7 @@ Additional options should be specified in key-value pairs (see **[ft_read_data](
 
 This returns a 3-D matrix of size Nchans*Nsamples*Ntrials: 5x900x3.
 
-You can explicitly specify the data format (also [see below](#Specifying the low-level reading functions)), e.g.
+You can explicitly specify the data format (also [see below](#specifying-the-low-level-reading-functions)), e.g.
 
     dat = ft_read_data('Subject01.ds', 'dataformat', 'ctf_ds');
 
@@ -238,7 +238,7 @@ To enter interactive mode, i.e, to browse through the volume, use
     cfg.interactive = 'yes';
     ft_sourceplot(cfg, mri)
 
-The anatomical MRI can subsequently be used for e.g., plotting source localization results (see the [plotting tutorial](/tutorial/plotting#plotting_data_at_the_source_level)) or for preparing a headmodel (see the [beamformer tutorial](/tutorial/beamformer#the_forward_model_and_lead_field_matrix)).
+The anatomical MRI can subsequently be used for e.g., plotting source localization results (see the [plotting tutorial](/tutorial/plotting)) or for preparing a headmodel (see the [beamformer tutorial](/tutorial/source/beamformer/#the-forward-model-and-lead-field-matrix)).
 
 ## See also
 

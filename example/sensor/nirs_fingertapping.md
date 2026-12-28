@@ -158,7 +158,7 @@ Contrary to the description in the accompanying publication (see table 1 in the 
 
 ## Converting the MATLAB structure to a FieldTrip raw data structure
 
-Since the data is not stored on disk in a [dataformat](/faq/preproc/datahandling/dataformat) that FieldTrip can directly read, we will circumvent the FieldTrip reading functions as outlined in [this frequently asked question](/faq/how_can_i_import_my_own_dataformat/#circumvent-the-fieldtrip-reading-functions).
+Since the data is not stored on disk in a [dataformat](/faq/preproc/datahandling/dataformat) that FieldTrip can directly read, we will circumvent the FieldTrip reading functions as outlined in [this frequently asked question](/faq/preproc/dataformat/dataformat_own/#circumvent-the-fieldtrip-reading-functions).
 
 We start with constructing a MATLAB data structure according to **[ft_datatype_raw](https://github.com/fieldtrip/fieldtrip/blob/master/utilities/ft_datatype_raw.m)**, as if it were produced by **[ft_preprocessing](https://github.com/fieldtrip/fieldtrip/blob/master/ft_preprocessing.m)**.
 
@@ -212,7 +212,7 @@ We start with constructing a MATLAB data structure according to **[ft_datatype_r
 
 ## Convert the optode montage to a layout for plotting
 
-In FieldTrip we can have a [detailed description](/faq/how_are_electrodes_magnetometers_or_gradiometers_described/#the-definition-of-nirs-sensors) of the NIRS optode placement and how optodes are combined to form channels. However, in this dataset this information is not complete and we cannot make a complete `opto` structure.
+In FieldTrip we can have a [detailed description](/faq/source/sensors_definition/#the-definition-of-nirs-optodes-and-channels) of the NIRS optode placement and how optodes are combined to form channels. However, in this dataset this information is not complete and we cannot make a complete `opto` structure.
 
 This is how far we can get
 

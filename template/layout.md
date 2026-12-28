@@ -287,7 +287,7 @@ The following template layouts are for a sensor array of the Yokogawa MEG system
 
 ## iEEG layouts (ECoG and sEEG)
 
-Intracranial electrodes are in general placed according to a patient-specific implantation scheme, hence we don't have general template layouts. The layout tutorial contains a specific section that shows various ways to make a layout for various [sEEG and ECoG](/tutorial/layout/#making-a-layout-for-ieeg-electrodes) arrangements.
+Intracranial electrodes are in general placed according to a patient-specific implantation scheme, hence we don't have general template layouts. The layout tutorial contains a specific section that shows various ways to make a layout for various [sEEG and ECoG](/tutorial/plotting/layout/#making-a-layout-for-ieeg-electrodes) arrangements.
 
 Furthermore, this section from the **[ft_prepare_layout](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_layout.m)** help is of relevance.
 

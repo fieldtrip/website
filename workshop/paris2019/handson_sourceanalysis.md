@@ -1,6 +1,6 @@
 ---
 title: Reconstructing source activity using beamformers
-tags: [paris2019, meg, sourceanalysis, beamformer, mmfaces]
+tags: [paris2019, meg, sourceanalysis, beamforming, mmfaces]
 ---
 
 {% include markup/skyblue %}

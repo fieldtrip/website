@@ -222,7 +222,7 @@ create mode 100644 ft_welcome.m
 ```
 
 {% include markup/yellow %}
-Follow these [guidelines](/development/guideline/code#svn_log_messages) when writing a log entry.
+Follow these [guidelines](/development/guideline/code/#git-commit-log-messages) when writing a log entry.
 {% include markup/end %}
 
 #### Switch to master

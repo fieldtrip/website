@@ -38,7 +38,7 @@ The aim is to pass the channel=level data between FieldTrip and MNE. Reading is 
 
 ### datatype_raw (one trial) `<->` Raw
 
-For these examples, we'll use the example data of [dataset 10](/faq/datasets#meg-tactile_dipole_fitting). Download [SubjectBraille.zip](https://download.fieldtriptoolbox.org/tutorial/SubjectBraille.zip) and extract the `.ds` folder in a convenient location.
+For these examples, we'll use the example data of [dataset 10](/faq/other/datasets/#meg-tactile). Download [SubjectBraille.zip](https://download.fieldtriptoolbox.org/tutorial/SubjectBraille.zip) and extract the `.ds` folder in a convenient location.
 
 #### Export a FieldTrip data structure with a single trial to Raw
 
@@ -201,7 +201,7 @@ Now we can read it in MNE-Python
 
 #### Import Evoked
 
-We just continue using the instance ''epochs'' that was defined [before](#datatype_raw_many_trials_-_epochs). We then create an instance of class ''Evoked'' using the method ''average'
+We just continue using the instance ''epochs'' that was defined [before](#datatype_raw-many-trials---epochs). We then create an instance of class ''Evoked'' using the method ''average'
 
 ```python
     evoked = epochs.average()

@@ -73,7 +73,7 @@ The structure of your mri variable contains the following fields:
 - `transform`: A transformation matrix that aligns the anatomical data (in field `anatomy`) to a certain coordinate system.
 - `coordsys`: The description of the coordinate system which the anatomical data is aligned to.
 
-You can see that the `coordsys` field of anatomical data that we read in is already aligned to the [ctf coordinate system](/faq/coordsys#details_of_the_ctf_coordinate_system). This can be done using the CTF specific MRIConverter and MRIViewer software as outlined [here](/faq/source/anat_coreg) or using the **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** function.
+You can see that the `coordsys` field of anatomical data that we read in is already aligned to the [ctf coordinate system](/faq/source/coordsys/#details-of-the-ctf-coordinate-system). This can be done using the CTF specific MRIConverter and MRIViewer software as outlined [here](/faq/source/anat_coreg) or using the **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** function.
 
 {% include markup/skyblue %}
 It is also possible to read in anatomical MRI data in [other formats](/faq/preproc/datahandling/dataformat), which are defined in [a different coordinate system](/faq/source/coordsys). If your anatomical MRI is not aligned to the ctf coordinate system, it can be [aligned](/faq/source/anat_coreg) using **[ft_volumerealign](https://github.com/fieldtrip/fieldtrip/blob/master/ft_volumerealign.m)** function. For this, you will need to align your MRI to the [fiducial
@@ -149,9 +149,9 @@ The method used in this tutorial is based on [Nolte G. (2003) The magnetic lead 
 
 The paper [Lalancette M, Quraan M, Cheyne D. (2011) Evaluation of multiple-sphere head models for MEG source localization](http://www.ncbi.nlm.nih.gov/pubmed/21828900) discusses another popular method for MEG forward modeling, which is based on fitting local spheres to the surface. This alternative method can be used by specifying 'localspheres' as method in **[ft_prepare_headmodel](https://github.com/fieldtrip/fieldtrip/blob/master/ft_prepare_headmodel.m)**.
 
-Alternatively, you can also create a multiple-layered head model that can be used to create a forward model based on the Boundary Element Method (e.g. as with Openmeeg). For this you can follow the procedure described in the tutorial for [creating a volume conduction model for EEG data (BEM)](/tutorial/headmodel_eeg_bem#head_model)
+Alternatively, you can also create a multiple-layered head model that can be used to create a forward model based on the Boundary Element Method (e.g. as with Openmeeg). For this you can follow the procedure described in the tutorial for [creating a volume conduction model for EEG data (BEM)](/tutorial/source/headmodel_eeg_bem/#head-model)
 
-Alternatively, you can also create an even more detailed volumetric head model that can be used to create a forward model based on the Finite Element Method (e.g. as with SimBIO or DUNEuro). To get started with this, you can follow the procedure described in the tutorial of [creating a volume conduction model for EEG data (FEM)](/tutorial/headmodel_eeg_fem#head_model) 
+Alternatively, you can also create an even more detailed volumetric head model that can be used to create a forward model based on the Finite Element Method (e.g. as with SimBIO or DUNEuro). To get started with this, you can follow the procedure described in the tutorial of [creating a volume conduction model for EEG data (FEM)](/tutorial/source/headmodel_eeg_fem/#compute-the-fem-head-model) 
 
 {% include markup/end %}
 
