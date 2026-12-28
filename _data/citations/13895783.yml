@@ -1,0 +1,48 @@
+articleids:
+- idtype: pmid
+  value: '41553891'
+- idtype: MID
+  value: NIHMS2148104
+- idtype: pmcid
+  value: PMC13895783
+- idtype: doi
+  value: 10.1109/TNSRE.2026.3656061
+authors:
+- authtype: Author
+  name: Salminen J
+- authtype: Author
+  name: Liu C
+- authtype: Author
+  name: Pliner EM
+- authtype: Author
+  name: Roy A
+- authtype: Author
+  name: Richer N
+- authtype: Author
+  name: Hwang J
+- authtype: Author
+  name: Hass CJ
+- authtype: Author
+  name: Clark DJ
+- authtype: Author
+  name: Cruz-Almeida Y
+- authtype: Author
+  name: Manini TM
+- authtype: Author
+  name: Seidler RD
+- authtype: Author
+  name: Ferris DP
+epubdate: ''
+fulljournalname: 'IEEE transactions on neural systems and rehabilitation engineering
+  : a publication of the IEEE Engineering in Medicine and Biology Society'
+issue: ''
+pages: 952-965
+pmclivedate: 2026/12/23
+printpubdate: '2026'
+pubdate: '2026'
+sortdate: 2026/01/01 00:00
+source: IEEE Trans Neural Syst Rehabil Eng
+title: Interstride Variation in EEG Power Spectra of Younger and Older Adults Walking
+  at a Range of Gait Speeds.
+uid: '13895783'
+volume: '34'

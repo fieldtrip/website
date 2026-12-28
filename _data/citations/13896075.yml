@@ -1,0 +1,38 @@
+articleids:
+- idtype: pmid
+  value: '41800586'
+- idtype: pmcid
+  value: PMC13896075
+- idtype: doi
+  value: 10.1093/schbul/sbaf227
+- idtype: pii
+  value: '8379799'
+authors:
+- authtype: Author
+  name: Curic S
+- authtype: Author
+  name: Haaf M
+- authtype: Author
+  name: Zokai D
+- authtype: Author
+  name: Korkutan T
+- authtype: Author
+  name: Rusche S
+- authtype: Author
+  name: Rauh J
+- authtype: Author
+  name: Mulert C
+- authtype: Author
+  name: Leicht G
+epubdate: ''
+fulljournalname: Schizophrenia bulletin
+issue: '6'
+pages: ''
+printpubdate: 2026 Oct 27
+pubdate: 2026 Oct 27
+sortdate: 2026/10/27 00:00
+source: Schizophr Bull
+title: Effects of Glycine on Mismatch Negativity and the Underlying Theta-Band Signature
+  in the Ketamine Model of Schizophrenia in Healthy Men.
+uid: '13896075'
+volume: '52'
