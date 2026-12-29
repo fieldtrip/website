@@ -36,6 +36,8 @@
   title: Cleaning artifacts in MEG data using ICA
 - link: /tutorial/preproc/visual_artifact_rejection
   title: Visual or manual artifact rejection
+- link: /tutorial/sensor/sleep
+  title: Extracting the brain state and events from continuous sleep EEG
 - link: /workshop/practicalmeeg2022/handson_artifacts
   title: Dealing with artifacts
 - link: /workshop/practicalmeeg2025/handson_artifacts
