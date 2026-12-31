@@ -1,0 +1,25 @@
+articleids:
+- idtype: pmid
+  value: '43255610'
+- idtype: pmcid
+  value: PMC13917551
+- idtype: doi
+  value: 10.3389/fnint.2026.1912222
+authors:
+- authtype: Author
+  name: Jung DY
+- authtype: Author
+  name: Snyder AC
+epubdate: 2026 Dec 15
+fulljournalname: Frontiers in integrative neuroscience
+issue: ''
+pages: '1912222'
+pmclivedate: 2026/12/30
+printpubdate: ''
+pubdate: '2026'
+sortdate: 2026/12/15 00:00
+source: Front Integr Neurosci
+title: Distractor timing and probability shape low-frequency/theta and beta oscillatory
+  dynamics during working-memory maintenance.
+uid: '13917551'
+volume: '20'

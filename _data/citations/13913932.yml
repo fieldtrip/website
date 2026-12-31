@@ -1,0 +1,27 @@
+articleids:
+- idtype: pmid
+  value: '37095717'
+- idtype: pmcid
+  value: PMC13913932
+- idtype: doi
+  value: 10.1111/ejn.15996
+authors:
+- authtype: Author
+  name: Ringer H
+- authtype: Author
+  name: Schröger E
+- authtype: Author
+  name: Grimm S
+epubdate: 2023 May 3
+fulljournalname: The European journal of neuroscience
+issue: '12'
+pages: 2112-2135
+pmclivedate: 2026/12/28
+printpubdate: 2023 Jun
+pubdate: 2023 Jun
+sortdate: 2023/06/01 00:00
+source: Eur J Neurosci
+title: 'Perceptual learning of random acoustic patterns: Impact of temporal regularity
+  and attention.'
+uid: '13913932'
+volume: '57'

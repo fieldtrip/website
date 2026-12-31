@@ -1,0 +1,23 @@
+articleids:
+- idtype: doi
+  value: 10.3390/e28121301
+- idtype: pmcid
+  value: PMC13903148
+authors:
+- authtype: Author
+  name: Cannard C
+- authtype: Author
+  name: Delorme A
+epubdate: 2026 Nov 24
+fulljournalname: Entropy
+issue: '12'
+pages: ''
+pmclivedate: 2026/12/28
+printpubdate: ''
+pubdate: 2026 Dec
+sortdate: 2026/11/24 00:00
+source: Entropy (Basel)
+title: 'Introducing the “ASCENT” EEGLAB Plugin: Aperiodic Signal Complexity Estimation
+  for Neurophysiological Time Series.'
+uid: '13903148'
+volume: '28'

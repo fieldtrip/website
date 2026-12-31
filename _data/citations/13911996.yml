@@ -1,0 +1,43 @@
+articleids:
+- idtype: pmid
+  value: '43246982'
+- idtype: pmcid
+  value: PMC13911996
+- idtype: doi
+  value: 10.3389/fnins.2026.2010318
+authors:
+- authtype: Author
+  name: Dudysová D
+- authtype: Author
+  name: Neřoldová M
+- authtype: Author
+  name: Šafová L
+- authtype: Author
+  name: Lebdušková A
+- authtype: Author
+  name: Hejtmánek L
+- authtype: Author
+  name: Moraresku S
+- authtype: Author
+  name: Černý F
+- authtype: Author
+  name: Vlček K
+- authtype: Author
+  name: Ngo-Dehning HV
+- authtype: Author
+  name: Fajnerová I
+- authtype: Author
+  name: Kopřivová J
+epubdate: 2026 Dec 11
+fulljournalname: Frontiers in neuroscience
+issue: ''
+pages: '2010318'
+pmclivedate: 2026/12/28
+printpubdate: ''
+pubdate: '2026'
+sortdate: 2026/12/11 00:00
+source: Front Neurosci
+title: Closed-loop targeted memory reactivation did not affect individual components
+  of episodic memory in a virtual spatial environment.
+uid: '13911996'
+volume: '20'

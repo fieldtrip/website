@@ -1,0 +1,27 @@
+articleids:
+- idtype: pmid
+  value: '43252893'
+- idtype: pmcid
+  value: PMC13918800
+- idtype: doi
+  value: 10.1111/psyp.70492
+- idtype: pii
+  value: e70492
+authors:
+- authtype: Author
+  name: Pandey S
+- authtype: Author
+  name: Osinsky R
+epubdate: ''
+fulljournalname: Psychophysiology
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/30
+printpubdate: 2027 Jan
+pubdate: 2027 Jan
+sortdate: 2027/01/01 00:00
+source: Psychophysiology
+title: Mid-Frontal Theta Dynamics across Approach-Approach, Avoidance-Avoidance and
+  Approach-Avoidance Conflicts.
+uid: '13918800'
+volume: '64'

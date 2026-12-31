@@ -1,0 +1,31 @@
+articleids:
+- idtype: doi
+  value: 10.3390/s26247982
+- idtype: pmcid
+  value: PMC13910046
+authors:
+- authtype: Author
+  name: Peguero JDC
+- authtype: Author
+  name: Mendoza-Montoya O
+- authtype: Author
+  name: Antelis JM
+- authtype: Author
+  name: Fabregas E
+- authtype: Author
+  name: Farias G
+- authtype: Author
+  name: Velastin SA
+epubdate: 2026 Dec 17
+fulljournalname: Sensors (Basel, Switzerland)
+issue: '24'
+pages: ''
+pmclivedate: 2026/12/28
+printpubdate: ''
+pubdate: 2026 Dec
+sortdate: 2026/12/17 00:00
+source: Sensors (Basel)
+title: Effect of Sitting and Supine Postures on Visual Event-Related Potentials and
+  the Online Performance of a P300-Based Brain–Computer Interface.
+uid: '13910046'
+volume: '26'

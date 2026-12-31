@@ -1,0 +1,41 @@
+articleids:
+- idtype: pmid
+  value: '43252803'
+- idtype: pmcid
+  value: PMC13918579
+- idtype: doi
+  value: 10.1002/brb3.72052
+- idtype: pii
+  value: e72052
+authors:
+- authtype: Author
+  name: Capelli E
+- authtype: Author
+  name: Cremaschi G
+- authtype: Author
+  name: Pili MP
+- authtype: Author
+  name: Torterolo ELM
+- authtype: Author
+  name: Riva V
+- authtype: Author
+  name: Billeci L
+- authtype: Author
+  name: Merazzi D
+- authtype: Author
+  name: Ghirardello S
+- authtype: Author
+  name: Provenzi L
+epubdate: ''
+fulljournalname: Brain and behavior
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/30
+printpubdate: 2027 Jan
+pubdate: 2027 Jan
+sortdate: 2027/01/01 00:00
+source: Brain Behav
+title: 'Infant Temperament, Behavioral Response to Social Stress, and Frontal Alpha
+  Asymmetry Dynamics: An Exploratory Study.'
+uid: '13918579'
+volume: '17'

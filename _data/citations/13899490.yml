@@ -1,0 +1,59 @@
+articleids:
+- idtype: pmid
+  value: '43234877'
+- idtype: pmcid
+  value: PMC13899490
+- idtype: doi
+  value: 10.1038/s41531-026-01583-6
+- idtype: pii
+  value: 10.1038/s41531-026-01583-6
+authors:
+- authtype: Author
+  name: Pourakbari Aslsardroud H
+- authtype: Author
+  name: Al-Fatly B
+- authtype: Author
+  name: Sure M
+- authtype: Author
+  name: Jha A
+- authtype: Author
+  name: Köhler RM
+- authtype: Author
+  name: Vanhoecke J
+- authtype: Author
+  name: Li N
+- authtype: Author
+  name: Horn A
+- authtype: Author
+  name: Oswal A
+- authtype: Author
+  name: Akram H
+- authtype: Author
+  name: Zrinzo L
+- authtype: Author
+  name: Limousin P
+- authtype: Author
+  name: Foltynie T
+- authtype: Author
+  name: Litvak V
+- authtype: Author
+  name: Schnitzler A
+- authtype: Author
+  name: Florin E
+- authtype: Author
+  name: Kühn AA
+- authtype: Author
+  name: Neumann WJ
+epubdate: 2026 Dec 18
+fulljournalname: NPJ Parkinson's disease
+issue: '1'
+pages: ''
+pmclivedate: 2026/12/28
+printpubdate: ''
+pubdate: 2026 Dec 18
+sortdate: 2026/12/18 00:00
+source: NPJ Parkinsons Dis
+title: Dopaminergic modulation of oscillatory synchrony in the right-lateralized stopping
+  network in Parkinson's disease.
+uid: '13899490'
+volume: '12'
